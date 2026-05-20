@@ -1,0 +1,1336 @@
+{
+  "12145": [],
+  "12152": [
+    {
+      "id": "da726b08-361c-11f0-a2f4-026eb6823de1",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2025-05-21T08:23:20.040Z",
+      "type": 1,
+      "key": "userstories.userstory:12152",
+      "diff": {
+        "status": [
+          6191,
+          6195
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2025-05-21 08:23:19.800056+00:00"
+        ],
+        "kanban_order": [
+          1676526113282801,
+          1747815798892634
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {},
+        "status": {
+          "6191": "New",
+          "6195": "Done"
+        }
+      },
+      "values_diff": {
+        "status": [
+          "New",
+          "Done"
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2025-05-21 08:23:19.800056+00:00"
+        ],
+        "kanban_order": [
+          1676526113282801,
+          1747815798892634
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    },
+    {
+      "id": "ab91c198-adbc-11ed-b5ec-02291186a240",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2023-02-16T05:42:16.226Z",
+      "type": 1,
+      "key": "userstories.userstory:12152",
+      "diff": {
+        "subject": [
+          "Phython version upgrade",
+          "Python version upgrade"
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {}
+      },
+      "values_diff": {
+        "subject": [
+          "Phython version upgrade",
+          "Python version upgrade"
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "12153": [
+    {
+      "id": "e7352f2e-361c-11f0-a2f4-026eb6823de1",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2025-05-21T08:23:41.449Z",
+      "type": 1,
+      "key": "userstories.userstory:12153",
+      "diff": {
+        "status": [
+          6191,
+          6195
+        ],
+        "kanban_order": [
+          1676526188948502,
+          1747815820239320
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {},
+        "status": {
+          "6191": "New",
+          "6195": "Done"
+        }
+      },
+      "values_diff": {
+        "status": [
+          "New",
+          "Done"
+        ],
+        "kanban_order": [
+          1676526188948502,
+          1747815820239320
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "12166": [
+    {
+      "id": "f2b2e882-361c-11f0-a2f4-026eb6823de1",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2025-05-21T08:24:00.728Z",
+      "type": 1,
+      "key": "userstories.userstory:12166",
+      "diff": {
+        "status": [
+          6191,
+          6195
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2023-06-19 05:15:33.400974+00:00"
+        ],
+        "kanban_order": [
+          1676700849960708,
+          1747815838947384
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {},
+        "status": {
+          "6191": "New",
+          "6195": "Done"
+        }
+      },
+      "values_diff": {
+        "status": [
+          "New",
+          "Done"
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2023-06-19 05:15:33.400974+00:00"
+        ],
+        "kanban_order": [
+          1676700849960708,
+          1747815838947384
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "12178": [
+    {
+      "id": "0bafa050-361d-11f0-a2f4-026eb6823de1",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2025-05-21T08:24:42.649Z",
+      "type": 1,
+      "key": "userstories.userstory:12178",
+      "diff": {
+        "status": [
+          6191,
+          6195
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2025-05-21 08:24:42.577102+00:00"
+        ],
+        "kanban_order": [
+          1676985033937853,
+          1747815879299130
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {},
+        "status": {
+          "6191": "New",
+          "6195": "Done"
+        }
+      },
+      "values_diff": {
+        "status": [
+          "New",
+          "Done"
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2025-05-21 08:24:42.577102+00:00"
+        ],
+        "kanban_order": [
+          1676985033937853,
+          1747815879299130
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "12225": [
+    {
+      "id": "1906632e-361d-11f0-a2f4-026eb6823de1",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2025-05-21T08:25:05.028Z",
+      "type": 1,
+      "key": "userstories.userstory:12225",
+      "diff": {
+        "status": [
+          6191,
+          6195
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2025-05-21 08:25:04.881181+00:00"
+        ],
+        "kanban_order": [
+          1677934468391848,
+          1747815900449162
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {},
+        "status": {
+          "6191": "New",
+          "6195": "Done"
+        }
+      },
+      "values_diff": {
+        "status": [
+          "New",
+          "Done"
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2025-05-21 08:25:04.881181+00:00"
+        ],
+        "kanban_order": [
+          1677934468391848,
+          1747815900449162
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "12284": [],
+  "12324": [
+    {
+      "id": "863c70d2-361d-11f0-a2f4-026eb6823de1",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2025-05-21T08:28:08.254Z",
+      "type": 1,
+      "key": "userstories.userstory:12324",
+      "diff": {
+        "status": [
+          6191,
+          6195
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2025-05-21 08:28:08.178543+00:00"
+        ],
+        "kanban_order": [
+          1681803296471586,
+          1747816085088729
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {},
+        "status": {
+          "6191": "New",
+          "6195": "Done"
+        }
+      },
+      "values_diff": {
+        "status": [
+          "New",
+          "Done"
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2025-05-21 08:28:08.178543+00:00"
+        ],
+        "kanban_order": [
+          1681803296471586,
+          1747816085088729
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "12337": [],
+  "12773": [
+    {
+      "id": "0d184046-7123-11f0-a2f4-026eb6823de1",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2025-08-04T11:06:20.597Z",
+      "type": 1,
+      "key": "userstories.userstory:12773",
+      "diff": {
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2023-10-04 14:22:38.812045+00:00"
+        ],
+        "backlog_order": [
+          1695015626234264,
+          1682404551153160
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {}
+      },
+      "values_diff": {
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2023-10-04 14:22:38.812045+00:00"
+        ],
+        "backlog_order": [
+          1695015626234264,
+          1682404551153160
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "12406": [],
+  "12565": [],
+  "12671": [],
+  "12844": [],
+  "12966": [],
+  "13000": [],
+  "13115": [],
+  "13167": [
+    {
+      "id": "cbb07d26-361c-11f0-a2f4-026eb6823de1",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2025-05-21T08:22:55.281Z",
+      "type": 1,
+      "key": "userstories.userstory:13167",
+      "diff": {
+        "status": [
+          6191,
+          6195
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2025-05-21 08:22:55.225559+00:00"
+        ],
+        "kanban_order": [
+          1706679843310444,
+          1747815772840228
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {},
+        "status": {
+          "6191": "New",
+          "6195": "Done"
+        }
+      },
+      "values_diff": {
+        "status": [
+          "New",
+          "Done"
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2025-05-21 08:22:55.225559+00:00"
+        ],
+        "kanban_order": [
+          1706679843310444,
+          1747815772840228
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "13168": [
+    {
+      "id": "18276008-361c-11f0-a2f4-026eb6823de1",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2025-05-21T08:17:54.070Z",
+      "type": 1,
+      "key": "userstories.userstory:13168",
+      "diff": {
+        "status": [
+          6191,
+          6195
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2024-11-05 13:17:18.811621+00:00"
+        ],
+        "kanban_order": [
+          1706679920323197,
+          1747815473994467
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {},
+        "status": {
+          "6191": "New",
+          "6195": "Done"
+        }
+      },
+      "values_diff": {
+        "status": [
+          "New",
+          "Done"
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2024-11-05 13:17:18.811621+00:00"
+        ],
+        "kanban_order": [
+          1706679920323197,
+          1747815473994467
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "13169": [
+    {
+      "id": "22d9be1a-361c-11f0-a2f4-026eb6823de1",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2025-05-21T08:18:12.016Z",
+      "type": 1,
+      "key": "userstories.userstory:13169",
+      "diff": {
+        "status": [
+          6191,
+          6195
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2024-02-19 06:24:05.109169+00:00"
+        ],
+        "kanban_order": [
+          1706679943506379,
+          1747815491922028
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {},
+        "status": {
+          "6191": "New",
+          "6195": "Done"
+        }
+      },
+      "values_diff": {
+        "status": [
+          "New",
+          "Done"
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2024-02-19 06:24:05.109169+00:00"
+        ],
+        "kanban_order": [
+          1706679943506379,
+          1747815491922028
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "13170": [
+    {
+      "id": "9978c638-361c-11f0-a2f4-026eb6823de1",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2025-05-21T08:21:31.029Z",
+      "type": 1,
+      "key": "userstories.userstory:13170",
+      "diff": {
+        "status": [
+          6191,
+          6195
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2025-05-21 08:20:44.178836+00:00"
+        ],
+        "kanban_order": [
+          1706680023955336,
+          1747815690966941
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {},
+        "status": {
+          "6191": "New",
+          "6195": "Done"
+        }
+      },
+      "values_diff": {
+        "status": [
+          "New",
+          "Done"
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2025-05-21 08:20:44.178836+00:00"
+        ],
+        "kanban_order": [
+          1706680023955336,
+          1747815690966941
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "13171": [
+    {
+      "id": "bcc81fbc-361c-11f0-a2f4-026eb6823de1",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2025-05-21T08:22:30.270Z",
+      "type": 1,
+      "key": "userstories.userstory:13171",
+      "diff": {
+        "status": [
+          6191,
+          6195
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2025-05-21 08:21:59.518291+00:00"
+        ],
+        "kanban_order": [
+          1706680060660953,
+          1747815750209678
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {},
+        "status": {
+          "6191": "New",
+          "6195": "Done"
+        }
+      },
+      "values_diff": {
+        "status": [
+          "New",
+          "Done"
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2025-05-21 08:21:59.518291+00:00"
+        ],
+        "kanban_order": [
+          1706680060660953,
+          1747815750209678
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "13206": [],
+  "13417": [],
+  "13466": [],
+  "13581": [],
+  "13668": [],
+  "13888": [],
+  "13791": [],
+  "13769": [],
+  "13956": [
+    {
+      "id": "f8a639fc-a01b-11ef-bb9c-02291186a240",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2024-11-11T10:59:06.797Z",
+      "type": 1,
+      "key": "userstories.userstory:13956",
+      "diff": {
+        "status": [
+          6191,
+          6195
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2024-11-07 15:11:32.318347+00:00"
+        ],
+        "kanban_order": [
+          1727794690875945,
+          1731322746734705
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {},
+        "status": {
+          "6191": "New",
+          "6195": "Done"
+        }
+      },
+      "values_diff": {
+        "status": [
+          "New",
+          "Done"
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2024-11-07 15:11:32.318347+00:00"
+        ],
+        "kanban_order": [
+          1727794690875945,
+          1731322746734705
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "14019": [],
+  "14087": [],
+  "14165": [],
+  "14261": [],
+  "14410": [],
+  "14494": [],
+  "14621": [
+    {
+      "id": "a4ef96f4-bae2-11f0-b956-026eb6823de1",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2025-11-06T07:31:44.102Z",
+      "type": 1,
+      "key": "userstories.userstory:14621",
+      "diff": {
+        "status": [
+          6191,
+          6195
+        ],
+        "kanban_order": [
+          1747115306688944,
+          1762414304041087
+        ],
+        "backlog_order": [
+          1747115306688938,
+          1747115306688941
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {},
+        "status": {
+          "6191": "New",
+          "6195": "Done"
+        }
+      },
+      "values_diff": {
+        "status": [
+          "New",
+          "Done"
+        ],
+        "kanban_order": [
+          1747115306688944,
+          1762414304041087
+        ],
+        "backlog_order": [
+          1747115306688938,
+          1747115306688941
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "14622": [
+    {
+      "id": "b2a5caf2-bae2-11f0-b956-026eb6823de1",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2025-11-06T07:32:07.107Z",
+      "type": 1,
+      "key": "userstories.userstory:14622",
+      "diff": {
+        "status": [
+          6191,
+          6195
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2025-05-20 14:48:01.014884+00:00"
+        ],
+        "kanban_order": [
+          1747117275289429,
+          1762414326608974
+        ],
+        "backlog_order": [
+          1747117275289422,
+          1747117275289425
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {},
+        "status": {
+          "6191": "New",
+          "6195": "Done"
+        }
+      },
+      "values_diff": {
+        "status": [
+          "New",
+          "Done"
+        ],
+        "is_closed": [
+          false,
+          true
+        ],
+        "finish_date": [
+          "None",
+          "2025-05-20 14:48:01.014884+00:00"
+        ],
+        "kanban_order": [
+          1747117275289429,
+          1762414326608974
+        ],
+        "backlog_order": [
+          1747117275289422,
+          1747117275289425
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "14764": [
+    {
+      "id": "95e5b94a-5be2-11f0-a2f4-026eb6823de1",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2025-07-08T10:01:58.408Z",
+      "type": 1,
+      "key": "userstories.userstory:14764",
+      "diff": {
+        "description": [
+          "",
+          "**ONBOARDING & ACCOUNT CREATION**\n\n| **Server side module ( hours)** |   |\n| --- | --- |\n| **Trigger** | **Channel** | **Message** |   |\n| User Registers on App | App Notification, Email | Welcome to Pundit Junction! Your journey with Vedic astrology begins now. Access your free Patrika and explore your stars. |   |\n| User Downloads Patrika | App Notification | Your personalized Patrika is now ready! Dive into the wisdom of the stars rooted in ancient Vedic tradition. |   |\n| User Doesn't Open App After 1 Day of Signup | App Notification | Curious about what your Patrika says? Open the app and get insights curated just for you. |   |\n| User Doesn't Open App After 3 Days | Email | There's a whole world of Vedic astrology waiting for you. Your free Patrika is just the beginning. Tap in and explore. |   |\n| User Completes Onboarding But Doesn't Schedule Call | App Notification | Our Vedic astrologers are here to guide you. Book your free session and get clarity on life, love, health & more. |   |\n\n**CALL SCHEDULING & CONSULTATION**\n\n| Server side module for this section | **8** |\n| --- | --- |\n| **Trigger** | **Channel** | **Message** | **Estimate Mobile notification Android and iOS ( hours)** |\n| User Schedules a Call | App Notification, Email, WhatsApp | Your session is confirmed! Our Vedic astrologer will speak with you on \\[DATE\\] at \\[TIME\\]. Make sure you're in a quiet space. |   |\n| 1 Hour Before Scheduled Call | App Notification, WhatsApp | Just a reminder – your session with our Vedic astrologer is starting in 1 hour. |   |\n| Call Successfully Completed | App Notification, Email | We hope you found the session insightful. Want to go deeper? Book your next consultation anytime. |   |\n| User Cancels Scheduled Call | App Notification | We’ve noted your cancellation. Feel free to reschedule at a time that suits you. | It also need email notification only app notification is not enough.  |\n| User Misses Call | Email, WhatsApp | It looks like you missed your session. Life happens! Reschedule your call to continue your Vedic journey. | Only email is estimated , if there are call to action button, the further action task is not considered |\n\n**POST-CONSULTATION & RE-ENGAGEMENT 8 hours**\n\n| **Trigger** | **Channel** | **Message** |\n| --- | --- | --- |\n| 1 Day After Call – No Activity | App Notification | What’s next in your Vedic journey? Book your next session or explore your detailed Patrika insights. |\n| 3 Days After Call – No Activity | Email | The stars still have more to reveal. Come back to Pundit Junction and keep learning about your chart and your life path. |\n| User Completes 3 Calls | App Notification | You're growing with every consultation! Discover advanced insights in your Patrika with our senior astrologers. |"
+        ],
+        "description_html": [
+          "",
+          "<p><strong>ONBOARDING &amp; ACCOUNT CREATION</strong></p>\n<table>\n<thead>\n<tr>\n<th><strong>Server side module ( hours)</strong></th>\n<th> </th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Trigger</strong></td>\n<td><strong>Channel</strong></td>\n</tr>\n<tr>\n<td>User Registers on App</td>\n<td>App Notification, Email</td>\n</tr>\n<tr>\n<td>User Downloads Patrika</td>\n<td>App Notification</td>\n</tr>\n<tr>\n<td>User Doesn't Open App After 1 Day of Signup</td>\n<td>App Notification</td>\n</tr>\n<tr>\n<td>User Doesn't Open App After 3 Days</td>\n<td>Email</td>\n</tr>\n<tr>\n<td>User Completes Onboarding But Doesn't Schedule Call</td>\n<td>App Notification</td>\n</tr>\n</tbody>\n</table>\n<p><strong>CALL SCHEDULING &amp; CONSULTATION</strong></p>\n<table>\n<thead>\n<tr>\n<th>Server side module for this section</th>\n<th><strong>8</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Trigger</strong></td>\n<td><strong>Channel</strong></td>\n</tr>\n<tr>\n<td>User Schedules a Call</td>\n<td>App Notification, Email, WhatsApp</td>\n</tr>\n<tr>\n<td>1 Hour Before Scheduled Call</td>\n<td>App Notification, WhatsApp</td>\n</tr>\n<tr>\n<td>Call Successfully Completed</td>\n<td>App Notification, Email</td>\n</tr>\n<tr>\n<td>User Cancels Scheduled Call</td>\n<td>App Notification</td>\n</tr>\n<tr>\n<td>User Misses Call</td>\n<td>Email, WhatsApp</td>\n</tr>\n</tbody>\n</table>\n<p><strong>POST-CONSULTATION &amp; RE-ENGAGEMENT 8 hours</strong></p>\n<table>\n<thead>\n<tr>\n<th><strong>Trigger</strong></th>\n<th><strong>Channel</strong></th>\n<th><strong>Message</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1 Day After Call – No Activity</td>\n<td>App Notification</td>\n<td>What’s next in your Vedic journey? Book your next session or explore your detailed Patrika insights.</td>\n</tr>\n<tr>\n<td>3 Days After Call – No Activity</td>\n<td>Email</td>\n<td>The stars still have more to reveal. Come back to Pundit Junction and keep learning about your chart and your life path.</td>\n</tr>\n<tr>\n<td>User Completes 3 Calls</td>\n<td>App Notification</td>\n<td>You're growing with every consultation! Discover advanced insights in your Patrika with our senior astrologers.</td>\n</tr>\n</tbody>\n</table>"
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {}
+      },
+      "values_diff": {
+        "description_diff": [
+          null,
+          "<ins style=\"background:#e6ffe6;\">**ONBOARDING &amp; ACCOUNT CREATION**<br /><br />| **Server side module ( hours)** |   |<br />| --- | --- |<br />| **Trigger** | **Channel** | **Message** |   |<br />| User Registers on App | App Notification, Email | Welcome to Pundit Junction! Your journey with Vedic astrology begins now. Access your free Patrika and explore your stars. |   |<br />| User Downloads Patrika | App Notification | Your personalized Patrika is now ready! Dive into the wisdom of the stars rooted in ancient Vedic tradition. |   |<br />| User Doesn't Open App After 1 Day of Signup | App Notification | Curious about what your Patrika says? Open the app and get insights curated just for you. |   |<br />| User Doesn't Open App After 3 Days | Email | There's a whole world of Vedic astrology waiting for you. Your free Patrika is just the beginning. Tap in and explore. |   |<br />| User Completes Onboarding But Doesn't Schedule Call | App Notification | Our Vedic astrologers are here to guide you. Book your free session and get clarity on life, love, health &amp; more. |   |<br /><br />**CALL SCHEDULING &amp; CONSULTATION**<br /><br />| Server side module for this section | **8** |<br />| --- | --- |<br />| **Trigger** | **Channel** | **Message** | **Estimate Mobile notification Android and iOS ( hours)** |<br />| User Schedules a Call | App Notification, Email, WhatsApp | Your session is confirmed! Our Vedic astrologer will speak with you on \\[DATE\\] at \\[TIME\\]. Make sure you're in a quiet space. |   |<br />| 1 Hour Before Scheduled Call | App Notification, WhatsApp | Just a reminder – your session with our Vedic astrologer is starting in 1 hour. |   |<br />| Call Successfully Completed | App Notification, Email | We hope you found the session insightful. Want to go deeper? Book your next consultation anytime. |   |<br />| User Cancels Scheduled Call | App Notification | We’ve noted your cancellation. Feel free to reschedule at a time that suits you. | It also need email notification only app notification is not enough.  |<br />| User Misses Call | Email, WhatsApp | It looks like you missed your session. Life happens! Reschedule your call to continue your Vedic journey. | Only email is estimated , if there are call to action button, the further action task is not considered |<br /><br />**POST-CONSULTATION &amp; RE-ENGAGEMENT 8 hours**<br /><br />| **Trigger** | **Channel** | **Message** |<br />| --- | --- | --- |<br />| 1 Day After Call – No Activity | App Notification | What’s next in your Vedic journey? Book your next session or explore your detailed Patrika insights. |<br />| 3 Days After Call – No Activity | Email | The stars still have more to reveal. Come back to Pundit Junction and keep learning about your chart and your life path. |<br />| User Completes 3 Calls | App Notification | You're growing with every consultation! Discover advanced insights in your Patrika with our senior astrologers. |</ins>"
+        ],
+        "description_html": [
+          "",
+          "<p><strong>ONBOARDING &amp; ACCOUNT CREATION</strong></p>\n<table>\n<thead>\n<tr>\n<th><strong>Server side module ( hours)</strong></th>\n<th> </th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Trigger</strong></td>\n<td><strong>Channel</strong></td>\n</tr>\n<tr>\n<td>User Registers on App</td>\n<td>App Notification, Email</td>\n</tr>\n<tr>\n<td>User Downloads Patrika</td>\n<td>App Notification</td>\n</tr>\n<tr>\n<td>User Doesn't Open App After 1 Day of Signup</td>\n<td>App Notification</td>\n</tr>\n<tr>\n<td>User Doesn't Open App After 3 Days</td>\n<td>Email</td>\n</tr>\n<tr>\n<td>User Completes Onboarding But Doesn't Schedule Call</td>\n<td>App Notification</td>\n</tr>\n</tbody>\n</table>\n<p><strong>CALL SCHEDULING &amp; CONSULTATION</strong></p>\n<table>\n<thead>\n<tr>\n<th>Server side module for this section</th>\n<th><strong>8</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Trigger</strong></td>\n<td><strong>Channel</strong></td>\n</tr>\n<tr>\n<td>User Schedules a Call</td>\n<td>App Notification, Email, WhatsApp</td>\n</tr>\n<tr>\n<td>1 Hour Before Scheduled Call</td>\n<td>App Notification, WhatsApp</td>\n</tr>\n<tr>\n<td>Call Successfully Completed</td>\n<td>App Notification, Email</td>\n</tr>\n<tr>\n<td>User Cancels Scheduled Call</td>\n<td>App Notification</td>\n</tr>\n<tr>\n<td>User Misses Call</td>\n<td>Email, WhatsApp</td>\n</tr>\n</tbody>\n</table>\n<p><strong>POST-CONSULTATION &amp; RE-ENGAGEMENT 8 hours</strong></p>\n<table>\n<thead>\n<tr>\n<th><strong>Trigger</strong></th>\n<th><strong>Channel</strong></th>\n<th><strong>Message</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1 Day After Call – No Activity</td>\n<td>App Notification</td>\n<td>What’s next in your Vedic journey? Book your next session or explore your detailed Patrika insights.</td>\n</tr>\n<tr>\n<td>3 Days After Call – No Activity</td>\n<td>Email</td>\n<td>The stars still have more to reveal. Come back to Pundit Junction and keep learning about your chart and your life path.</td>\n</tr>\n<tr>\n<td>User Completes 3 Calls</td>\n<td>App Notification</td>\n<td>You're growing with every consultation! Discover advanced insights in your Patrika with our senior astrologers.</td>\n</tr>\n</tbody>\n</table>"
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "14846": [
+    {
+      "id": "5a47fe16-6e1b-11f0-a2f4-026eb6823de1",
+      "user": {
+        "pk": 502,
+        "username": "s.kumar",
+        "name": "Suraj Kumar",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2drQ%3A_4E57Y838todX6m9pOu2t316gj8lvYoiy6HvyouPH4f2jluqiJGgCvjUFDdDFof-RrCIjvB1cFObVetsspadxw",
+        "is_active": true,
+        "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
+      },
+      "created_at": "2025-07-31T14:33:40.632Z",
+      "type": 1,
+      "key": "userstories.userstory:14846",
+      "diff": {
+        "attachments": [
+          [
+            {
+              "id": 57611,
+              "url": "https://taigamedia.progfeel.co.in/media/attachments/e/f/5/1/a4933027debb74aa1a5786fc7416f89e03cd5a8443c5683cd894878dcf27/birth-chart-scope-doc-22-jul.docx",
+              "order": 0,
+              "filename": "birth-chart-scope-doc-22-jul.docx",
+              "description": "",
+              "attached_file": "attachments/e/f/5/1/a4933027debb74aa1a5786fc7416f89e03cd5a8443c5683cd894878dcf27/birth-chart-scope-doc-22-jul.docx",
+              "is_deprecated": false,
+              "thumbnail_file": null
+            }
+          ],
+          [
+            {
+              "id": 57611,
+              "url": "https://taigamedia.progfeel.co.in/media/attachments/e/f/5/1/a4933027debb74aa1a5786fc7416f89e03cd5a8443c5683cd894878dcf27/birth-chart-scope-doc-22-jul.docx",
+              "order": 0,
+              "filename": "birth-chart-scope-doc-22-jul.docx",
+              "description": "scope reference",
+              "attached_file": "attachments/e/f/5/1/a4933027debb74aa1a5786fc7416f89e03cd5a8443c5683cd894878dcf27/birth-chart-scope-doc-22-jul.docx",
+              "is_deprecated": false,
+              "thumbnail_file": null
+            }
+          ]
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {}
+      },
+      "values_diff": {
+        "attachments": {
+          "new": [],
+          "changed": [
+            {
+              "url": "https://taigamedia.progfeel.co.in/media/attachments/e/f/5/1/a4933027debb74aa1a5786fc7416f89e03cd5a8443c5683cd894878dcf27/birth-chart-scope-doc-22-jul.docx",
+              "changes": {
+                "description": [
+                  "",
+                  "scope reference"
+                ]
+              },
+              "filename": "birth-chart-scope-doc-22-jul.docx",
+              "thumb_url": ""
+            }
+          ],
+          "deleted": []
+        }
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    },
+    {
+      "id": "525f1356-6e1b-11f0-a2f4-026eb6823de1",
+      "user": {
+        "pk": 502,
+        "username": "s.kumar",
+        "name": "Suraj Kumar",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2drQ%3A_4E57Y838todX6m9pOu2t316gj8lvYoiy6HvyouPH4f2jluqiJGgCvjUFDdDFof-RrCIjvB1cFObVetsspadxw",
+        "is_active": true,
+        "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
+      },
+      "created_at": "2025-07-31T14:33:27.362Z",
+      "type": 1,
+      "key": "userstories.userstory:14846",
+      "diff": {
+        "attachments": [
+          [],
+          [
+            {
+              "id": 57611,
+              "url": "https://taigamedia.progfeel.co.in/media/attachments/e/f/5/1/a4933027debb74aa1a5786fc7416f89e03cd5a8443c5683cd894878dcf27/birth-chart-scope-doc-22-jul.docx",
+              "order": 0,
+              "filename": "birth-chart-scope-doc-22-jul.docx",
+              "description": "",
+              "attached_file": "attachments/e/f/5/1/a4933027debb74aa1a5786fc7416f89e03cd5a8443c5683cd894878dcf27/birth-chart-scope-doc-22-jul.docx",
+              "is_deprecated": false,
+              "thumbnail_file": null
+            }
+          ]
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {}
+      },
+      "values_diff": {
+        "attachments": {
+          "new": [
+            {
+              "id": 57611,
+              "url": "https://taigamedia.progfeel.co.in/media/attachments/e/f/5/1/a4933027debb74aa1a5786fc7416f89e03cd5a8443c5683cd894878dcf27/birth-chart-scope-doc-22-jul.docx",
+              "order": 0,
+              "filename": "birth-chart-scope-doc-22-jul.docx",
+              "description": "",
+              "attached_file": "attachments/e/f/5/1/a4933027debb74aa1a5786fc7416f89e03cd5a8443c5683cd894878dcf27/birth-chart-scope-doc-22-jul.docx",
+              "is_deprecated": false,
+              "thumbnail_file": null
+            }
+          ],
+          "changed": [],
+          "deleted": []
+        }
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "14896": [],
+  "14910": [],
+  "15000": [],
+  "15037": [],
+  "15107": [],
+  "15259": [],
+  "15405": [],
+  "14897": [
+    {
+      "id": "abe110fe-7123-11f0-a2f4-026eb6823de1",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2025-08-04T11:10:46.993Z",
+      "type": 1,
+      "key": "userstories.userstory:14897",
+      "diff": {
+        "milestone": [
+          null,
+          1663
+        ],
+        "sprint_order": [
+          1754305806686838,
+          0
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {},
+        "milestone": {
+          "1663": "Test"
+        }
+      },
+      "values_diff": {
+        "milestone": [
+          null,
+          "Test"
+        ],
+        "sprint_order": [
+          1754305806686838,
+          0
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ],
+  "14895": [
+    {
+      "id": "180f5462-7123-11f0-a2f4-026eb6823de1",
+      "user": {
+        "pk": 239,
+        "username": "Shilpa",
+        "name": "Shilpa Jeur",
+        "photo": null,
+        "is_active": true,
+        "gravatar_id": "b8dc702a5f1a8a106f9b55e7d256deb9"
+      },
+      "created_at": "2025-08-04T11:06:38.993Z",
+      "type": 1,
+      "key": "userstories.userstory:14895",
+      "diff": {
+        "milestone": [
+          null,
+          1663
+        ],
+        "sprint_order": [
+          1754305533608834,
+          0
+        ],
+        "backlog_order": [
+          1754305533608828,
+          1754305533608829
+        ]
+      },
+      "snapshot": null,
+      "values": {
+        "users": {},
+        "milestone": {
+          "1663": "Test"
+        }
+      },
+      "values_diff": {
+        "milestone": [
+          null,
+          "Test"
+        ],
+        "sprint_order": [
+          1754305533608834,
+          0
+        ],
+        "backlog_order": [
+          1754305533608828,
+          1754305533608829
+        ]
+      },
+      "comment": "",
+      "comment_html": "",
+      "delete_comment_date": null,
+      "delete_comment_user": null,
+      "edit_comment_date": null,
+      "is_hidden": false,
+      "is_snapshot": false
+    }
+  ]
+}

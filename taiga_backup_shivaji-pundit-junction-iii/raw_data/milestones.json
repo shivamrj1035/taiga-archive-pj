@@ -1,0 +1,148 @@
+[
+  {
+    "project": 761,
+    "project_extra_info": {
+      "name": "Pundit Junction - III",
+      "slug": "shivaji-pundit-junction-iii",
+      "logo_small_url": null,
+      "id": 761
+    },
+    "id": 1663,
+    "name": "Test",
+    "slug": "test-3",
+    "owner": 239,
+    "estimated_start": "2025-08-04",
+    "estimated_finish": "2025-08-05",
+    "created_date": "2025-08-04T11:06:18.332Z",
+    "modified_date": "2025-08-04T11:06:18.351Z",
+    "closed": false,
+    "disponibility": 0.0,
+    "order": 1,
+    "user_stories": [
+      {
+        "due_date": null,
+        "due_date_reason": "",
+        "due_date_status": "not_set",
+        "assigned_to": null,
+        "assigned_to_extra_info": null,
+        "status": 6191,
+        "status_extra_info": {
+          "name": "New",
+          "color": "#999999",
+          "is_closed": false
+        },
+        "project": 761,
+        "project_extra_info": {
+          "name": "Pundit Junction - III",
+          "slug": "shivaji-pundit-junction-iii",
+          "logo_small_url": null,
+          "id": 761
+        },
+        "id": 14897,
+        "ref": 279,
+        "milestone": 1663,
+        "is_closed": false,
+        "created_date": "2025-08-04T11:10:06.686Z",
+        "modified_date": "2025-08-04T11:10:46.871Z",
+        "finish_date": null,
+        "subject": "UI Integration Support",
+        "client_requirement": false,
+        "team_requirement": false,
+        "external_reference": null,
+        "version": 3,
+        "is_blocked": false,
+        "blocked_note": "",
+        "backlog_order": 1722002055763074,
+        "sprint_order": 0,
+        "kanban_order": 1754305806686841,
+        "epics": [
+          {
+            "id": 1170,
+            "ref": 264,
+            "subject": "Birth Chart Prediction",
+            "color": "#51CFD3",
+            "project": {
+              "id": 761,
+              "name": "Pundit Junction - III",
+              "slug": "shivaji-pundit-junction-iii"
+            }
+          }
+        ],
+        "points": {
+          "8388": 8842,
+          "8389": 8842,
+          "8390": 8842,
+          "8391": 8842,
+          "8394": 8842,
+          "8395": 8842,
+          "8396": 8842,
+          "8398": 8842
+        },
+        "total_points": null
+      },
+      {
+        "due_date": null,
+        "due_date_reason": "",
+        "due_date_status": "not_set",
+        "assigned_to": null,
+        "assigned_to_extra_info": null,
+        "status": 6191,
+        "status_extra_info": {
+          "name": "New",
+          "color": "#999999",
+          "is_closed": false
+        },
+        "project": 761,
+        "project_extra_info": {
+          "name": "Pundit Junction - III",
+          "slug": "shivaji-pundit-junction-iii",
+          "logo_small_url": null,
+          "id": 761
+        },
+        "id": 14895,
+        "ref": 267,
+        "milestone": 1663,
+        "is_closed": false,
+        "created_date": "2025-08-04T11:05:33.608Z",
+        "modified_date": "2025-08-04T11:06:38.933Z",
+        "finish_date": null,
+        "subject": "Backend Rule Engine Development(Rules scripts)",
+        "client_requirement": false,
+        "team_requirement": false,
+        "external_reference": null,
+        "version": 2,
+        "is_blocked": false,
+        "blocked_note": "",
+        "backlog_order": 1754305533608830,
+        "sprint_order": 1,
+        "kanban_order": 1754305533608837,
+        "epics": [
+          {
+            "id": 1170,
+            "ref": 264,
+            "subject": "Birth Chart Prediction",
+            "color": "#51CFD3",
+            "project": {
+              "id": 761,
+              "name": "Pundit Junction - III",
+              "slug": "shivaji-pundit-junction-iii"
+            }
+          }
+        ],
+        "points": {
+          "8388": 8842,
+          "8389": 8842,
+          "8390": 8842,
+          "8391": 8842,
+          "8394": 8842,
+          "8395": 8842,
+          "8396": 8842,
+          "8398": 8842
+        },
+        "total_points": null
+      }
+    ],
+    "total_points": null,
+    "closed_points": null
+  }
+]
