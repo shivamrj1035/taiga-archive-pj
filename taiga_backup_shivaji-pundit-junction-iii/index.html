@@ -294,6 +294,30 @@
       }
       
       db = TAIGA_DATA;
+
+      // Prepopulate missing descriptions from history fallback
+      if (db.history) {
+        ['userstory', 'task', 'issue', 'epic'].forEach(type => {
+          const pluralType = type === 'userstory' ? 'userstories' : type + 's';
+          const items = db[pluralType] || [];
+          items.forEach(item => {
+            if (!item.description) {
+              const history = db.history[type]?.[item.id] || [];
+              for (const entry of history) {
+                if (entry.diff) {
+                  if (entry.diff.description && entry.diff.description[1]) {
+                    item.description = entry.diff.description[1];
+                    break;
+                  } else if (entry.diff.description_html && entry.diff.description_html[1]) {
+                    item.description_html = entry.diff.description_html[1];
+                    break;
+                  }
+                }
+              }
+            }
+          });
+        });
+      }
       
       // Initialize mappings
       if (db.project) {
@@ -958,6 +982,8 @@
       const descContainer = document.getElementById('modal-description');
       if (item.description) {
         descContainer.innerHTML = marked.parse(item.description);
+      } else if (item.description_html) {
+        descContainer.innerHTML = item.description_html;
       } else {
         descContainer.innerHTML = '<span class="text-slate-500 italic">No description provided.</span>';
       }

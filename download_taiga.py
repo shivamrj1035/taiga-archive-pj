@@ -9,7 +9,7 @@ from urllib.parse import urljoin, urlparse
 # --- CONFIGURATION ---
 BASE_URL = "https://taiga.progfeel.co.in"
 PROJECT_SLUG = "shivaji-pundit-junction-iii"
-
+AUTH_TOKEN = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzc5MzYxNzI4LCJqdGkiOiJmOWU3MDc3MTNkNjk0ZDM1OTdmYzJiYWIwY2FkYmJhZiIsInVzZXJfaWQiOjc1MX0.nKNcK_BPLbeR0FCf-xJnDIwSuQrWaTgTGfU4fmotaWs"
 
 BACKUP_DIR = f"taiga_backup_{PROJECT_SLUG}"
 RAW_DIR = os.path.join(BACKUP_DIR, "raw_data")
@@ -389,11 +389,11 @@ def main():
     # 13. Copy index.html template
     print("\n[13] Copying dashboard template...")
     script_dir = os.path.dirname(os.path.abspath(__file__)) if __file__ else "."
-    html_src = os.path.join(script_dir, "index.html")
+    html_src = os.path.join(script_dir, "dashboard_template.html")
     if os.path.exists(html_src):
         import shutil
         shutil.copy(html_src, os.path.join(BACKUP_DIR, "index.html"))
-        print("  Copied dashboard template index.html to backup folder.")
+        print("  Copied dashboard template dashboard_template.html to backup folder.")
       
     print("\n========================================")
     print("BACKUP COMPLETED SUCCESSFULLY!")
