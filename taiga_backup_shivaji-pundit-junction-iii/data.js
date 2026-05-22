@@ -1,5 +1,5 @@
 const TAIGA_DATA = {
-  "backup_date": "2026-05-20 17:13:11",
+  "backup_date": "2026-05-22 10:26:00",
   "project": {
     "id": 761,
     "name": "Pundit Junction - III",
@@ -62,7 +62,7 @@ const TAIGA_DATA = {
         "id": 531,
         "color": "#50aa32",
         "username": "indra113",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2dkg%3AmajQeypKidGDCXeBbmO6d331Z3wKpllNxd7B86GyxPgeH0tTnG_eoAkfB7BRiYivpjDTBu4cePlR69-J5KxeZQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gZQ%3ARJRMZm4z-ko2BsRv6antFR0ucH5HSjAmmFhzDtktzIez89f_GVCX7xpGjyJFmoSzgk49i4m-wG0vxanmMjtlmQ",
         "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
       },
       {
@@ -86,7 +86,7 @@ const TAIGA_DATA = {
         "id": 528,
         "color": "#e48530",
         "username": "Poonam",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dkg%3A8wbAq_U4tjA5QV3Xl7QoRO5aN416Fj7sGEU4rmvIFCAC96_6jS7TPpD5IE0yO1Rh4UokkoCKXT50IfK3lzOXlg",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gZQ%3AXf82XIGpOPxAe2D7fm7Ywl_0PzT39Uc218Rzpk-_Mbo1SkMnUWhMRVOZYoinfN-JkNSAE2adDuAgpOEMpQG1bA",
         "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4"
       },
       {
@@ -110,7 +110,7 @@ const TAIGA_DATA = {
         "id": 481,
         "color": "#167ad3",
         "username": "pratap123",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dkg%3AOYEaIDsczFN8sHydIWl-39FsMVczIEmR9PXzr-oqH-GtAjQOdvVTmsdKKI93_C1_oIkTFUmeF-C8g8psB3FjSA",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gZQ%3AIkoefykQnFosmKVjLrV4S2WyXLwS4_EcyGRZIqexPn1LiK0k-77NjADkxpNedQZTnNgNt7S_d7HRY0c1rPj67g",
         "gravatar_id": "4d980be96df57bc570962db8515929ff"
       },
       {
@@ -134,7 +134,7 @@ const TAIGA_DATA = {
         "id": 243,
         "color": "#d7e5be",
         "username": "pravin",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/d/7/9/4/8fc71a1ced8e4557e13f76cfc46ffbb93f6a204a5447b535599767c17882/pl.jpeg.80x80_q85_crop.jpg?token=ag2dkg%3ALbdo-5aJDEX9YiChUnLeMduo5GByPlboSqIcIBWM7R4sBDiNcQfVTuK4n35fOkt92vMgIBhqy7qzP0QI3tuquw",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/d/7/9/4/8fc71a1ced8e4557e13f76cfc46ffbb93f6a204a5447b535599767c17882/pl.jpeg.80x80_q85_crop.jpg?token=ag_gZQ%3AtOvjQYezIeLN2WQkcHyrd0OSzewjsuzXbTBCY8hprCq15Sb58oQoBjECmHUQWiwbC1hAn67LanDGkQGwn6JrRA",
         "gravatar_id": "184d18618b4298875a30b3336f5da972"
       },
       {
@@ -146,7 +146,7 @@ const TAIGA_DATA = {
         "id": 262,
         "color": "#2ea2f1",
         "username": "r.mohite",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2dkg%3AXUwCZZfPbY3SNZnQ0MF802oJC_AyNw_MI2VXZYFAe8Eowu9pdzLiUiCYvnsGTtgJBe5xK3LNuCgRp5sU2fpjxw",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_gZQ%3AOp6SXTL6uL8UhFXDI_6pSkYUBBX64NwH0LYWGmRKFfUKNTDNixL7XcmRdDg-4gFFXfEZYJg00yvwtTuXlrI4Ww",
         "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
       },
       {
@@ -194,7 +194,7 @@ const TAIGA_DATA = {
         "id": 512,
         "color": "#fbb0a8",
         "username": "s.dhotre",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/e/c/0/06d926038b772a3da86afee8f08c10dbdb9376dedbce11ca8e657cb3c598/img_20220521_093756.jpg.80x80_q85_crop.jpg?token=ag2dkg%3AI4YUogfleW9__1BEzCvW_62Hg4CwPNlySbuye5YcldP1IihhGv8NWfm1dIn0uXMxUmfF-qGE_OSfQKc7tBQmCg",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/e/c/0/06d926038b772a3da86afee8f08c10dbdb9376dedbce11ca8e657cb3c598/img_20220521_093756.jpg.80x80_q85_crop.jpg?token=ag_gZQ%3AsZkujh3TYIW6onGbhyFtfrCs0JkfUZKQsLx1BFqTFPzGSCVMMvYJamOk-5F_6VlK-8753mDS0AGTeUj8dV6KkQ",
         "gravatar_id": "700de94be1b505445e97b9ac69cc2343"
       },
       {
@@ -242,7 +242,7 @@ const TAIGA_DATA = {
         "id": 502,
         "color": "#1c9802",
         "username": "s.kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dkg%3AuFqc8JahRfHKbJE6Vwhs5MkvgVnk1JkIWWrxi5DmBcqvK4sMmcSCEoTXjeQxkPw9u8WiSPI_cpYdxgLvtqrhAA",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gZQ%3AvYGze3nPrsLvo5uYl-uVwK9Ta4XblTaJDKiu2MONqFeqcQaHmISL9QD7gi1w5yOmc8nKJRqRhI0bOxlQdxVpHA",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
       },
       {
@@ -1415,8 +1415,8 @@ const TAIGA_DATA = {
       "invited_by": {
         "username": "Poonam",
         "full_name_display": "Poonam Gorakh Mule",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dkg%3A8wbAq_U4tjA5QV3Xl7QoRO5aN416Fj7sGEU4rmvIFCAC96_6jS7TPpD5IE0yO1Rh4UokkoCKXT50IfK3lzOXlg",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag2dkg%3A_dUCjSv24Wsa59soFEgmR1StNcpnvb1ATUT5PXGZWDmLadw7Tc4QocAZjfdhpazerr8GERRmqBklkLox2-190A",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gZw%3AJppngRt_wo24Shhjl0YDNjSjD46178CDOhbt3_ZlYXu3vRI9v5Znuw52UbtlSiFvD2-bTE5ghYOVb3bfZR5kug",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag_gZw%3A0B9Amvj_hOGo6SYWuTmta1pFUX9JHtoRNcu5B3pZOvobiTq_VAHaB-hquc2APjkV796TsK7SF1rhkbraswX86w",
         "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4",
         "is_active": true,
         "id": 528
@@ -1443,8 +1443,8 @@ const TAIGA_DATA = {
       "invited_by": {
         "username": "Poonam",
         "full_name_display": "Poonam Gorakh Mule",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dkg%3A8wbAq_U4tjA5QV3Xl7QoRO5aN416Fj7sGEU4rmvIFCAC96_6jS7TPpD5IE0yO1Rh4UokkoCKXT50IfK3lzOXlg",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag2dkg%3A_dUCjSv24Wsa59soFEgmR1StNcpnvb1ATUT5PXGZWDmLadw7Tc4QocAZjfdhpazerr8GERRmqBklkLox2-190A",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gZw%3AJppngRt_wo24Shhjl0YDNjSjD46178CDOhbt3_ZlYXu3vRI9v5Znuw52UbtlSiFvD2-bTE5ghYOVb3bfZR5kug",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag_gZw%3A0B9Amvj_hOGo6SYWuTmta1pFUX9JHtoRNcu5B3pZOvobiTq_VAHaB-hquc2APjkV796TsK7SF1rhkbraswX86w",
         "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4",
         "is_active": true,
         "id": 528
@@ -1539,7 +1539,7 @@ const TAIGA_DATA = {
       "full_name": "Indrajeet Goudpatil",
       "is_user_active": false,
       "color": "#50aa32",
-      "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2dkg%3AmajQeypKidGDCXeBbmO6d331Z3wKpllNxd7B86GyxPgeH0tTnG_eoAkfB7BRiYivpjDTBu4cePlR69-J5KxeZQ",
+      "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gZw%3A2ymfJKmYftJG3vtVOJijoKoZD9ZOGaChQyJDIXSaVxpovqUjGnNVUZ-Rw3RCqHphESlxNl9akHjg62aABM60Sg",
       "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3",
       "project_name": "Pundit Junction - III",
       "project_slug": "shivaji-pundit-junction-iii",
@@ -1595,7 +1595,7 @@ const TAIGA_DATA = {
       "full_name": "Poonam Gorakh Mule",
       "is_user_active": true,
       "color": "#e48530",
-      "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dkw%3Ayo3WGx0Q6vxvW4sxFQfV_qebXbZLzogA81wdA7izKK9et-acFCYPpKBjFFsSKyMYsI4guJvpGG268aZQSDG73w",
+      "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gZw%3AJppngRt_wo24Shhjl0YDNjSjD46178CDOhbt3_ZlYXu3vRI9v5Znuw52UbtlSiFvD2-bTE5ghYOVb3bfZR5kug",
       "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4",
       "project_name": "Pundit Junction - III",
       "project_slug": "shivaji-pundit-junction-iii",
@@ -1651,7 +1651,7 @@ const TAIGA_DATA = {
       "full_name": "Pratap Kalidas Khadap",
       "is_user_active": true,
       "color": "#167ad3",
-      "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dkw%3AYiPR6kS1HpwyTRKUd7s8-ics0scH7mAIU665Si9XCrAfHWntgHrafIFCj_R4nJIpDOEHvgAISNUe_5l4BBBmqA",
+      "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gZw%3ABxpfPiVPlx9wd15jFJNGinRm1EON8Lr0nf6-sFJHzH25uDE7ZawRPVPCA0WOEeMPybcvzCANn2gI3TOxDvxRbg",
       "gravatar_id": "4d980be96df57bc570962db8515929ff",
       "project_name": "Pundit Junction - III",
       "project_slug": "shivaji-pundit-junction-iii",
@@ -1702,12 +1702,12 @@ const TAIGA_DATA = {
         "id": 239
       },
       "invitation_extra_text": null,
-      "user_order": 23,
+      "user_order": 18,
       "role_name": "Front",
       "full_name": "Pravin Linge",
       "is_user_active": true,
       "color": "#d7e5be",
-      "photo": "https://taigamedia.progfeel.co.in/media/user/d/7/9/4/8fc71a1ced8e4557e13f76cfc46ffbb93f6a204a5447b535599767c17882/pl.jpeg.80x80_q85_crop.jpg?token=ag2dkw%3AQ95tENlftpDZv89_b1wFR5g4kSojm8K0EUeEUKW72d4K83pdT597XyFc9D9LmxhB4QjrqJUl3d-6sID5MCMjsg",
+      "photo": "https://taigamedia.progfeel.co.in/media/user/d/7/9/4/8fc71a1ced8e4557e13f76cfc46ffbb93f6a204a5447b535599767c17882/pl.jpeg.80x80_q85_crop.jpg?token=ag_gZw%3ArHyfFboAu_Z3vpKYnF-xvA7-uPR9WfbxFoQxNtMQ3b5VizCIXpePhJ5DyCinqVrgcGfyEK0XXyjmpVIKKvoTKA",
       "gravatar_id": "184d18618b4298875a30b3336f5da972",
       "project_name": "Pundit Junction - III",
       "project_slug": "shivaji-pundit-junction-iii",
@@ -1735,7 +1735,7 @@ const TAIGA_DATA = {
       "full_name": "Rahul Mohite",
       "is_user_active": true,
       "color": "#2ea2f1",
-      "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2dkw%3A4hIxydyeHVySGiruMtlriZ9SfHrV9kL3prPIjplTBv8d_GxgS6T-dGxmsPbiOTEBbw3n4l0JLgQavBEyiY5DOw",
+      "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_gZw%3An8JTuYHiEJ2skGWsr1O-K-55ae05tXBZ23ce4BL3igdBFecPKthVyDKMgYocyS22OT85OZBzwpzSFyk8FcnpLA",
       "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f",
       "project_name": "Pundit Junction - III",
       "project_slug": "shivaji-pundit-junction-iii",
@@ -1819,7 +1819,7 @@ const TAIGA_DATA = {
       "full_name": "Saurabh Ashok Dhotre",
       "is_user_active": false,
       "color": "#fbb0a8",
-      "photo": "https://taigamedia.progfeel.co.in/media/user/4/e/c/0/06d926038b772a3da86afee8f08c10dbdb9376dedbce11ca8e657cb3c598/img_20220521_093756.jpg.80x80_q85_crop.jpg?token=ag2dkw%3AUDk_SEAbZBFm0Yzp-pgHzIQUl-FUpZB0nAEbIdPigtGw8XaDkQJqwLNY86Wa5ZScJOjFCflG9z40ZIpVd2Y88Q",
+      "photo": "https://taigamedia.progfeel.co.in/media/user/4/e/c/0/06d926038b772a3da86afee8f08c10dbdb9376dedbce11ca8e657cb3c598/img_20220521_093756.jpg.80x80_q85_crop.jpg?token=ag_gZw%3AHLJnGoPRXH6a5CZTOWoxADBlixfzgpQaZIns0A0QVLmQffjw4MzMQWeb5gbK70M8hxl3Az5B9swybPp0e7m6KQ",
       "gravatar_id": "700de94be1b505445e97b9ac69cc2343",
       "project_name": "Pundit Junction - III",
       "project_slug": "shivaji-pundit-junction-iii",
@@ -1923,7 +1923,7 @@ const TAIGA_DATA = {
       "full_name": "Suraj Kumar",
       "is_user_active": true,
       "color": "#1c9802",
-      "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dkw%3AJruebQJtHyjGjlD5EVHHWR8WW9ZCys9Kdo1Tkx0wgqAwwbNiBNqvCoj3E3dswJxiRDkq7ua09OcSqo10x-57Zw",
+      "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gZw%3AvdF8oT6uFLP_GktHEfpJLuempTFAALORA-QJ9cB46s7EyVmOK6uXQC01z0EKrYsakaul0QS-KTRewh6Sqjs-uw",
       "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
       "project_name": "Pundit Junction - III",
       "project_slug": "shivaji-pundit-junction-iii",
@@ -1995,8 +1995,8 @@ const TAIGA_DATA = {
       "invited_by": {
         "username": "Poonam",
         "full_name_display": "Poonam Gorakh Mule",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dkw%3Ayo3WGx0Q6vxvW4sxFQfV_qebXbZLzogA81wdA7izKK9et-acFCYPpKBjFFsSKyMYsI4guJvpGG268aZQSDG73w",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag2dkw%3ARWdLjS93OMbgy6Q9OXKcL2TdcMnP3TLeUMMUQqlSjWmIZUTndH2Aqgc7w9MgHmahHyLcyR51VEL_K6ui5ybiaw",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gZw%3AJppngRt_wo24Shhjl0YDNjSjD46178CDOhbt3_ZlYXu3vRI9v5Znuw52UbtlSiFvD2-bTE5ghYOVb3bfZR5kug",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag_gZw%3A0B9Amvj_hOGo6SYWuTmta1pFUX9JHtoRNcu5B3pZOvobiTq_VAHaB-hquc2APjkV796TsK7SF1rhkbraswX86w",
         "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4",
         "is_active": true,
         "id": 528
@@ -2023,8 +2023,8 @@ const TAIGA_DATA = {
       "invited_by": {
         "username": "Poonam",
         "full_name_display": "Poonam Gorakh Mule",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dkw%3Ayo3WGx0Q6vxvW4sxFQfV_qebXbZLzogA81wdA7izKK9et-acFCYPpKBjFFsSKyMYsI4guJvpGG268aZQSDG73w",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag2dkw%3ARWdLjS93OMbgy6Q9OXKcL2TdcMnP3TLeUMMUQqlSjWmIZUTndH2Aqgc7w9MgHmahHyLcyR51VEL_K6ui5ybiaw",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gZw%3AJppngRt_wo24Shhjl0YDNjSjD46178CDOhbt3_ZlYXu3vRI9v5Znuw52UbtlSiFvD2-bTE5ghYOVb3bfZR5kug",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag_gZw%3A0B9Amvj_hOGo6SYWuTmta1pFUX9JHtoRNcu5B3pZOvobiTq_VAHaB-hquc2APjkV796TsK7SF1rhkbraswX86w",
         "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4",
         "is_active": true,
         "id": 528
@@ -2051,8 +2051,8 @@ const TAIGA_DATA = {
       "invited_by": {
         "username": "Poonam",
         "full_name_display": "Poonam Gorakh Mule",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dkw%3Ayo3WGx0Q6vxvW4sxFQfV_qebXbZLzogA81wdA7izKK9et-acFCYPpKBjFFsSKyMYsI4guJvpGG268aZQSDG73w",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag2dkw%3ARWdLjS93OMbgy6Q9OXKcL2TdcMnP3TLeUMMUQqlSjWmIZUTndH2Aqgc7w9MgHmahHyLcyR51VEL_K6ui5ybiaw",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gZw%3AJppngRt_wo24Shhjl0YDNjSjD46178CDOhbt3_ZlYXu3vRI9v5Znuw52UbtlSiFvD2-bTE5ghYOVb3bfZR5kug",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag_gZw%3A0B9Amvj_hOGo6SYWuTmta1pFUX9JHtoRNcu5B3pZOvobiTq_VAHaB-hquc2APjkV796TsK7SF1rhkbraswX86w",
         "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4",
         "is_active": true,
         "id": 528
@@ -2079,8 +2079,8 @@ const TAIGA_DATA = {
       "invited_by": {
         "username": "Poonam",
         "full_name_display": "Poonam Gorakh Mule",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dkw%3Ayo3WGx0Q6vxvW4sxFQfV_qebXbZLzogA81wdA7izKK9et-acFCYPpKBjFFsSKyMYsI4guJvpGG268aZQSDG73w",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag2dkw%3ARWdLjS93OMbgy6Q9OXKcL2TdcMnP3TLeUMMUQqlSjWmIZUTndH2Aqgc7w9MgHmahHyLcyR51VEL_K6ui5ybiaw",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gZw%3AJppngRt_wo24Shhjl0YDNjSjD46178CDOhbt3_ZlYXu3vRI9v5Znuw52UbtlSiFvD2-bTE5ghYOVb3bfZR5kug",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag_gZw%3A0B9Amvj_hOGo6SYWuTmta1pFUX9JHtoRNcu5B3pZOvobiTq_VAHaB-hquc2APjkV796TsK7SF1rhkbraswX86w",
         "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4",
         "is_active": true,
         "id": 528
@@ -2107,8 +2107,8 @@ const TAIGA_DATA = {
       "invited_by": {
         "username": "Poonam",
         "full_name_display": "Poonam Gorakh Mule",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dkw%3Ayo3WGx0Q6vxvW4sxFQfV_qebXbZLzogA81wdA7izKK9et-acFCYPpKBjFFsSKyMYsI4guJvpGG268aZQSDG73w",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag2dkw%3ARWdLjS93OMbgy6Q9OXKcL2TdcMnP3TLeUMMUQqlSjWmIZUTndH2Aqgc7w9MgHmahHyLcyR51VEL_K6ui5ybiaw",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gZw%3AJppngRt_wo24Shhjl0YDNjSjD46178CDOhbt3_ZlYXu3vRI9v5Znuw52UbtlSiFvD2-bTE5ghYOVb3bfZR5kug",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag_gZw%3A0B9Amvj_hOGo6SYWuTmta1pFUX9JHtoRNcu5B3pZOvobiTq_VAHaB-hquc2APjkV796TsK7SF1rhkbraswX86w",
         "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4",
         "is_active": true,
         "id": 528
@@ -6317,8 +6317,8 @@ const TAIGA_DATA = {
       "owner_extra_info": {
         "username": "Poonam",
         "full_name_display": "Poonam Gorakh Mule",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dlA%3Agwl2ftkXnFauL0JchoxdPwQj4E54TdzbNSKJH2TT-N58vw4hLgYI0MvLSKdK_K7iw-KTL-rxI5LPdmjHpOVtRg",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag2dlA%3AOEgyCbVwXcc21ja9EA5VFDviSDAQlg1kgcRyWpJJzezkdxmALYyuqKe49OQ9vFBNY8I37NvM3CCYSpoAXGPPVA",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gaA%3AfMOuXck5iGvbV2NtTpXGdXBwQAdhgSPw9s9mL5JnqC4Ndm3XzOVLYeV9ap-BJkbuvBAaOE-REb_xI26lfUB8HA",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag_gaA%3A93pUF8666O5N946H-ypySP-zkj8Ix8qSiDPHfkdCZzBloUK1Xg8tM-jE6r9y2Muj5jIk8ViH61w3vtl1ZmnoLQ",
         "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4",
         "is_active": true,
         "id": 528
@@ -7820,8 +7820,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "indra113",
         "full_name_display": "Indrajeet Goudpatil",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2dlA%3AYQz3aA9OPsApzUEWiV2sXtVHgzBEckplOfKq0rj2rmHY_X5atyPe-JnO-xg7UURCBawtJcWj5XEBdFxSzPsU5Q",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.300x300_q85_crop.png?token=ag2dlA%3A3_NeHsJGXCMEhtccRL5BsBEOfyRl-UNO962-Q25C6vr11mGB4yQHfo4pr9aDnC2Yd3BKrUkFz3ov_NTkF9XKPg",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gaQ%3AbdfJ8RhwsQiCN4buslCu9V6i00_pZV50jzYB-h_knvt1LNAhqFhrWbZbdDbmLLW65Zq6HHsoUle9ycvRoVATbw",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.300x300_q85_crop.png?token=ag_gaQ%3AA6nBuk0ntGvL_DGixqD84aFilCM0BYVHOHhPPed2um4VMQy4EpBOrzpo6zEPYdOEpWlEoiiwbBrVtX3OTpChcA",
         "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3",
         "is_active": false,
         "id": 531
@@ -8300,8 +8300,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "r.mohite",
         "full_name_display": "Rahul Mohite",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2dlA%3ALtTCLOGM5p1LEZ1bEP6J8ObZvXo8wVai_RC8tXolI5WZlNDCJj5yhHjawVz70VRGQlJ91t80C9ffmen4-AJxsg",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.300x300_q85_crop.jpg?token=ag2dlA%3AIGyB-UR4WctgeIIfLv_GSNsn7Uog_PVsIlTHwDL-_YfPEJxsO7v2MwzdY8aXtTxIQKSRfz1o_gXuySZzzjw6aA",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_gaQ%3AbuF6KNZ5B57wgDDt300kURoaer1Bol4Lmn8AExbOc0i3M4OH0h3DlZHpjN_bXmm-8R9UBN-g4RmHhBK0ocSxpA",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.300x300_q85_crop.jpg?token=ag_gaQ%3A8szIslarUtIuaY1c7lgdl_4MElICeskz5lV3A-A4rJ3LaZtmzq_1jaejVLm31A5zWW9tNGEN8L-_-NdAuV-xwA",
         "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f",
         "is_active": true,
         "id": 262
@@ -8440,8 +8440,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "r.mohite",
         "full_name_display": "Rahul Mohite",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2dlA%3ALtTCLOGM5p1LEZ1bEP6J8ObZvXo8wVai_RC8tXolI5WZlNDCJj5yhHjawVz70VRGQlJ91t80C9ffmen4-AJxsg",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.300x300_q85_crop.jpg?token=ag2dlA%3AIGyB-UR4WctgeIIfLv_GSNsn7Uog_PVsIlTHwDL-_YfPEJxsO7v2MwzdY8aXtTxIQKSRfz1o_gXuySZzzjw6aA",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_gaQ%3AbuF6KNZ5B57wgDDt300kURoaer1Bol4Lmn8AExbOc0i3M4OH0h3DlZHpjN_bXmm-8R9UBN-g4RmHhBK0ocSxpA",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.300x300_q85_crop.jpg?token=ag_gaQ%3A8szIslarUtIuaY1c7lgdl_4MElICeskz5lV3A-A4rJ3LaZtmzq_1jaejVLm31A5zWW9tNGEN8L-_-NdAuV-xwA",
         "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f",
         "is_active": true,
         "id": 262
@@ -8720,8 +8720,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "pravin",
         "full_name_display": "Pravin Linge",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/d/7/9/4/8fc71a1ced8e4557e13f76cfc46ffbb93f6a204a5447b535599767c17882/pl.jpeg.80x80_q85_crop.jpg?token=ag2dlA%3AMC6yFbRuTgXOVQu3-KfXbNNY4QTUhZoZaRQqHExd2FbxmscqziokBi3sqRv_D066YEJ4BhczotUc-YVEjClizw",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/d/7/9/4/8fc71a1ced8e4557e13f76cfc46ffbb93f6a204a5447b535599767c17882/pl.jpeg.300x300_q85_crop.jpg?token=ag2dlA%3A-IV8ieHyctUj-hQC6dlPV6ew1fbR20aeLqgkUlNhFOxBhv37B0dMNm4BP21V1THRdP8LOZG1L2DDjcJcbEmL6w",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/d/7/9/4/8fc71a1ced8e4557e13f76cfc46ffbb93f6a204a5447b535599767c17882/pl.jpeg.80x80_q85_crop.jpg?token=ag_gaQ%3A84D4vg5XYHi-79U5gYiV1HgL-_0aZe2FITsvDI_4xL1sBq_9tM67iQAPI4fMGS8eGabtpzb3dxc_EzjVBC2FAA",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/d/7/9/4/8fc71a1ced8e4557e13f76cfc46ffbb93f6a204a5447b535599767c17882/pl.jpeg.300x300_q85_crop.jpg?token=ag_gaQ%3AfFnZxwiKuMQKSioaTxZeA7jqvRVtjZU5B15dRVbXWJI5IxHfjqjM7bgrnqJq9sYaztwotB3XUenBONashOsc2Q",
         "gravatar_id": "184d18618b4298875a30b3336f5da972",
         "is_active": true,
         "id": 243
@@ -8789,8 +8789,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "r.mohite",
         "full_name_display": "Rahul Mohite",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2dlA%3ALtTCLOGM5p1LEZ1bEP6J8ObZvXo8wVai_RC8tXolI5WZlNDCJj5yhHjawVz70VRGQlJ91t80C9ffmen4-AJxsg",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.300x300_q85_crop.jpg?token=ag2dlA%3AIGyB-UR4WctgeIIfLv_GSNsn7Uog_PVsIlTHwDL-_YfPEJxsO7v2MwzdY8aXtTxIQKSRfz1o_gXuySZzzjw6aA",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_gaQ%3AbuF6KNZ5B57wgDDt300kURoaer1Bol4Lmn8AExbOc0i3M4OH0h3DlZHpjN_bXmm-8R9UBN-g4RmHhBK0ocSxpA",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.300x300_q85_crop.jpg?token=ag_gaQ%3A8szIslarUtIuaY1c7lgdl_4MElICeskz5lV3A-A4rJ3LaZtmzq_1jaejVLm31A5zWW9tNGEN8L-_-NdAuV-xwA",
         "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f",
         "is_active": true,
         "id": 262
@@ -8858,8 +8858,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "r.mohite",
         "full_name_display": "Rahul Mohite",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2dlA%3ALtTCLOGM5p1LEZ1bEP6J8ObZvXo8wVai_RC8tXolI5WZlNDCJj5yhHjawVz70VRGQlJ91t80C9ffmen4-AJxsg",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.300x300_q85_crop.jpg?token=ag2dlA%3AIGyB-UR4WctgeIIfLv_GSNsn7Uog_PVsIlTHwDL-_YfPEJxsO7v2MwzdY8aXtTxIQKSRfz1o_gXuySZzzjw6aA",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_gaQ%3AbuF6KNZ5B57wgDDt300kURoaer1Bol4Lmn8AExbOc0i3M4OH0h3DlZHpjN_bXmm-8R9UBN-g4RmHhBK0ocSxpA",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.300x300_q85_crop.jpg?token=ag_gaQ%3A8szIslarUtIuaY1c7lgdl_4MElICeskz5lV3A-A4rJ3LaZtmzq_1jaejVLm31A5zWW9tNGEN8L-_-NdAuV-xwA",
         "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f",
         "is_active": true,
         "id": 262
@@ -8929,8 +8929,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "pratap123",
         "full_name_display": "Pratap Kalidas Khadap",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dlA%3Aqq-4OqNm6aCLR6KmEuwEVyCR0RFwwElhKjk_EoVlcWd_D2snYGFKdXTk0V_pf7BpJGv4VsQR5PESgcB-3zX-vA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.300x300_q85_crop.png?token=ag2dlA%3A-ndV_ojbQGe0JuMMLWEOM6_9xGjlJiXJa5e2weiF3zhWN91Kr_U2sYK_vtI_BVhSlbjRUaCUAAbAznZvKBJgRw",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gaQ%3ARTsKiiqg8eAWmMTRLMbx4lZvsfji0jWbLDDb42BlKruDZNy8s9DOuSQnHW-3ZCeruzznpkyx0PjJhlCDpRaxWw",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.300x300_q85_crop.png?token=ag_gaQ%3AyMbdlx3iKYWWQrtinDkkS1OArt2dDuCVBKf1nc-54yseOD8l08SZ0H4_qlwLBo1lKTPuxUc9Wu8ioTvvkkM6ug",
         "gravatar_id": "4d980be96df57bc570962db8515929ff",
         "is_active": true,
         "id": 481
@@ -10550,8 +10550,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlA%3APMSnYpOue3QcONsqE5Aq7fPKZeOlgM9RxL6hD0ObbLdL6sGBRVpmpX_ykn5LKHfEKq1e2jrRjBIvI3y4jTaQ6Q",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlA%3AqcmvWdx38soEa0OuGUNVmpASANrbUTyzSyXoSpImLTNF1gGv2ICQ80n3gc2mkOE6CiZXSneht4U4Q1eHpmxLDQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gaQ%3AaFcEYg3aeTRer48Jsk9BDKzKoZcQtVoPEHXbC_a0aRbAtOIpu7FiA7n2w7OJjxfe7f8T8Ov8AT_pHHkpUm9oGw",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gaQ%3AZpUPFMf76DKm5UrrfpvzePvfYkqgjzwNbUS-sNYkfX7FD19JAjzaV3qY-ZoVUzlJFYaLjihuQtKZBfnmfxf5wQ",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -10621,8 +10621,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlA%3APMSnYpOue3QcONsqE5Aq7fPKZeOlgM9RxL6hD0ObbLdL6sGBRVpmpX_ykn5LKHfEKq1e2jrRjBIvI3y4jTaQ6Q",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlA%3AqcmvWdx38soEa0OuGUNVmpASANrbUTyzSyXoSpImLTNF1gGv2ICQ80n3gc2mkOE6CiZXSneht4U4Q1eHpmxLDQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gaQ%3AaFcEYg3aeTRer48Jsk9BDKzKoZcQtVoPEHXbC_a0aRbAtOIpu7FiA7n2w7OJjxfe7f8T8Ov8AT_pHHkpUm9oGw",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gaQ%3AZpUPFMf76DKm5UrrfpvzePvfYkqgjzwNbUS-sNYkfX7FD19JAjzaV3qY-ZoVUzlJFYaLjihuQtKZBfnmfxf5wQ",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -10759,8 +10759,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlA%3APMSnYpOue3QcONsqE5Aq7fPKZeOlgM9RxL6hD0ObbLdL6sGBRVpmpX_ykn5LKHfEKq1e2jrRjBIvI3y4jTaQ6Q",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlA%3AqcmvWdx38soEa0OuGUNVmpASANrbUTyzSyXoSpImLTNF1gGv2ICQ80n3gc2mkOE6CiZXSneht4U4Q1eHpmxLDQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gaQ%3AaFcEYg3aeTRer48Jsk9BDKzKoZcQtVoPEHXbC_a0aRbAtOIpu7FiA7n2w7OJjxfe7f8T8Ov8AT_pHHkpUm9oGw",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gaQ%3AZpUPFMf76DKm5UrrfpvzePvfYkqgjzwNbUS-sNYkfX7FD19JAjzaV3qY-ZoVUzlJFYaLjihuQtKZBfnmfxf5wQ",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -12349,8 +12349,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlA%3APMSnYpOue3QcONsqE5Aq7fPKZeOlgM9RxL6hD0ObbLdL6sGBRVpmpX_ykn5LKHfEKq1e2jrRjBIvI3y4jTaQ6Q",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlA%3AqcmvWdx38soEa0OuGUNVmpASANrbUTyzSyXoSpImLTNF1gGv2ICQ80n3gc2mkOE6CiZXSneht4U4Q1eHpmxLDQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gaQ%3AaFcEYg3aeTRer48Jsk9BDKzKoZcQtVoPEHXbC_a0aRbAtOIpu7FiA7n2w7OJjxfe7f8T8Ov8AT_pHHkpUm9oGw",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gaQ%3AZpUPFMf76DKm5UrrfpvzePvfYkqgjzwNbUS-sNYkfX7FD19JAjzaV3qY-ZoVUzlJFYaLjihuQtKZBfnmfxf5wQ",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -12907,8 +12907,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.dhotre",
         "full_name_display": "Saurabh Ashok Dhotre",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/e/c/0/06d926038b772a3da86afee8f08c10dbdb9376dedbce11ca8e657cb3c598/img_20220521_093756.jpg.80x80_q85_crop.jpg?token=ag2dlA%3APm0LTvJOwH4rv4tnaU4IQKBIXtQp4WIr-2A13rOyU8VbGYZEBBQsOgfga-gIHy2DLU247txM_-e6JsGhMf2cnA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/e/c/0/06d926038b772a3da86afee8f08c10dbdb9376dedbce11ca8e657cb3c598/img_20220521_093756.jpg.300x300_q85_crop.jpg?token=ag2dlA%3AFUB2eH5AkQ6IhOgZy0h2N6xPiXO1j2GOnoFX24oALfkvlQ_JDYqC8BMH6NTuHxBGsRKztSWtAMGWyjiIMs3pyw",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/e/c/0/06d926038b772a3da86afee8f08c10dbdb9376dedbce11ca8e657cb3c598/img_20220521_093756.jpg.80x80_q85_crop.jpg?token=ag_gaQ%3ALrqBHb8x0R3KHLeyuH5NbXw26UT_0NyECPjLW2tBmkxIw_zMPAMUQGRsxcqdWqqJQyyQcgjwtej7JVGWAM9Jxw",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/e/c/0/06d926038b772a3da86afee8f08c10dbdb9376dedbce11ca8e657cb3c598/img_20220521_093756.jpg.300x300_q85_crop.jpg?token=ag_gaQ%3AvD16Jq1D5yZRyaBu1rxNMlfSfDzRpY5GUjg4jx9-5A16hUefeGDAbLg8ARb7JtZANIj1Yk_wNiTJTw6bwyJWwA",
         "gravatar_id": "700de94be1b505445e97b9ac69cc2343",
         "is_active": false,
         "id": 512
@@ -13118,8 +13118,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlA%3APMSnYpOue3QcONsqE5Aq7fPKZeOlgM9RxL6hD0ObbLdL6sGBRVpmpX_ykn5LKHfEKq1e2jrRjBIvI3y4jTaQ6Q",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlA%3AqcmvWdx38soEa0OuGUNVmpASANrbUTyzSyXoSpImLTNF1gGv2ICQ80n3gc2mkOE6CiZXSneht4U4Q1eHpmxLDQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gaQ%3AaFcEYg3aeTRer48Jsk9BDKzKoZcQtVoPEHXbC_a0aRbAtOIpu7FiA7n2w7OJjxfe7f8T8Ov8AT_pHHkpUm9oGw",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gaQ%3AZpUPFMf76DKm5UrrfpvzePvfYkqgjzwNbUS-sNYkfX7FD19JAjzaV3qY-ZoVUzlJFYaLjihuQtKZBfnmfxf5wQ",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -13327,8 +13327,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlA%3APMSnYpOue3QcONsqE5Aq7fPKZeOlgM9RxL6hD0ObbLdL6sGBRVpmpX_ykn5LKHfEKq1e2jrRjBIvI3y4jTaQ6Q",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlA%3AqcmvWdx38soEa0OuGUNVmpASANrbUTyzSyXoSpImLTNF1gGv2ICQ80n3gc2mkOE6CiZXSneht4U4Q1eHpmxLDQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gaQ%3AaFcEYg3aeTRer48Jsk9BDKzKoZcQtVoPEHXbC_a0aRbAtOIpu7FiA7n2w7OJjxfe7f8T8Ov8AT_pHHkpUm9oGw",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gaQ%3AZpUPFMf76DKm5UrrfpvzePvfYkqgjzwNbUS-sNYkfX7FD19JAjzaV3qY-ZoVUzlJFYaLjihuQtKZBfnmfxf5wQ",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -13954,8 +13954,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlA%3APMSnYpOue3QcONsqE5Aq7fPKZeOlgM9RxL6hD0ObbLdL6sGBRVpmpX_ykn5LKHfEKq1e2jrRjBIvI3y4jTaQ6Q",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlA%3AqcmvWdx38soEa0OuGUNVmpASANrbUTyzSyXoSpImLTNF1gGv2ICQ80n3gc2mkOE6CiZXSneht4U4Q1eHpmxLDQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gaQ%3AaFcEYg3aeTRer48Jsk9BDKzKoZcQtVoPEHXbC_a0aRbAtOIpu7FiA7n2w7OJjxfe7f8T8Ov8AT_pHHkpUm9oGw",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gaQ%3AZpUPFMf76DKm5UrrfpvzePvfYkqgjzwNbUS-sNYkfX7FD19JAjzaV3qY-ZoVUzlJFYaLjihuQtKZBfnmfxf5wQ",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -14235,8 +14235,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gag%3A4lvgWGz9WxETAw8rN0uSlCrxcwD0l1O4kPyeLKss-PIxRw6Ty4KKGPBsVqb9PVHQ7j-44vzVFrwhFLJYXESEJg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gag%3A_Cx6Q4vhKoIRj3cONkAtMkAphSinKPO9pI5Pgk_LKIq2NVuJHd0NP2u17Ff6Xbn2rpa8cIWZGTAkf6_nZ_h7oA",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -14438,8 +14438,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gag%3A4lvgWGz9WxETAw8rN0uSlCrxcwD0l1O4kPyeLKss-PIxRw6Ty4KKGPBsVqb9PVHQ7j-44vzVFrwhFLJYXESEJg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gag%3A_Cx6Q4vhKoIRj3cONkAtMkAphSinKPO9pI5Pgk_LKIq2NVuJHd0NP2u17Ff6Xbn2rpa8cIWZGTAkf6_nZ_h7oA",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -15847,8 +15847,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gag%3A4lvgWGz9WxETAw8rN0uSlCrxcwD0l1O4kPyeLKss-PIxRw6Ty4KKGPBsVqb9PVHQ7j-44vzVFrwhFLJYXESEJg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gag%3A_Cx6Q4vhKoIRj3cONkAtMkAphSinKPO9pI5Pgk_LKIq2NVuJHd0NP2u17Ff6Xbn2rpa8cIWZGTAkf6_nZ_h7oA",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -15857,8 +15857,8 @@ const TAIGA_DATA = {
       "owner_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gag%3A4lvgWGz9WxETAw8rN0uSlCrxcwD0l1O4kPyeLKss-PIxRw6Ty4KKGPBsVqb9PVHQ7j-44vzVFrwhFLJYXESEJg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gag%3A_Cx6Q4vhKoIRj3cONkAtMkAphSinKPO9pI5Pgk_LKIq2NVuJHd0NP2u17Ff6Xbn2rpa8cIWZGTAkf6_nZ_h7oA",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -16702,8 +16702,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gag%3A4lvgWGz9WxETAw8rN0uSlCrxcwD0l1O4kPyeLKss-PIxRw6Ty4KKGPBsVqb9PVHQ7j-44vzVFrwhFLJYXESEJg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gag%3A_Cx6Q4vhKoIRj3cONkAtMkAphSinKPO9pI5Pgk_LKIq2NVuJHd0NP2u17Ff6Xbn2rpa8cIWZGTAkf6_nZ_h7oA",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -16712,8 +16712,8 @@ const TAIGA_DATA = {
       "owner_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gag%3A4lvgWGz9WxETAw8rN0uSlCrxcwD0l1O4kPyeLKss-PIxRw6Ty4KKGPBsVqb9PVHQ7j-44vzVFrwhFLJYXESEJg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gag%3A_Cx6Q4vhKoIRj3cONkAtMkAphSinKPO9pI5Pgk_LKIq2NVuJHd0NP2u17Ff6Xbn2rpa8cIWZGTAkf6_nZ_h7oA",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -18731,8 +18731,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gag%3A4lvgWGz9WxETAw8rN0uSlCrxcwD0l1O4kPyeLKss-PIxRw6Ty4KKGPBsVqb9PVHQ7j-44vzVFrwhFLJYXESEJg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gag%3A_Cx6Q4vhKoIRj3cONkAtMkAphSinKPO9pI5Pgk_LKIq2NVuJHd0NP2u17Ff6Xbn2rpa8cIWZGTAkf6_nZ_h7oA",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -19148,8 +19148,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gag%3A4lvgWGz9WxETAw8rN0uSlCrxcwD0l1O4kPyeLKss-PIxRw6Ty4KKGPBsVqb9PVHQ7j-44vzVFrwhFLJYXESEJg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gag%3A_Cx6Q4vhKoIRj3cONkAtMkAphSinKPO9pI5Pgk_LKIq2NVuJHd0NP2u17Ff6Xbn2rpa8cIWZGTAkf6_nZ_h7oA",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -19229,8 +19229,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gag%3A4lvgWGz9WxETAw8rN0uSlCrxcwD0l1O4kPyeLKss-PIxRw6Ty4KKGPBsVqb9PVHQ7j-44vzVFrwhFLJYXESEJg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gag%3A_Cx6Q4vhKoIRj3cONkAtMkAphSinKPO9pI5Pgk_LKIq2NVuJHd0NP2u17Ff6Xbn2rpa8cIWZGTAkf6_nZ_h7oA",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -19310,8 +19310,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gag%3A4lvgWGz9WxETAw8rN0uSlCrxcwD0l1O4kPyeLKss-PIxRw6Ty4KKGPBsVqb9PVHQ7j-44vzVFrwhFLJYXESEJg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gag%3A_Cx6Q4vhKoIRj3cONkAtMkAphSinKPO9pI5Pgk_LKIq2NVuJHd0NP2u17Ff6Xbn2rpa8cIWZGTAkf6_nZ_h7oA",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -19475,8 +19475,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gag%3A4lvgWGz9WxETAw8rN0uSlCrxcwD0l1O4kPyeLKss-PIxRw6Ty4KKGPBsVqb9PVHQ7j-44vzVFrwhFLJYXESEJg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gag%3A_Cx6Q4vhKoIRj3cONkAtMkAphSinKPO9pI5Pgk_LKIq2NVuJHd0NP2u17Ff6Xbn2rpa8cIWZGTAkf6_nZ_h7oA",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -19944,8 +19944,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gag%3A4lvgWGz9WxETAw8rN0uSlCrxcwD0l1O4kPyeLKss-PIxRw6Ty4KKGPBsVqb9PVHQ7j-44vzVFrwhFLJYXESEJg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gag%3A_Cx6Q4vhKoIRj3cONkAtMkAphSinKPO9pI5Pgk_LKIq2NVuJHd0NP2u17Ff6Xbn2rpa8cIWZGTAkf6_nZ_h7oA",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -20109,8 +20109,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gag%3A4lvgWGz9WxETAw8rN0uSlCrxcwD0l1O4kPyeLKss-PIxRw6Ty4KKGPBsVqb9PVHQ7j-44vzVFrwhFLJYXESEJg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gag%3A_Cx6Q4vhKoIRj3cONkAtMkAphSinKPO9pI5Pgk_LKIq2NVuJHd0NP2u17Ff6Xbn2rpa8cIWZGTAkf6_nZ_h7oA",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -21022,8 +21022,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gag%3A4lvgWGz9WxETAw8rN0uSlCrxcwD0l1O4kPyeLKss-PIxRw6Ty4KKGPBsVqb9PVHQ7j-44vzVFrwhFLJYXESEJg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gag%3A_Cx6Q4vhKoIRj3cONkAtMkAphSinKPO9pI5Pgk_LKIq2NVuJHd0NP2u17Ff6Xbn2rpa8cIWZGTAkf6_nZ_h7oA",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -21091,8 +21091,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gag%3A4lvgWGz9WxETAw8rN0uSlCrxcwD0l1O4kPyeLKss-PIxRw6Ty4KKGPBsVqb9PVHQ7j-44vzVFrwhFLJYXESEJg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gag%3A_Cx6Q4vhKoIRj3cONkAtMkAphSinKPO9pI5Pgk_LKIq2NVuJHd0NP2u17Ff6Xbn2rpa8cIWZGTAkf6_nZ_h7oA",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -21160,8 +21160,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gag%3A4lvgWGz9WxETAw8rN0uSlCrxcwD0l1O4kPyeLKss-PIxRw6Ty4KKGPBsVqb9PVHQ7j-44vzVFrwhFLJYXESEJg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gag%3A_Cx6Q4vhKoIRj3cONkAtMkAphSinKPO9pI5Pgk_LKIq2NVuJHd0NP2u17Ff6Xbn2rpa8cIWZGTAkf6_nZ_h7oA",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -21669,8 +21669,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gbQ%3ApA0GwKD_M0NVwI5-15bqIZhAT5F3m7U_-fW9S5ojM-CgbFeV0BQNZn8laHiRbhmXJojK7_vYgo5cDO92HAb8Gg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gbQ%3ADzw_vaqczJBOA6XfJuMIr5r-SOZYvL2IDYsya4PKKm5mlfb7R2ZfckNHXoYRTwXvq_tDwYcSUNjh3QRu0ZR55A",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -21741,8 +21741,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlQ%3AaSVI5cKAgGSqTwMfeyxZpaOLla0YpHWbLfGyMgnbshRfCtnCfSTmxCFtha0b_FA1kB_NDrVGJhY-Z4jTfQ14VA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlQ%3A3j8bAW1HDJ6VxSoVjanA3J_SBrG0j9Jkzdo-mrZOAtHDXzO_RYub8czhDisuDFIeuXlFzf7DEp3V-0y52kl5gQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gbQ%3ApA0GwKD_M0NVwI5-15bqIZhAT5F3m7U_-fW9S5ojM-CgbFeV0BQNZn8laHiRbhmXJojK7_vYgo5cDO92HAb8Gg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gbQ%3ADzw_vaqczJBOA6XfJuMIr5r-SOZYvL2IDYsya4PKKm5mlfb7R2ZfckNHXoYRTwXvq_tDwYcSUNjh3QRu0ZR55A",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -21815,8 +21815,8 @@ const TAIGA_DATA = {
       "owner_extra_info": {
         "username": "Poonam",
         "full_name_display": "Poonam Gorakh Mule",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dlQ%3AnKYBTmTPoT4DyMMgK474yeO_fbFMWDC-coJ87qZm8SOjOIV_Vvvq1QwCa0l4aW0tcL9C3Dma1rEbILuaMyj0vA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag2dlQ%3At5hYylYZ8EdIxWZjgzre0QOYqnGi_rGv79xBhLmVditYtDIfgfbHAp96lsmKvP48Zj4KCP5miA0orGYzhCbZPQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gbQ%3Aji8W-VYHzX04Y_BlXgVo2pBOWBeboCqpbgmuMP8EeM471RyCKogdGtNZWmC_RGXQoCR9ZTJmsApwFH71tAVtUg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag_gbQ%3AVn1fI7mUx7zTpA041e0YRXw16o0E7JnicjyEW9lwmfIa_PVHTjYeMcmrs9asuPYOB06ZyFkkVZq23bssOF6CXw",
         "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4",
         "is_active": true,
         "id": 528
@@ -21877,8 +21877,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "Poonam",
         "full_name_display": "Poonam Gorakh Mule",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dlQ%3AnKYBTmTPoT4DyMMgK474yeO_fbFMWDC-coJ87qZm8SOjOIV_Vvvq1QwCa0l4aW0tcL9C3Dma1rEbILuaMyj0vA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag2dlQ%3At5hYylYZ8EdIxWZjgzre0QOYqnGi_rGv79xBhLmVditYtDIfgfbHAp96lsmKvP48Zj4KCP5miA0orGYzhCbZPQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gbQ%3Aji8W-VYHzX04Y_BlXgVo2pBOWBeboCqpbgmuMP8EeM471RyCKogdGtNZWmC_RGXQoCR9ZTJmsApwFH71tAVtUg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag_gbQ%3AVn1fI7mUx7zTpA041e0YRXw16o0E7JnicjyEW9lwmfIa_PVHTjYeMcmrs9asuPYOB06ZyFkkVZq23bssOF6CXw",
         "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4",
         "is_active": true,
         "id": 528
@@ -21887,8 +21887,8 @@ const TAIGA_DATA = {
       "owner_extra_info": {
         "username": "Poonam",
         "full_name_display": "Poonam Gorakh Mule",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dlQ%3AnKYBTmTPoT4DyMMgK474yeO_fbFMWDC-coJ87qZm8SOjOIV_Vvvq1QwCa0l4aW0tcL9C3Dma1rEbILuaMyj0vA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag2dlQ%3At5hYylYZ8EdIxWZjgzre0QOYqnGi_rGv79xBhLmVditYtDIfgfbHAp96lsmKvP48Zj4KCP5miA0orGYzhCbZPQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gbQ%3Aji8W-VYHzX04Y_BlXgVo2pBOWBeboCqpbgmuMP8EeM471RyCKogdGtNZWmC_RGXQoCR9ZTJmsApwFH71tAVtUg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag_gbQ%3AVn1fI7mUx7zTpA041e0YRXw16o0E7JnicjyEW9lwmfIa_PVHTjYeMcmrs9asuPYOB06ZyFkkVZq23bssOF6CXw",
         "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4",
         "is_active": true,
         "id": 528
@@ -21958,8 +21958,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "Poonam",
         "full_name_display": "Poonam Gorakh Mule",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dlQ%3AnKYBTmTPoT4DyMMgK474yeO_fbFMWDC-coJ87qZm8SOjOIV_Vvvq1QwCa0l4aW0tcL9C3Dma1rEbILuaMyj0vA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag2dlQ%3At5hYylYZ8EdIxWZjgzre0QOYqnGi_rGv79xBhLmVditYtDIfgfbHAp96lsmKvP48Zj4KCP5miA0orGYzhCbZPQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gbQ%3Aji8W-VYHzX04Y_BlXgVo2pBOWBeboCqpbgmuMP8EeM471RyCKogdGtNZWmC_RGXQoCR9ZTJmsApwFH71tAVtUg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag_gbQ%3AVn1fI7mUx7zTpA041e0YRXw16o0E7JnicjyEW9lwmfIa_PVHTjYeMcmrs9asuPYOB06ZyFkkVZq23bssOF6CXw",
         "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4",
         "is_active": true,
         "id": 528
@@ -21968,8 +21968,8 @@ const TAIGA_DATA = {
       "owner_extra_info": {
         "username": "Poonam",
         "full_name_display": "Poonam Gorakh Mule",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dlQ%3AnKYBTmTPoT4DyMMgK474yeO_fbFMWDC-coJ87qZm8SOjOIV_Vvvq1QwCa0l4aW0tcL9C3Dma1rEbILuaMyj0vA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag2dlQ%3At5hYylYZ8EdIxWZjgzre0QOYqnGi_rGv79xBhLmVditYtDIfgfbHAp96lsmKvP48Zj4KCP5miA0orGYzhCbZPQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gbQ%3Aji8W-VYHzX04Y_BlXgVo2pBOWBeboCqpbgmuMP8EeM471RyCKogdGtNZWmC_RGXQoCR9ZTJmsApwFH71tAVtUg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag_gbQ%3AVn1fI7mUx7zTpA041e0YRXw16o0E7JnicjyEW9lwmfIa_PVHTjYeMcmrs9asuPYOB06ZyFkkVZq23bssOF6CXw",
         "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4",
         "is_active": true,
         "id": 528
@@ -22027,8 +22027,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "Poonam",
         "full_name_display": "Poonam Gorakh Mule",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dlQ%3AnKYBTmTPoT4DyMMgK474yeO_fbFMWDC-coJ87qZm8SOjOIV_Vvvq1QwCa0l4aW0tcL9C3Dma1rEbILuaMyj0vA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag2dlQ%3At5hYylYZ8EdIxWZjgzre0QOYqnGi_rGv79xBhLmVditYtDIfgfbHAp96lsmKvP48Zj4KCP5miA0orGYzhCbZPQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gbQ%3Aji8W-VYHzX04Y_BlXgVo2pBOWBeboCqpbgmuMP8EeM471RyCKogdGtNZWmC_RGXQoCR9ZTJmsApwFH71tAVtUg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag_gbQ%3AVn1fI7mUx7zTpA041e0YRXw16o0E7JnicjyEW9lwmfIa_PVHTjYeMcmrs9asuPYOB06ZyFkkVZq23bssOF6CXw",
         "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4",
         "is_active": true,
         "id": 528
@@ -22037,8 +22037,8 @@ const TAIGA_DATA = {
       "owner_extra_info": {
         "username": "Poonam",
         "full_name_display": "Poonam Gorakh Mule",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dlQ%3AnKYBTmTPoT4DyMMgK474yeO_fbFMWDC-coJ87qZm8SOjOIV_Vvvq1QwCa0l4aW0tcL9C3Dma1rEbILuaMyj0vA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag2dlQ%3At5hYylYZ8EdIxWZjgzre0QOYqnGi_rGv79xBhLmVditYtDIfgfbHAp96lsmKvP48Zj4KCP5miA0orGYzhCbZPQ",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gbQ%3Aji8W-VYHzX04Y_BlXgVo2pBOWBeboCqpbgmuMP8EeM471RyCKogdGtNZWmC_RGXQoCR9ZTJmsApwFH71tAVtUg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag_gbQ%3AVn1fI7mUx7zTpA041e0YRXw16o0E7JnicjyEW9lwmfIa_PVHTjYeMcmrs9asuPYOB06ZyFkkVZq23bssOF6CXw",
         "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4",
         "is_active": true,
         "id": 528
@@ -22119,8 +22119,8 @@ const TAIGA_DATA = {
       "owner_extra_info": {
         "username": "Poonam",
         "full_name_display": "Poonam Gorakh Mule",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2dlg%3A8fNssVcUrH1bV8BEmoDsBkt7O-SYvDCi3ZHfrlPdI4BrDLCTKPZaDmZ-4E-pZNY3PCZ8e0HX36OALGhZOwZqZA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag2dlg%3ABT-qcZG6KuM6ILpgBpft6GjjgyKubJUBs32PzRcrAKeTZRlfPv4FhhyWdJmnpMuPnS7-5AsWSXJP-V95uBvZYg",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_gbg%3A8r2ACmXSE7WOYJugA6K2g1KANmMh5VCAx5U15WWAIv2gKZK9kFVr9XuLO8F7TkPE8OLM8Wg2lkbmE91Nb5bOQA",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.300x300_q85_crop.jpg?token=ag_gbg%3Axzvp0vfDB1oN7OV9yj_p_26oIhEBKc_trZt3lKBYKzKctNuEEL3kDU_orButmZDBWHOLePh0I-uSpCble9iN0w",
         "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4",
         "is_active": true,
         "id": 528
@@ -22171,8 +22171,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlg%3ALl7OFqM_3moR0r8Jaf4kHBx3El1qlEv5b2Ju5cbQc_w9JxU8mV8149EJxNGWCBqhhRkr4ukvLUk22l8C97QZyA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlg%3AALNrnHRbhuaQaqoTWJ8AELaztNzhK1ND3Ydn7qpm_waN0HPHgi9snrdNoPMVZMKTeSoBnelPZWWdNtyOhQmXig",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gbg%3Am5o911F0AX6ZQlgp2Tq511mZHUWoOZrIOCkj-KGSHNVUN5z-jFQmSflS5uqzpvB3PLcnbwLstcXCGupQzNDkkA",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gbg%3AEp133A_09ipN22FuoekRpthiAL52oRWjgtcNg1QinkR4CeGtFwPxz05xhB8VuufuFWqDiwiFHoq7e_QBu5F0_w",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -22235,8 +22235,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlg%3ALl7OFqM_3moR0r8Jaf4kHBx3El1qlEv5b2Ju5cbQc_w9JxU8mV8149EJxNGWCBqhhRkr4ukvLUk22l8C97QZyA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlg%3AALNrnHRbhuaQaqoTWJ8AELaztNzhK1ND3Ydn7qpm_waN0HPHgi9snrdNoPMVZMKTeSoBnelPZWWdNtyOhQmXig",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gbg%3Am5o911F0AX6ZQlgp2Tq511mZHUWoOZrIOCkj-KGSHNVUN5z-jFQmSflS5uqzpvB3PLcnbwLstcXCGupQzNDkkA",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gbg%3AEp133A_09ipN22FuoekRpthiAL52oRWjgtcNg1QinkR4CeGtFwPxz05xhB8VuufuFWqDiwiFHoq7e_QBu5F0_w",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -22361,8 +22361,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "s.kumar",
         "full_name_display": "Suraj Kumar",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dlg%3ALl7OFqM_3moR0r8Jaf4kHBx3El1qlEv5b2Ju5cbQc_w9JxU8mV8149EJxNGWCBqhhRkr4ukvLUk22l8C97QZyA",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag2dlg%3AALNrnHRbhuaQaqoTWJ8AELaztNzhK1ND3Ydn7qpm_waN0HPHgi9snrdNoPMVZMKTeSoBnelPZWWdNtyOhQmXig",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gbg%3Am5o911F0AX6ZQlgp2Tq511mZHUWoOZrIOCkj-KGSHNVUN5z-jFQmSflS5uqzpvB3PLcnbwLstcXCGupQzNDkkA",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.300x300_q85_crop.png?token=ag_gbg%3AEp133A_09ipN22FuoekRpthiAL52oRWjgtcNg1QinkR4CeGtFwPxz05xhB8VuufuFWqDiwiFHoq7e_QBu5F0_w",
         "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2",
         "is_active": true,
         "id": 502
@@ -23240,8 +23240,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "pratap123",
         "full_name_display": "Pratap Kalidas Khadap",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dlg%3AgGSRuQlOuBgpUn1m4pax2yFy1Px-H0dPohokTjHRtu-3Eji-1MPP00sY_O48ofIuOPqLjj_jaXmTA9cgWK7uyg",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.300x300_q85_crop.png?token=ag2dlg%3A63mhNsL--vymdscomsnGkCZ2wiUVhPuDSNlxQXcFGDp2H0SyKKQQV4S5kFkugA0Zb0W1Wo_v-w3jPZHyL2-yIg",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gbg%3AOIyR3OE5yMaslmyySGCbqCqGeM3UlLiwqaRDtNz1dMXVnDTpI9o4H9DdhcRVD2GHdPkWwWPVIYZdSSQUritNxg",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.300x300_q85_crop.png?token=ag_gbg%3AtBIbgN6jERCRgUR9f1bhM4aA0AvhhBqXeu0LgvZxbUHSZmqxYqt9U5jObKjmgm-jk1NuSmwcbwznaHvl97mtTg",
         "gravatar_id": "4d980be96df57bc570962db8515929ff",
         "is_active": true,
         "id": 481
@@ -23934,8 +23934,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "r.mohite",
         "full_name_display": "Rahul Mohite",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2dlg%3Ae77jSgkkmyFyCnNFNuC63JkJMH0_v1V6-HTtTxcygJnyYQ6NOKwOVTlHq-HvI1evjE5LiPRTWtnbFpyuLc-S8Q",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.300x300_q85_crop.jpg?token=ag2dlg%3A3P39n7ELpLVAbwbQUgHzm_Wo0YApDmETwyeQjASEAuZ8KJpuxjLAw_5MGLFqeHNGUKHM45cFMFpO-sz7bedutw",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_gbg%3AiWHEeVw243qJY2YItTp7LqWKfBzokjv7Vj4De7MBMctXduzJE-MZT28gP3b2uuhp_H5xXXqmktofCzr7USv0ng",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.300x300_q85_crop.jpg?token=ag_gbg%3AImrfBi7tsJIoMswKy15aOoBwD18AMYBrMbvIpQib72yQq_x3-0zwpBXHBiWeR94eoWA4iyVUNFqYegksPxMVww",
         "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f",
         "is_active": true,
         "id": 262
@@ -24118,8 +24118,8 @@ const TAIGA_DATA = {
       "assigned_to_extra_info": {
         "username": "r.mohite",
         "full_name_display": "Rahul Mohite",
-        "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2dlg%3Ae77jSgkkmyFyCnNFNuC63JkJMH0_v1V6-HTtTxcygJnyYQ6NOKwOVTlHq-HvI1evjE5LiPRTWtnbFpyuLc-S8Q",
-        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.300x300_q85_crop.jpg?token=ag2dlg%3A3P39n7ELpLVAbwbQUgHzm_Wo0YApDmETwyeQjASEAuZ8KJpuxjLAw_5MGLFqeHNGUKHM45cFMFpO-sz7bedutw",
+        "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_gbg%3AiWHEeVw243qJY2YItTp7LqWKfBzokjv7Vj4De7MBMctXduzJE-MZT28gP3b2uuhp_H5xXXqmktofCzr7USv0ng",
+        "big_photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.300x300_q85_crop.jpg?token=ag_gbg%3AImrfBi7tsJIoMswKy15aOoBwD18AMYBrMbvIpQib72yQq_x3-0zwpBXHBiWeR94eoWA4iyVUNFqYegksPxMVww",
         "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f",
         "is_active": true,
         "id": 262
@@ -26538,7 +26538,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2drQ%3A_4E57Y838todX6m9pOu2t316gj8lvYoiy6HvyouPH4f2jluqiJGgCvjUFDdDFof-RrCIjvB1cFObVetsspadxw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gkg%3AzpAupRTx0rBt8pQJKOXq4bHdKAWJCUrC7bwzRAOn8GI0cwpqcnvKYsDwxXifqV_3rnzgT3xYUZxO_3aokujxvw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -26610,7 +26610,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2drQ%3A_4E57Y838todX6m9pOu2t316gj8lvYoiy6HvyouPH4f2jluqiJGgCvjUFDdDFof-RrCIjvB1cFObVetsspadxw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gkg%3AzpAupRTx0rBt8pQJKOXq4bHdKAWJCUrC7bwzRAOn8GI0cwpqcnvKYsDwxXifqV_3rnzgT3xYUZxO_3aokujxvw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -26830,7 +26830,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2dsg%3AGRFy86PQPMwvFbUkFgY9Ffx3VpTh_MMcZS4n8FiWWN9-Sqt8-_Eo--9HIz24Gek1qylu_TxdQyXMyEj76eGtBQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gmg%3AXV0rzjazM55XIB-gVzA0x8VWog5oBdQlr3OE_RXXRPzBGyBenc5ZH1sL9Dj-gh6bsW-rjBZkdC0QN0PvSttTKg",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -26870,7 +26870,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2dsg%3AGRFy86PQPMwvFbUkFgY9Ffx3VpTh_MMcZS4n8FiWWN9-Sqt8-_Eo--9HIz24Gek1qylu_TxdQyXMyEj76eGtBQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gmg%3AXV0rzjazM55XIB-gVzA0x8VWog5oBdQlr3OE_RXXRPzBGyBenc5ZH1sL9Dj-gh6bsW-rjBZkdC0QN0PvSttTKg",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -26911,7 +26911,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2dsg%3AGRFy86PQPMwvFbUkFgY9Ffx3VpTh_MMcZS4n8FiWWN9-Sqt8-_Eo--9HIz24Gek1qylu_TxdQyXMyEj76eGtBQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gmg%3AXV0rzjazM55XIB-gVzA0x8VWog5oBdQlr3OE_RXXRPzBGyBenc5ZH1sL9Dj-gh6bsW-rjBZkdC0QN0PvSttTKg",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -27116,7 +27116,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2dsw%3AyTqUwWjX1xuz--uulXZuIIdZNuGDrpkUgopS2TxUrmC0KVdB28bl5aOKuQVjbY95K9GEBuBhMdn0scpO0UrAOQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gnA%3Aubug94UPgEDzPQyc6r8SdGSWXBrDvJUhHVP_DTXf85re_oh0vrFqkeMc-gw7rA-gNyAoOiUalR43adFo5ryLEA",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -27156,7 +27156,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2dsw%3AyTqUwWjX1xuz--uulXZuIIdZNuGDrpkUgopS2TxUrmC0KVdB28bl5aOKuQVjbY95K9GEBuBhMdn0scpO0UrAOQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gnA%3Aubug94UPgEDzPQyc6r8SdGSWXBrDvJUhHVP_DTXf85re_oh0vrFqkeMc-gw7rA-gNyAoOiUalR43adFo5ryLEA",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -27183,7 +27183,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2dsw%3AyTqUwWjX1xuz--uulXZuIIdZNuGDrpkUgopS2TxUrmC0KVdB28bl5aOKuQVjbY95K9GEBuBhMdn0scpO0UrAOQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gnA%3Aubug94UPgEDzPQyc6r8SdGSWXBrDvJUhHVP_DTXf85re_oh0vrFqkeMc-gw7rA-gNyAoOiUalR43adFo5ryLEA",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -27351,7 +27351,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2dsw%3AyTqUwWjX1xuz--uulXZuIIdZNuGDrpkUgopS2TxUrmC0KVdB28bl5aOKuQVjbY95K9GEBuBhMdn0scpO0UrAOQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gnQ%3AbV4Zmcb5cKB7JAJ7FV3i7MUA1XJSlPQA7dt0sYSYK_9h59szycPwz99GEqiw4_RAOwNF_UeV1No2fP6xz4mv8w",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -27391,7 +27391,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2dsw%3AyTqUwWjX1xuz--uulXZuIIdZNuGDrpkUgopS2TxUrmC0KVdB28bl5aOKuQVjbY95K9GEBuBhMdn0scpO0UrAOQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gnQ%3AbV4Zmcb5cKB7JAJ7FV3i7MUA1XJSlPQA7dt0sYSYK_9h59szycPwz99GEqiw4_RAOwNF_UeV1No2fP6xz4mv8w",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -27432,7 +27432,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2dsw%3AyTqUwWjX1xuz--uulXZuIIdZNuGDrpkUgopS2TxUrmC0KVdB28bl5aOKuQVjbY95K9GEBuBhMdn0scpO0UrAOQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gnQ%3AbV4Zmcb5cKB7JAJ7FV3i7MUA1XJSlPQA7dt0sYSYK_9h59szycPwz99GEqiw4_RAOwNF_UeV1No2fP6xz4mv8w",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -29794,7 +29794,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2duQ%3A2fqvgmrWCnrLqr_vIvFVWKl8RUE7WIyXRM0f9yRnVPO-r_99bNUHup56hBdFZmjHVanUPOLv6RuVMwsmrgp0xg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gpw%3AjZH3x3GDV0tO9FuFRBpNAtSkmrNoTb1XSs0aqIcYxlUdB6xBaf2GsUwuCre-mIvYhx3euG-AlRLdhenOkIbT8g",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -29821,7 +29821,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2duQ%3A2fqvgmrWCnrLqr_vIvFVWKl8RUE7WIyXRM0f9yRnVPO-r_99bNUHup56hBdFZmjHVanUPOLv6RuVMwsmrgp0xg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gpw%3AjZH3x3GDV0tO9FuFRBpNAtSkmrNoTb1XSs0aqIcYxlUdB6xBaf2GsUwuCre-mIvYhx3euG-AlRLdhenOkIbT8g",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -29944,7 +29944,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2duQ%3A2fqvgmrWCnrLqr_vIvFVWKl8RUE7WIyXRM0f9yRnVPO-r_99bNUHup56hBdFZmjHVanUPOLv6RuVMwsmrgp0xg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gqA%3AGPoNoGDuOATXXhgLwBqAlobaULYzCkjzVWXsqpp3PMh4Qbw9arAYlA78CwdU9REwJi5nLJ2UwwB0QTit-b2cug",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -29984,7 +29984,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2duQ%3A2fqvgmrWCnrLqr_vIvFVWKl8RUE7WIyXRM0f9yRnVPO-r_99bNUHup56hBdFZmjHVanUPOLv6RuVMwsmrgp0xg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gqA%3AGPoNoGDuOATXXhgLwBqAlobaULYzCkjzVWXsqpp3PMh4Qbw9arAYlA78CwdU9REwJi5nLJ2UwwB0QTit-b2cug",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -30025,7 +30025,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2duQ%3A2fqvgmrWCnrLqr_vIvFVWKl8RUE7WIyXRM0f9yRnVPO-r_99bNUHup56hBdFZmjHVanUPOLv6RuVMwsmrgp0xg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gqA%3AGPoNoGDuOATXXhgLwBqAlobaULYzCkjzVWXsqpp3PMh4Qbw9arAYlA78CwdU9REwJi5nLJ2UwwB0QTit-b2cug",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -30062,7 +30062,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2duQ%3A2fqvgmrWCnrLqr_vIvFVWKl8RUE7WIyXRM0f9yRnVPO-r_99bNUHup56hBdFZmjHVanUPOLv6RuVMwsmrgp0xg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_gqA%3AGPoNoGDuOATXXhgLwBqAlobaULYzCkjzVWXsqpp3PMh4Qbw9arAYlA78CwdU9REwJi5nLJ2UwwB0QTit-b2cug",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -30970,7 +30970,7 @@ const TAIGA_DATA = {
             "pk": 243,
             "username": "pravin",
             "name": "Pravin Linge",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/d/7/9/4/8fc71a1ced8e4557e13f76cfc46ffbb93f6a204a5447b535599767c17882/pl.jpeg.80x80_q85_crop.jpg?token=ag2dvg%3Ayet5Wo6lBN_6bdpEDY9SEYONUAOsVW0XsBxNas49opjP_dH5aXSsci0GZkFcIctH0WT55bgLxcDej58hP2oioA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/d/7/9/4/8fc71a1ced8e4557e13f76cfc46ffbb93f6a204a5447b535599767c17882/pl.jpeg.80x80_q85_crop.jpg?token=ag_gtg%3A6rIvruxsrxi1Kuai9sjRCM84i4c8id6RlemBWgCDXuZD9qTFYVCmjH3RiSAI5PhXEBmuxRPGZ1x6EWK_BAKMaA",
             "is_active": true,
             "gravatar_id": "184d18618b4298875a30b3336f5da972"
           },
@@ -31183,7 +31183,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2dvw%3ABqEia-m3nKiezHDZeMIHWNscaBo150osoABoYFDIY5awq0qy8xyvehtNO0dys4CpbfUexkVoux2Ycjf0IgOrOQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_guA%3AyRGADDzKwVwaofb_AnSDPoav3Pxn-BVc1-LJ9FsvlqqcP-7LFnB8AoJmbIbvmW5zdwQp_80rL28_ABYRM9JBgg",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -31251,7 +31251,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dvw%3A3lS4Hjxx9NIJOOhBOBdfc4duCJ6WUveg6AqtDG58KA4VWV8HRgBG0UkMZzM4GqRX6BFqXnDpEWosrTpreUNUfg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_guQ%3A_UesRezSlbzdUgZzQA3es6CiPlHO7jGS8H2WUXMbGT4cmYu-ZIQjIXOs-7Nwo2YcQ7W3jL5PcBcaIu6HyE11AQ",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -32715,7 +32715,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dww%3AAaeSOnaNZkhz3thIjHWckiXQVscX4wvgMXN6l_aChtz-o7lLi5qu_6kV42innOyLTWti_Co5G0DTLuuD939ndQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gww%3AtWAQj4j06F46KAb6j3HTtCmQNF5LOGiYiwQkRVwctuSjVtW4Fe4VcHfD2NWGM7WIS1uNNAMF-QtRJRPo1vegFw",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -32755,7 +32755,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dww%3AAaeSOnaNZkhz3thIjHWckiXQVscX4wvgMXN6l_aChtz-o7lLi5qu_6kV42innOyLTWti_Co5G0DTLuuD939ndQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gww%3AtWAQj4j06F46KAb6j3HTtCmQNF5LOGiYiwQkRVwctuSjVtW4Fe4VcHfD2NWGM7WIS1uNNAMF-QtRJRPo1vegFw",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -32796,7 +32796,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dww%3AAaeSOnaNZkhz3thIjHWckiXQVscX4wvgMXN6l_aChtz-o7lLi5qu_6kV42innOyLTWti_Co5G0DTLuuD939ndQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gww%3AtWAQj4j06F46KAb6j3HTtCmQNF5LOGiYiwQkRVwctuSjVtW4Fe4VcHfD2NWGM7WIS1uNNAMF-QtRJRPo1vegFw",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -32823,7 +32823,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dww%3AAaeSOnaNZkhz3thIjHWckiXQVscX4wvgMXN6l_aChtz-o7lLi5qu_6kV42innOyLTWti_Co5G0DTLuuD939ndQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gww%3AtWAQj4j06F46KAb6j3HTtCmQNF5LOGiYiwQkRVwctuSjVtW4Fe4VcHfD2NWGM7WIS1uNNAMF-QtRJRPo1vegFw",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -33806,7 +33806,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dxg%3AYOx65swNuSxfceVmRJhLC27s2EUoLd7Nhbzu6FK3MwN7yfeA7zPEocJN4EpFrNddCYJ3kXsC_UyoFXZYhy00EQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gxg%3AI1Q2iUR0aQebLkf1AxqIhvPzLVoeJGOd7eQKAX6Vnvh4oqBV67xixAyJgTnAoLIe65w7BUow6UiQcCWP9AEOmw",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -33846,7 +33846,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dxg%3AYOx65swNuSxfceVmRJhLC27s2EUoLd7Nhbzu6FK3MwN7yfeA7zPEocJN4EpFrNddCYJ3kXsC_UyoFXZYhy00EQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gxg%3AI1Q2iUR0aQebLkf1AxqIhvPzLVoeJGOd7eQKAX6Vnvh4oqBV67xixAyJgTnAoLIe65w7BUow6UiQcCWP9AEOmw",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -33887,7 +33887,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dxg%3AYOx65swNuSxfceVmRJhLC27s2EUoLd7Nhbzu6FK3MwN7yfeA7zPEocJN4EpFrNddCYJ3kXsC_UyoFXZYhy00EQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gxg%3AI1Q2iUR0aQebLkf1AxqIhvPzLVoeJGOd7eQKAX6Vnvh4oqBV67xixAyJgTnAoLIe65w7BUow6UiQcCWP9AEOmw",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -33914,7 +33914,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dxg%3AYOx65swNuSxfceVmRJhLC27s2EUoLd7Nhbzu6FK3MwN7yfeA7zPEocJN4EpFrNddCYJ3kXsC_UyoFXZYhy00EQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gxg%3AI1Q2iUR0aQebLkf1AxqIhvPzLVoeJGOd7eQKAX6Vnvh4oqBV67xixAyJgTnAoLIe65w7BUow6UiQcCWP9AEOmw",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -35007,7 +35007,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dyA%3A7ug-gJv5cFzWEw98Cl6xBiHgrpMdaARCHHzgNmwPG4W22lPAJq0N9MH3V7Ej9x5-trjNQsfF41zYNUK_D7UtsA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gyg%3AMJ_pHlNEy4t1ZICbH_w_Wm-ytCXDMumfLGKVVgP9ubwVJvy4yYaAKH8TewCN9DvaijQtPvZGTpYWVpiErWovxw",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -35034,7 +35034,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dyA%3A7ug-gJv5cFzWEw98Cl6xBiHgrpMdaARCHHzgNmwPG4W22lPAJq0N9MH3V7Ej9x5-trjNQsfF41zYNUK_D7UtsA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gyg%3AMJ_pHlNEy4t1ZICbH_w_Wm-ytCXDMumfLGKVVgP9ubwVJvy4yYaAKH8TewCN9DvaijQtPvZGTpYWVpiErWovxw",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -35074,7 +35074,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dyA%3A7ug-gJv5cFzWEw98Cl6xBiHgrpMdaARCHHzgNmwPG4W22lPAJq0N9MH3V7Ej9x5-trjNQsfF41zYNUK_D7UtsA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gyg%3AMJ_pHlNEy4t1ZICbH_w_Wm-ytCXDMumfLGKVVgP9ubwVJvy4yYaAKH8TewCN9DvaijQtPvZGTpYWVpiErWovxw",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -35115,7 +35115,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dyA%3A7ug-gJv5cFzWEw98Cl6xBiHgrpMdaARCHHzgNmwPG4W22lPAJq0N9MH3V7Ej9x5-trjNQsfF41zYNUK_D7UtsA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gyg%3AMJ_pHlNEy4t1ZICbH_w_Wm-ytCXDMumfLGKVVgP9ubwVJvy4yYaAKH8TewCN9DvaijQtPvZGTpYWVpiErWovxw",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -35387,7 +35387,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dyQ%3AAMfLZgFS7OVfSQwdOLE34oJjWzUCsm_3GuvtPh86jIu-1E0ZA3Mbas6FLeVJaQZq_QtNP6m5neXb_2Etk-pneQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gyw%3AumbxtAtTVF-E_k1JzcrKVy5TyscyBVr4B9Spoq5aowEuzTAQRQq3lIO5ggNnLtLoO0uOIqB2-bXOx3nZ5HhSOA",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -35427,7 +35427,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dyQ%3AAMfLZgFS7OVfSQwdOLE34oJjWzUCsm_3GuvtPh86jIu-1E0ZA3Mbas6FLeVJaQZq_QtNP6m5neXb_2Etk-pneQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gyw%3AumbxtAtTVF-E_k1JzcrKVy5TyscyBVr4B9Spoq5aowEuzTAQRQq3lIO5ggNnLtLoO0uOIqB2-bXOx3nZ5HhSOA",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -35454,7 +35454,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dyQ%3AAMfLZgFS7OVfSQwdOLE34oJjWzUCsm_3GuvtPh86jIu-1E0ZA3Mbas6FLeVJaQZq_QtNP6m5neXb_2Etk-pneQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gyw%3AumbxtAtTVF-E_k1JzcrKVy5TyscyBVr4B9Spoq5aowEuzTAQRQq3lIO5ggNnLtLoO0uOIqB2-bXOx3nZ5HhSOA",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -35495,7 +35495,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dyQ%3AAMfLZgFS7OVfSQwdOLE34oJjWzUCsm_3GuvtPh86jIu-1E0ZA3Mbas6FLeVJaQZq_QtNP6m5neXb_2Etk-pneQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gyw%3AumbxtAtTVF-E_k1JzcrKVy5TyscyBVr4B9Spoq5aowEuzTAQRQq3lIO5ggNnLtLoO0uOIqB2-bXOx3nZ5HhSOA",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -35684,7 +35684,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dyg%3A5PlQfInhcu-Ddho6ZM2UPsEdeEqQDX7qo4eqddOKl9__KRv9-16DQQW52AMne9sCwSRiE5I-eeHyXdpWjZzMXw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gzQ%3AmN_nDXumJmwNVAz_A502jgmzm_MF8m1QFnzmkEITbnRzD4go_T5Q1xvqIrsLpW8DqeM54lCR-Y37dP3VQ0MsOg",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -35724,7 +35724,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dyg%3A5PlQfInhcu-Ddho6ZM2UPsEdeEqQDX7qo4eqddOKl9__KRv9-16DQQW52AMne9sCwSRiE5I-eeHyXdpWjZzMXw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gzQ%3AmN_nDXumJmwNVAz_A502jgmzm_MF8m1QFnzmkEITbnRzD4go_T5Q1xvqIrsLpW8DqeM54lCR-Y37dP3VQ0MsOg",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -35765,7 +35765,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dyg%3A5PlQfInhcu-Ddho6ZM2UPsEdeEqQDX7qo4eqddOKl9__KRv9-16DQQW52AMne9sCwSRiE5I-eeHyXdpWjZzMXw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gzQ%3AmN_nDXumJmwNVAz_A502jgmzm_MF8m1QFnzmkEITbnRzD4go_T5Q1xvqIrsLpW8DqeM54lCR-Y37dP3VQ0MsOg",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -35792,7 +35792,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2dyg%3A5PlQfInhcu-Ddho6ZM2UPsEdeEqQDX7qo4eqddOKl9__KRv9-16DQQW52AMne9sCwSRiE5I-eeHyXdpWjZzMXw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_gzQ%3AmN_nDXumJmwNVAz_A502jgmzm_MF8m1QFnzmkEITbnRzD4go_T5Q1xvqIrsLpW8DqeM54lCR-Y37dP3VQ0MsOg",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -35919,7 +35919,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dyg%3Am-KKbYDn1VceZlIgAA5Odk04a3hQbcajZKQBYBkZwlQNhP3j6qczne62XNOk__T9_lMQAKXmGGtFT8gllQxKEg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gzQ%3AC75_bbepN5fRUxBg70Uj03gEvFr-U1xbIRZzn5RadJrbOn8IHPCKKJYbYzqAJ8r3ys9VSqfLx_t6_boys_XO-g",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -36209,7 +36209,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dyw%3AgZvBhLhjueBx6FUb7_FanTHueKawNjCf1I_Ww86MKb7VjHxkRQ3MZ5NwgbTk0W-AnpUYSV6U6RKQxwmrGZldkg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_gzg%3AgO43SDo2Ux3kXUok8rnlMqwdYYmGw8vn8HzXFO8NdFOi8LxHJmW6fH8y7GKunmVfQ6SJAkCXOOuYk1fRJznMug",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -36340,7 +36340,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2dyw%3AgZvBhLhjueBx6FUb7_FanTHueKawNjCf1I_Ww86MKb7VjHxkRQ3MZ5NwgbTk0W-AnpUYSV6U6RKQxwmrGZldkg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_g0A%3AXun-SLc-Rc_aLb7nBsSrswQRnVELtmrD97F3X7VMTiUw-xckA2rHCp-koCCfdC_XKLWu2XAF5eKylybii1dQ-g",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -39414,7 +39414,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d1Q%3AxDs8i0W1VaDJHpu1R85FiboFIpa6MLb8cNhoGYQkgk_7X8CsByvlSxDZ_J8WjiTf315y6__4x2GGjuTZHHYuQw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_g4A%3A0zRZCjY0hk0RtZ0TgmDuQiQX9nP15nK7QALYvZMUvLlv7jOLFl0DkFub01Z9nbphgpIfBlBJPyBtUUciX4Drgw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -39454,7 +39454,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d1Q%3AxDs8i0W1VaDJHpu1R85FiboFIpa6MLb8cNhoGYQkgk_7X8CsByvlSxDZ_J8WjiTf315y6__4x2GGjuTZHHYuQw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_g4A%3A0zRZCjY0hk0RtZ0TgmDuQiQX9nP15nK7QALYvZMUvLlv7jOLFl0DkFub01Z9nbphgpIfBlBJPyBtUUciX4Drgw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -40252,7 +40252,7 @@ const TAIGA_DATA = {
             "pk": 512,
             "username": null,
             "name": "Saurabh Ashok Dhotre",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/e/c/0/06d926038b772a3da86afee8f08c10dbdb9376dedbce11ca8e657cb3c598/img_20220521_093756.jpg.80x80_q85_crop.jpg?token=ag2d2A%3AVM0e5nNUWQ-1ebqJN7M7A8QkgCsH37nRmocvFp1Z8g3O0iYUAIwBgn4Ymmll_M7zS1CTyVxVfP0f3waUN5Mx5w",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/e/c/0/06d926038b772a3da86afee8f08c10dbdb9376dedbce11ca8e657cb3c598/img_20220521_093756.jpg.80x80_q85_crop.jpg?token=ag_g5Q%3A5vEEEQeHtl-JXi8z3-MtUlrce4uFWnx44YD-RFStaxsRt5F6nVDvP9FaenfWJ6DzgIBXyWdFxJC990hQTIuPKQ",
             "is_active": false,
             "gravatar_id": "700de94be1b505445e97b9ac69cc2343"
           },
@@ -40279,7 +40279,7 @@ const TAIGA_DATA = {
             "pk": 512,
             "username": null,
             "name": "Saurabh Ashok Dhotre",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/e/c/0/06d926038b772a3da86afee8f08c10dbdb9376dedbce11ca8e657cb3c598/img_20220521_093756.jpg.80x80_q85_crop.jpg?token=ag2d2A%3AVM0e5nNUWQ-1ebqJN7M7A8QkgCsH37nRmocvFp1Z8g3O0iYUAIwBgn4Ymmll_M7zS1CTyVxVfP0f3waUN5Mx5w",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/e/c/0/06d926038b772a3da86afee8f08c10dbdb9376dedbce11ca8e657cb3c598/img_20220521_093756.jpg.80x80_q85_crop.jpg?token=ag_g5Q%3A5vEEEQeHtl-JXi8z3-MtUlrce4uFWnx44YD-RFStaxsRt5F6nVDvP9FaenfWJ6DzgIBXyWdFxJC990hQTIuPKQ",
             "is_active": false,
             "gravatar_id": "700de94be1b505445e97b9ac69cc2343"
           },
@@ -40306,7 +40306,7 @@ const TAIGA_DATA = {
             "pk": 512,
             "username": null,
             "name": "Saurabh Ashok Dhotre",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/e/c/0/06d926038b772a3da86afee8f08c10dbdb9376dedbce11ca8e657cb3c598/img_20220521_093756.jpg.80x80_q85_crop.jpg?token=ag2d2A%3AVM0e5nNUWQ-1ebqJN7M7A8QkgCsH37nRmocvFp1Z8g3O0iYUAIwBgn4Ymmll_M7zS1CTyVxVfP0f3waUN5Mx5w",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/e/c/0/06d926038b772a3da86afee8f08c10dbdb9376dedbce11ca8e657cb3c598/img_20220521_093756.jpg.80x80_q85_crop.jpg?token=ag_g5Q%3A5vEEEQeHtl-JXi8z3-MtUlrce4uFWnx44YD-RFStaxsRt5F6nVDvP9FaenfWJ6DzgIBXyWdFxJC990hQTIuPKQ",
             "is_active": false,
             "gravatar_id": "700de94be1b505445e97b9ac69cc2343"
           },
@@ -42169,7 +42169,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d3Q%3AVQfaugvrINOa0OwFoP-PskdPcLYyyNMdk4i-fYCskWIKr7xQPAXjhFTEQHUyeSBLPdeO2WRAzioqzEPH2_WUIw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_g7Q%3AvLVtMbQ0Xd4by_hFD7FYuqxWMmN8hqmNThpmdpti6lq92DTPkeDD6W3J7CQtAdtlVDe4rOR1Q-0ZsQ-xjCx7pQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -42209,7 +42209,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d3Q%3AVQfaugvrINOa0OwFoP-PskdPcLYyyNMdk4i-fYCskWIKr7xQPAXjhFTEQHUyeSBLPdeO2WRAzioqzEPH2_WUIw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_g7Q%3AvLVtMbQ0Xd4by_hFD7FYuqxWMmN8hqmNThpmdpti6lq92DTPkeDD6W3J7CQtAdtlVDe4rOR1Q-0ZsQ-xjCx7pQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -42250,7 +42250,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d3Q%3AVQfaugvrINOa0OwFoP-PskdPcLYyyNMdk4i-fYCskWIKr7xQPAXjhFTEQHUyeSBLPdeO2WRAzioqzEPH2_WUIw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_g7Q%3AvLVtMbQ0Xd4by_hFD7FYuqxWMmN8hqmNThpmdpti6lq92DTPkeDD6W3J7CQtAdtlVDe4rOR1Q-0ZsQ-xjCx7pQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -42277,7 +42277,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d3Q%3AVQfaugvrINOa0OwFoP-PskdPcLYyyNMdk4i-fYCskWIKr7xQPAXjhFTEQHUyeSBLPdeO2WRAzioqzEPH2_WUIw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_g7Q%3AvLVtMbQ0Xd4by_hFD7FYuqxWMmN8hqmNThpmdpti6lq92DTPkeDD6W3J7CQtAdtlVDe4rOR1Q-0ZsQ-xjCx7pQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -42304,7 +42304,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d3Q%3AVQfaugvrINOa0OwFoP-PskdPcLYyyNMdk4i-fYCskWIKr7xQPAXjhFTEQHUyeSBLPdeO2WRAzioqzEPH2_WUIw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_g7Q%3AvLVtMbQ0Xd4by_hFD7FYuqxWMmN8hqmNThpmdpti6lq92DTPkeDD6W3J7CQtAdtlVDe4rOR1Q-0ZsQ-xjCx7pQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -42781,7 +42781,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d3w%3AFk8a-jQM7s1YtnI_qlypKwUIMp7GNXozTL3CIvwFs4HIzrFwORvsfLOAiseDAwsj_lyi2ara_WdK7oXMyGVNrw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_g7w%3Aq3YsodeHbCXAy5YTnKiNjq5nK7l0tEQjMQkC2Wzvuy5yXOthYrXpfhdpcZ3z3HER0ZHHYtA_RJWIfop9jub5Hw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -42821,7 +42821,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d3w%3AFk8a-jQM7s1YtnI_qlypKwUIMp7GNXozTL3CIvwFs4HIzrFwORvsfLOAiseDAwsj_lyi2ara_WdK7oXMyGVNrw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_g7w%3Aq3YsodeHbCXAy5YTnKiNjq5nK7l0tEQjMQkC2Wzvuy5yXOthYrXpfhdpcZ3z3HER0ZHHYtA_RJWIfop9jub5Hw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -42848,7 +42848,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d3w%3AFk8a-jQM7s1YtnI_qlypKwUIMp7GNXozTL3CIvwFs4HIzrFwORvsfLOAiseDAwsj_lyi2ara_WdK7oXMyGVNrw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_g7w%3Aq3YsodeHbCXAy5YTnKiNjq5nK7l0tEQjMQkC2Wzvuy5yXOthYrXpfhdpcZ3z3HER0ZHHYtA_RJWIfop9jub5Hw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -42975,7 +42975,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d3w%3AFk8a-jQM7s1YtnI_qlypKwUIMp7GNXozTL3CIvwFs4HIzrFwORvsfLOAiseDAwsj_lyi2ara_WdK7oXMyGVNrw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_g8A%3AkUTOuQBbvP0l-CUutieHCz70grC64zaSJZ-qZf9IyxEpL8p095njyMTUgrxIVXQQ75e0FLFkk3CXQulsw6i-Sw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -43002,7 +43002,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d3w%3AFk8a-jQM7s1YtnI_qlypKwUIMp7GNXozTL3CIvwFs4HIzrFwORvsfLOAiseDAwsj_lyi2ara_WdK7oXMyGVNrw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_g8A%3AkUTOuQBbvP0l-CUutieHCz70grC64zaSJZ-qZf9IyxEpL8p095njyMTUgrxIVXQQ75e0FLFkk3CXQulsw6i-Sw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -43029,7 +43029,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d3w%3AFk8a-jQM7s1YtnI_qlypKwUIMp7GNXozTL3CIvwFs4HIzrFwORvsfLOAiseDAwsj_lyi2ara_WdK7oXMyGVNrw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_g8A%3AkUTOuQBbvP0l-CUutieHCz70grC64zaSJZ-qZf9IyxEpL8p095njyMTUgrxIVXQQ75e0FLFkk3CXQulsw6i-Sw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -45105,7 +45105,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d5w%3A8vadMo1P199ShGPJiNkXArtptF81W342lPiCo9Au6ejCtVcvsfX90E46SyE4HetKcZxEtdKu7neg4pdlMxO22A",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_g-g%3AH3fLf7JayjvueDhFZkcgb5IcbsAoC419Q1WWz23kuDKUJtNqala6AjPUUpjYK1XuUjNlL147eHbdxMMyThnkRw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -45145,7 +45145,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d5w%3A8vadMo1P199ShGPJiNkXArtptF81W342lPiCo9Au6ejCtVcvsfX90E46SyE4HetKcZxEtdKu7neg4pdlMxO22A",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_g-g%3AH3fLf7JayjvueDhFZkcgb5IcbsAoC419Q1WWz23kuDKUJtNqala6AjPUUpjYK1XuUjNlL147eHbdxMMyThnkRw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -45172,7 +45172,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d5w%3A8vadMo1P199ShGPJiNkXArtptF81W342lPiCo9Au6ejCtVcvsfX90E46SyE4HetKcZxEtdKu7neg4pdlMxO22A",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_g-g%3AH3fLf7JayjvueDhFZkcgb5IcbsAoC419Q1WWz23kuDKUJtNqala6AjPUUpjYK1XuUjNlL147eHbdxMMyThnkRw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -47294,7 +47294,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d7g%3AsATV8l1ZOPn42b5fkDIa9_ualprvf1j3Mj0ES8GumtB1GfBKLwxw9hKZuQpycqMrLt_ZLA1uZW9KCJfsN1sAKA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hBA%3AVlaqWXkdVPsbg9vB-IPlL_CLXehui2DxqOprHyjpdrV85gvThp9FxOpmuSAlUpvwxfy5rwtc-wDlXPUP6cyQLA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -47321,7 +47321,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d7g%3AsATV8l1ZOPn42b5fkDIa9_ualprvf1j3Mj0ES8GumtB1GfBKLwxw9hKZuQpycqMrLt_ZLA1uZW9KCJfsN1sAKA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hBA%3AVlaqWXkdVPsbg9vB-IPlL_CLXehui2DxqOprHyjpdrV85gvThp9FxOpmuSAlUpvwxfy5rwtc-wDlXPUP6cyQLA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -47364,7 +47364,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d7w%3AHVYxh5Ftxg1YBP8xs6SI-ERkukL1rCe24JCCoe0YzUOP9BezMKonagvNAeuWHwVbJFtUXS2nrxrRY0jTe6KOhA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hBQ%3AGysdw-Dqx4Qy56yOdZQFYNQ7pQtxyxm-GDw7rV-8vcUN-iGDIN47QQPHHmGnp2YdqUiiZV09thRWyJf0fdo6cA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -47404,7 +47404,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d7w%3AHVYxh5Ftxg1YBP8xs6SI-ERkukL1rCe24JCCoe0YzUOP9BezMKonagvNAeuWHwVbJFtUXS2nrxrRY0jTe6KOhA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hBQ%3AGysdw-Dqx4Qy56yOdZQFYNQ7pQtxyxm-GDw7rV-8vcUN-iGDIN47QQPHHmGnp2YdqUiiZV09thRWyJf0fdo6cA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -47445,7 +47445,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d7w%3AHVYxh5Ftxg1YBP8xs6SI-ERkukL1rCe24JCCoe0YzUOP9BezMKonagvNAeuWHwVbJFtUXS2nrxrRY0jTe6KOhA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hBQ%3AGysdw-Dqx4Qy56yOdZQFYNQ7pQtxyxm-GDw7rV-8vcUN-iGDIN47QQPHHmGnp2YdqUiiZV09thRWyJf0fdo6cA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -47558,7 +47558,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d7w%3AHVYxh5Ftxg1YBP8xs6SI-ERkukL1rCe24JCCoe0YzUOP9BezMKonagvNAeuWHwVbJFtUXS2nrxrRY0jTe6KOhA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hBQ%3AGysdw-Dqx4Qy56yOdZQFYNQ7pQtxyxm-GDw7rV-8vcUN-iGDIN47QQPHHmGnp2YdqUiiZV09thRWyJf0fdo6cA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -47598,7 +47598,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d7w%3AHVYxh5Ftxg1YBP8xs6SI-ERkukL1rCe24JCCoe0YzUOP9BezMKonagvNAeuWHwVbJFtUXS2nrxrRY0jTe6KOhA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hBQ%3AGysdw-Dqx4Qy56yOdZQFYNQ7pQtxyxm-GDw7rV-8vcUN-iGDIN47QQPHHmGnp2YdqUiiZV09thRWyJf0fdo6cA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -47639,7 +47639,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d7w%3AHVYxh5Ftxg1YBP8xs6SI-ERkukL1rCe24JCCoe0YzUOP9BezMKonagvNAeuWHwVbJFtUXS2nrxrRY0jTe6KOhA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hBQ%3AGysdw-Dqx4Qy56yOdZQFYNQ7pQtxyxm-GDw7rV-8vcUN-iGDIN47QQPHHmGnp2YdqUiiZV09thRWyJf0fdo6cA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -47666,7 +47666,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d7w%3AHVYxh5Ftxg1YBP8xs6SI-ERkukL1rCe24JCCoe0YzUOP9BezMKonagvNAeuWHwVbJFtUXS2nrxrRY0jTe6KOhA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hBQ%3AGysdw-Dqx4Qy56yOdZQFYNQ7pQtxyxm-GDw7rV-8vcUN-iGDIN47QQPHHmGnp2YdqUiiZV09thRWyJf0fdo6cA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -47891,7 +47891,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d8A%3AZ3-7PBT-D_7mbTKcXM-ZximvUb1z330Gv38-pP80eylZzk_hu0UmjiWdXKtt8Cor0UguOTT3RcYACYtv5KZn4w",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hBg%3AReSDu9jpafoqTHHZQ9UdA4u4ZZ7PIYDETR3EmVpvULeibT2lQvFbvi2BAu07Er5VcTpN7AP1cVfmBZMJaj5H3A",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -47931,7 +47931,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d8A%3AZ3-7PBT-D_7mbTKcXM-ZximvUb1z330Gv38-pP80eylZzk_hu0UmjiWdXKtt8Cor0UguOTT3RcYACYtv5KZn4w",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hBg%3AReSDu9jpafoqTHHZQ9UdA4u4ZZ7PIYDETR3EmVpvULeibT2lQvFbvi2BAu07Er5VcTpN7AP1cVfmBZMJaj5H3A",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -47968,7 +47968,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d8A%3AZ3-7PBT-D_7mbTKcXM-ZximvUb1z330Gv38-pP80eylZzk_hu0UmjiWdXKtt8Cor0UguOTT3RcYACYtv5KZn4w",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hBg%3AReSDu9jpafoqTHHZQ9UdA4u4ZZ7PIYDETR3EmVpvULeibT2lQvFbvi2BAu07Er5VcTpN7AP1cVfmBZMJaj5H3A",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -48095,7 +48095,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d8A%3AZ3-7PBT-D_7mbTKcXM-ZximvUb1z330Gv38-pP80eylZzk_hu0UmjiWdXKtt8Cor0UguOTT3RcYACYtv5KZn4w",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hBw%3AtWUp7qmEt4DqW87hJ4HcpDBiY6OvwV2tmOHm3iucNmoHIgqP5pyk0mx237CyU6xCv-mc4Ejz3aDNcZ0E6CQuEw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -48135,7 +48135,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d8A%3AZ3-7PBT-D_7mbTKcXM-ZximvUb1z330Gv38-pP80eylZzk_hu0UmjiWdXKtt8Cor0UguOTT3RcYACYtv5KZn4w",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hBw%3AtWUp7qmEt4DqW87hJ4HcpDBiY6OvwV2tmOHm3iucNmoHIgqP5pyk0mx237CyU6xCv-mc4Ejz3aDNcZ0E6CQuEw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -48162,7 +48162,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d8A%3AZ3-7PBT-D_7mbTKcXM-ZximvUb1z330Gv38-pP80eylZzk_hu0UmjiWdXKtt8Cor0UguOTT3RcYACYtv5KZn4w",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hBw%3AtWUp7qmEt4DqW87hJ4HcpDBiY6OvwV2tmOHm3iucNmoHIgqP5pyk0mx237CyU6xCv-mc4Ejz3aDNcZ0E6CQuEw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -48933,7 +48933,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d8g%3A0gUUNFEtM4TVIGVUYG6Z3qtTipEqUl1BpJAZR8BEJf6U6xzas4HFK9_zLXgfmz5ebpDeWg84UHrUYp48v7N0hw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hCQ%3ASdZXe6edv_qyiymISE7I4H2QeZCGjxD6uWWgvrxt9EdpgFjhQNUUAhBfvB38zPJ-cokIqO7G93TZeVk6caGazg",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -48973,7 +48973,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d8g%3A0gUUNFEtM4TVIGVUYG6Z3qtTipEqUl1BpJAZR8BEJf6U6xzas4HFK9_zLXgfmz5ebpDeWg84UHrUYp48v7N0hw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hCQ%3ASdZXe6edv_qyiymISE7I4H2QeZCGjxD6uWWgvrxt9EdpgFjhQNUUAhBfvB38zPJ-cokIqO7G93TZeVk6caGazg",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -49018,7 +49018,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d8g%3A0gUUNFEtM4TVIGVUYG6Z3qtTipEqUl1BpJAZR8BEJf6U6xzas4HFK9_zLXgfmz5ebpDeWg84UHrUYp48v7N0hw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hCQ%3ASdZXe6edv_qyiymISE7I4H2QeZCGjxD6uWWgvrxt9EdpgFjhQNUUAhBfvB38zPJ-cokIqO7G93TZeVk6caGazg",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -49059,7 +49059,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d8g%3A0gUUNFEtM4TVIGVUYG6Z3qtTipEqUl1BpJAZR8BEJf6U6xzas4HFK9_zLXgfmz5ebpDeWg84UHrUYp48v7N0hw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hCQ%3ASdZXe6edv_qyiymISE7I4H2QeZCGjxD6uWWgvrxt9EdpgFjhQNUUAhBfvB38zPJ-cokIqO7G93TZeVk6caGazg",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -50143,7 +50143,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d9A%3AVSnCrADA1GykQGph-EnY4qWq11SftbIWFIOBd310XXIrO5WpDGtd2gfb6jyuZVpqTeeMTwC7yCHe3hmyk789gA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hDA%3ASelPR0Bmc_ODT0f8ITIggjDAjVf_3Fwacuqv_3ooT32aHvSunKSRsGNQjYVamx0xd9fz9PvMy583viz5-7oevw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -50170,7 +50170,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d9A%3AVSnCrADA1GykQGph-EnY4qWq11SftbIWFIOBd310XXIrO5WpDGtd2gfb6jyuZVpqTeeMTwC7yCHe3hmyk789gA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hDA%3ASelPR0Bmc_ODT0f8ITIggjDAjVf_3Fwacuqv_3ooT32aHvSunKSRsGNQjYVamx0xd9fz9PvMy583viz5-7oevw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -50197,7 +50197,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d9A%3AVSnCrADA1GykQGph-EnY4qWq11SftbIWFIOBd310XXIrO5WpDGtd2gfb6jyuZVpqTeeMTwC7yCHe3hmyk789gA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hDA%3ASelPR0Bmc_ODT0f8ITIggjDAjVf_3Fwacuqv_3ooT32aHvSunKSRsGNQjYVamx0xd9fz9PvMy583viz5-7oevw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -50238,7 +50238,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d9A%3AVSnCrADA1GykQGph-EnY4qWq11SftbIWFIOBd310XXIrO5WpDGtd2gfb6jyuZVpqTeeMTwC7yCHe3hmyk789gA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hDA%3ASelPR0Bmc_ODT0f8ITIggjDAjVf_3Fwacuqv_3ooT32aHvSunKSRsGNQjYVamx0xd9fz9PvMy583viz5-7oevw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -51720,7 +51720,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d9w%3A1QXXylmHOEkmciXiVO_NV_p5xtAJxOEOqJvjv1GDAO5JOBkz5RoAlaPpHDcUUgJs6WY7jttEexlGpWOQLQcfaQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hEQ%3Ac08o8MGtrVfL38H9C0VXSg1ccurwcv_Prck5XauhKdLrHsq_R7E17lpgfuzcZZ1h6gjjhr1Ilh1cSb2h-mIX6w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -51760,7 +51760,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d9w%3A1QXXylmHOEkmciXiVO_NV_p5xtAJxOEOqJvjv1GDAO5JOBkz5RoAlaPpHDcUUgJs6WY7jttEexlGpWOQLQcfaQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hEQ%3Ac08o8MGtrVfL38H9C0VXSg1ccurwcv_Prck5XauhKdLrHsq_R7E17lpgfuzcZZ1h6gjjhr1Ilh1cSb2h-mIX6w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -52670,7 +52670,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d-Q%3A_pviZ09VyxzTERda9hJM4KTuGP3MdaqP_fVaOPLSVQa784OT_Ss3Xvh9Rs4aPSP7VmYoDfwMFmaC_qxrV4hzeA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hFg%3AIfqZTu11M5p9fo6a9QDbppRE8FrQcX3hLQh6RYdqcMgY-F_3zuVSEleUjjnnxwsGEOwgYKsz2tunkT3l9fDJSw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -52710,7 +52710,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d-Q%3A_pviZ09VyxzTERda9hJM4KTuGP3MdaqP_fVaOPLSVQa784OT_Ss3Xvh9Rs4aPSP7VmYoDfwMFmaC_qxrV4hzeA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hFg%3AIfqZTu11M5p9fo6a9QDbppRE8FrQcX3hLQh6RYdqcMgY-F_3zuVSEleUjjnnxwsGEOwgYKsz2tunkT3l9fDJSw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -52751,7 +52751,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d-Q%3A_pviZ09VyxzTERda9hJM4KTuGP3MdaqP_fVaOPLSVQa784OT_Ss3Xvh9Rs4aPSP7VmYoDfwMFmaC_qxrV4hzeA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hFg%3AIfqZTu11M5p9fo6a9QDbppRE8FrQcX3hLQh6RYdqcMgY-F_3zuVSEleUjjnnxwsGEOwgYKsz2tunkT3l9fDJSw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -52886,7 +52886,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d-Q%3A_pviZ09VyxzTERda9hJM4KTuGP3MdaqP_fVaOPLSVQa784OT_Ss3Xvh9Rs4aPSP7VmYoDfwMFmaC_qxrV4hzeA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hFg%3AIfqZTu11M5p9fo6a9QDbppRE8FrQcX3hLQh6RYdqcMgY-F_3zuVSEleUjjnnxwsGEOwgYKsz2tunkT3l9fDJSw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -52926,7 +52926,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d-g%3Aty-SE5bFfn1y9-E13aSqLbqNetTKuA0wqL5Y4XndboliC-jJVZJKIDZPM_T5yIZM48UJA8lDwYSTIkS_dezdMA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hFg%3AIfqZTu11M5p9fo6a9QDbppRE8FrQcX3hLQh6RYdqcMgY-F_3zuVSEleUjjnnxwsGEOwgYKsz2tunkT3l9fDJSw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -52953,7 +52953,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d-g%3Aty-SE5bFfn1y9-E13aSqLbqNetTKuA0wqL5Y4XndboliC-jJVZJKIDZPM_T5yIZM48UJA8lDwYSTIkS_dezdMA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hFg%3AIfqZTu11M5p9fo6a9QDbppRE8FrQcX3hLQh6RYdqcMgY-F_3zuVSEleUjjnnxwsGEOwgYKsz2tunkT3l9fDJSw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -52994,7 +52994,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d-g%3Aty-SE5bFfn1y9-E13aSqLbqNetTKuA0wqL5Y4XndboliC-jJVZJKIDZPM_T5yIZM48UJA8lDwYSTIkS_dezdMA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hFg%3AIfqZTu11M5p9fo6a9QDbppRE8FrQcX3hLQh6RYdqcMgY-F_3zuVSEleUjjnnxwsGEOwgYKsz2tunkT3l9fDJSw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -53021,7 +53021,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d-g%3Aty-SE5bFfn1y9-E13aSqLbqNetTKuA0wqL5Y4XndboliC-jJVZJKIDZPM_T5yIZM48UJA8lDwYSTIkS_dezdMA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hFg%3AIfqZTu11M5p9fo6a9QDbppRE8FrQcX3hLQh6RYdqcMgY-F_3zuVSEleUjjnnxwsGEOwgYKsz2tunkT3l9fDJSw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -54139,7 +54139,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d-w%3A1eROGDCITzO9uaBQMemCMt4hSoJtq7rOk7dh3qnRwe3yN8s1w-GzmIgqpDh8e8KpoHd657LbFqcHDOu2LsRaQQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hGA%3A2T1fu_8-uE4Tvc4Imt2o5I6_NveQlHRXzSGovbdeFYFY5Yyz4ctaEwfqXyjpzy6TE0ktsqAbg2uV4z1g6QaLiw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -54179,7 +54179,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d-w%3A1eROGDCITzO9uaBQMemCMt4hSoJtq7rOk7dh3qnRwe3yN8s1w-GzmIgqpDh8e8KpoHd657LbFqcHDOu2LsRaQQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hGA%3A2T1fu_8-uE4Tvc4Imt2o5I6_NveQlHRXzSGovbdeFYFY5Yyz4ctaEwfqXyjpzy6TE0ktsqAbg2uV4z1g6QaLiw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -54220,7 +54220,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d-w%3A1eROGDCITzO9uaBQMemCMt4hSoJtq7rOk7dh3qnRwe3yN8s1w-GzmIgqpDh8e8KpoHd657LbFqcHDOu2LsRaQQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hGA%3A2T1fu_8-uE4Tvc4Imt2o5I6_NveQlHRXzSGovbdeFYFY5Yyz4ctaEwfqXyjpzy6TE0ktsqAbg2uV4z1g6QaLiw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -54247,7 +54247,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d-w%3A1eROGDCITzO9uaBQMemCMt4hSoJtq7rOk7dh3qnRwe3yN8s1w-GzmIgqpDh8e8KpoHd657LbFqcHDOu2LsRaQQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hGA%3A2T1fu_8-uE4Tvc4Imt2o5I6_NveQlHRXzSGovbdeFYFY5Yyz4ctaEwfqXyjpzy6TE0ktsqAbg2uV4z1g6QaLiw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -56687,7 +56687,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d_w%3AYM8TfUKRePzXu0zjIetNgAtL82HmBqdMmP8FCnKHvfgnwMTMyBb1DQVA48Z4SRSYnTbI6H64Cz8j3iOXo6j_Gg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hIA%3AQQSfe97QlnjG80kj-RRd_GK9XbrwwMdQHLm6BuuCGa-HpdEH2dZPGSefah20K6B51_ylyIdgFgAh_8gkkHaF9g",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -56727,7 +56727,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d_w%3AYM8TfUKRePzXu0zjIetNgAtL82HmBqdMmP8FCnKHvfgnwMTMyBb1DQVA48Z4SRSYnTbI6H64Cz8j3iOXo6j_Gg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hIA%3AQQSfe97QlnjG80kj-RRd_GK9XbrwwMdQHLm6BuuCGa-HpdEH2dZPGSefah20K6B51_ylyIdgFgAh_8gkkHaF9g",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -56768,7 +56768,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d_w%3AYM8TfUKRePzXu0zjIetNgAtL82HmBqdMmP8FCnKHvfgnwMTMyBb1DQVA48Z4SRSYnTbI6H64Cz8j3iOXo6j_Gg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hIA%3AQQSfe97QlnjG80kj-RRd_GK9XbrwwMdQHLm6BuuCGa-HpdEH2dZPGSefah20K6B51_ylyIdgFgAh_8gkkHaF9g",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -56795,7 +56795,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2d_w%3AYM8TfUKRePzXu0zjIetNgAtL82HmBqdMmP8FCnKHvfgnwMTMyBb1DQVA48Z4SRSYnTbI6H64Cz8j3iOXo6j_Gg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hIA%3AQQSfe97QlnjG80kj-RRd_GK9XbrwwMdQHLm6BuuCGa-HpdEH2dZPGSefah20K6B51_ylyIdgFgAh_8gkkHaF9g",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -57049,7 +57049,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAA%3AJbCgQcFmtxUSGGjSpxdR4WEDh8PPb1zW1oeez6NvNCyopK7u2Lf1pJ94Z9l9rnjTbbIBLGNNONQ1jqhfxqNxCg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hIg%3AHCNFYEr2vJZcQ_0uGROXnvqqNoHuPyOd0cZpF8E4v_t-D1arVJhEU-VMw1IckU8Qi9hzCOME6eNqSTCd_Oyj-w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -57076,7 +57076,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAA%3AJbCgQcFmtxUSGGjSpxdR4WEDh8PPb1zW1oeez6NvNCyopK7u2Lf1pJ94Z9l9rnjTbbIBLGNNONQ1jqhfxqNxCg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hIg%3AHCNFYEr2vJZcQ_0uGROXnvqqNoHuPyOd0cZpF8E4v_t-D1arVJhEU-VMw1IckU8Qi9hzCOME6eNqSTCd_Oyj-w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -57177,7 +57177,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAA%3AJbCgQcFmtxUSGGjSpxdR4WEDh8PPb1zW1oeez6NvNCyopK7u2Lf1pJ94Z9l9rnjTbbIBLGNNONQ1jqhfxqNxCg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hIg%3AHCNFYEr2vJZcQ_0uGROXnvqqNoHuPyOd0cZpF8E4v_t-D1arVJhEU-VMw1IckU8Qi9hzCOME6eNqSTCd_Oyj-w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -57329,7 +57329,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAA%3AJbCgQcFmtxUSGGjSpxdR4WEDh8PPb1zW1oeez6NvNCyopK7u2Lf1pJ94Z9l9rnjTbbIBLGNNONQ1jqhfxqNxCg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hIg%3AHCNFYEr2vJZcQ_0uGROXnvqqNoHuPyOd0cZpF8E4v_t-D1arVJhEU-VMw1IckU8Qi9hzCOME6eNqSTCd_Oyj-w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -57369,7 +57369,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAA%3AJbCgQcFmtxUSGGjSpxdR4WEDh8PPb1zW1oeez6NvNCyopK7u2Lf1pJ94Z9l9rnjTbbIBLGNNONQ1jqhfxqNxCg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hIg%3AHCNFYEr2vJZcQ_0uGROXnvqqNoHuPyOd0cZpF8E4v_t-D1arVJhEU-VMw1IckU8Qi9hzCOME6eNqSTCd_Oyj-w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -57410,7 +57410,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAA%3AJbCgQcFmtxUSGGjSpxdR4WEDh8PPb1zW1oeez6NvNCyopK7u2Lf1pJ94Z9l9rnjTbbIBLGNNONQ1jqhfxqNxCg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hIg%3AHCNFYEr2vJZcQ_0uGROXnvqqNoHuPyOd0cZpF8E4v_t-D1arVJhEU-VMw1IckU8Qi9hzCOME6eNqSTCd_Oyj-w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -57459,7 +57459,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAA%3AJbCgQcFmtxUSGGjSpxdR4WEDh8PPb1zW1oeez6NvNCyopK7u2Lf1pJ94Z9l9rnjTbbIBLGNNONQ1jqhfxqNxCg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hIg%3AHCNFYEr2vJZcQ_0uGROXnvqqNoHuPyOd0cZpF8E4v_t-D1arVJhEU-VMw1IckU8Qi9hzCOME6eNqSTCd_Oyj-w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -57627,7 +57627,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAA%3AJbCgQcFmtxUSGGjSpxdR4WEDh8PPb1zW1oeez6NvNCyopK7u2Lf1pJ94Z9l9rnjTbbIBLGNNONQ1jqhfxqNxCg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJA%3ADEEcPJaahGxq2xFpyUmMwcXtsAmEJQ_Qu4wTReHj5pFTS1lIcqThhjdcKu9GYmeeV1-l_mk10d41AVz0BNF10A",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -57667,7 +57667,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAA%3AJbCgQcFmtxUSGGjSpxdR4WEDh8PPb1zW1oeez6NvNCyopK7u2Lf1pJ94Z9l9rnjTbbIBLGNNONQ1jqhfxqNxCg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJA%3ADEEcPJaahGxq2xFpyUmMwcXtsAmEJQ_Qu4wTReHj5pFTS1lIcqThhjdcKu9GYmeeV1-l_mk10d41AVz0BNF10A",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -57708,7 +57708,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAA%3AJbCgQcFmtxUSGGjSpxdR4WEDh8PPb1zW1oeez6NvNCyopK7u2Lf1pJ94Z9l9rnjTbbIBLGNNONQ1jqhfxqNxCg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJA%3ADEEcPJaahGxq2xFpyUmMwcXtsAmEJQ_Qu4wTReHj5pFTS1lIcqThhjdcKu9GYmeeV1-l_mk10d41AVz0BNF10A",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -57735,7 +57735,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAA%3AJbCgQcFmtxUSGGjSpxdR4WEDh8PPb1zW1oeez6NvNCyopK7u2Lf1pJ94Z9l9rnjTbbIBLGNNONQ1jqhfxqNxCg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJA%3ADEEcPJaahGxq2xFpyUmMwcXtsAmEJQ_Qu4wTReHj5pFTS1lIcqThhjdcKu9GYmeeV1-l_mk10d41AVz0BNF10A",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -57852,7 +57852,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAA%3AJbCgQcFmtxUSGGjSpxdR4WEDh8PPb1zW1oeez6NvNCyopK7u2Lf1pJ94Z9l9rnjTbbIBLGNNONQ1jqhfxqNxCg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJA%3ADEEcPJaahGxq2xFpyUmMwcXtsAmEJQ_Qu4wTReHj5pFTS1lIcqThhjdcKu9GYmeeV1-l_mk10d41AVz0BNF10A",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -58020,7 +58020,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJQ%3AZvxN87zxL0elyiowMxiFJyRQVmXJ2pCv95mrBQRXfbROJOZ7RvxT9M_KxzywEKvIZ7FA6xCIWEmp5WJpUsrFnw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -58060,7 +58060,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJQ%3AZvxN87zxL0elyiowMxiFJyRQVmXJ2pCv95mrBQRXfbROJOZ7RvxT9M_KxzywEKvIZ7FA6xCIWEmp5WJpUsrFnw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -58101,7 +58101,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJQ%3AZvxN87zxL0elyiowMxiFJyRQVmXJ2pCv95mrBQRXfbROJOZ7RvxT9M_KxzywEKvIZ7FA6xCIWEmp5WJpUsrFnw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -58128,7 +58128,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJQ%3AZvxN87zxL0elyiowMxiFJyRQVmXJ2pCv95mrBQRXfbROJOZ7RvxT9M_KxzywEKvIZ7FA6xCIWEmp5WJpUsrFnw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -58209,7 +58209,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJQ%3AZvxN87zxL0elyiowMxiFJyRQVmXJ2pCv95mrBQRXfbROJOZ7RvxT9M_KxzywEKvIZ7FA6xCIWEmp5WJpUsrFnw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -58290,7 +58290,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJQ%3AZvxN87zxL0elyiowMxiFJyRQVmXJ2pCv95mrBQRXfbROJOZ7RvxT9M_KxzywEKvIZ7FA6xCIWEmp5WJpUsrFnw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -58371,7 +58371,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJQ%3AZvxN87zxL0elyiowMxiFJyRQVmXJ2pCv95mrBQRXfbROJOZ7RvxT9M_KxzywEKvIZ7FA6xCIWEmp5WJpUsrFnw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -58398,7 +58398,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJQ%3AZvxN87zxL0elyiowMxiFJyRQVmXJ2pCv95mrBQRXfbROJOZ7RvxT9M_KxzywEKvIZ7FA6xCIWEmp5WJpUsrFnw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -58519,7 +58519,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJQ%3AZvxN87zxL0elyiowMxiFJyRQVmXJ2pCv95mrBQRXfbROJOZ7RvxT9M_KxzywEKvIZ7FA6xCIWEmp5WJpUsrFnw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -58560,7 +58560,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJQ%3AZvxN87zxL0elyiowMxiFJyRQVmXJ2pCv95mrBQRXfbROJOZ7RvxT9M_KxzywEKvIZ7FA6xCIWEmp5WJpUsrFnw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -58714,7 +58714,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJw%3Azp2wzrou0NuD2EJBzR7ngz9yZKX-u8TF1hhPash-2AHrRHQ0VMYxPlpQdn4kWWcDjf7gIcH2qIdSq2I1guSMXA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -58846,7 +58846,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJw%3Azp2wzrou0NuD2EJBzR7ngz9yZKX-u8TF1hhPash-2AHrRHQ0VMYxPlpQdn4kWWcDjf7gIcH2qIdSq2I1guSMXA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -59075,7 +59075,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJw%3Azp2wzrou0NuD2EJBzR7ngz9yZKX-u8TF1hhPash-2AHrRHQ0VMYxPlpQdn4kWWcDjf7gIcH2qIdSq2I1guSMXA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -59115,7 +59115,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJw%3Azp2wzrou0NuD2EJBzR7ngz9yZKX-u8TF1hhPash-2AHrRHQ0VMYxPlpQdn4kWWcDjf7gIcH2qIdSq2I1guSMXA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -59156,7 +59156,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJw%3Azp2wzrou0NuD2EJBzR7ngz9yZKX-u8TF1hhPash-2AHrRHQ0VMYxPlpQdn4kWWcDjf7gIcH2qIdSq2I1guSMXA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -59268,7 +59268,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJw%3Azp2wzrou0NuD2EJBzR7ngz9yZKX-u8TF1hhPash-2AHrRHQ0VMYxPlpQdn4kWWcDjf7gIcH2qIdSq2I1guSMXA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -59295,7 +59295,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJw%3Azp2wzrou0NuD2EJBzR7ngz9yZKX-u8TF1hhPash-2AHrRHQ0VMYxPlpQdn4kWWcDjf7gIcH2qIdSq2I1guSMXA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -59396,7 +59396,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJw%3Azp2wzrou0NuD2EJBzR7ngz9yZKX-u8TF1hhPash-2AHrRHQ0VMYxPlpQdn4kWWcDjf7gIcH2qIdSq2I1guSMXA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -59423,7 +59423,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJw%3Azp2wzrou0NuD2EJBzR7ngz9yZKX-u8TF1hhPash-2AHrRHQ0VMYxPlpQdn4kWWcDjf7gIcH2qIdSq2I1guSMXA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -59515,7 +59515,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJw%3Azp2wzrou0NuD2EJBzR7ngz9yZKX-u8TF1hhPash-2AHrRHQ0VMYxPlpQdn4kWWcDjf7gIcH2qIdSq2I1guSMXA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -59596,7 +59596,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJw%3Azp2wzrou0NuD2EJBzR7ngz9yZKX-u8TF1hhPash-2AHrRHQ0VMYxPlpQdn4kWWcDjf7gIcH2qIdSq2I1guSMXA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -59623,7 +59623,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJw%3Azp2wzrou0NuD2EJBzR7ngz9yZKX-u8TF1hhPash-2AHrRHQ0VMYxPlpQdn4kWWcDjf7gIcH2qIdSq2I1guSMXA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -59683,7 +59683,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAQ%3AsddVGUXrQMLy96PVkVcBYqoxx08_1Z65N_MRN9bMy1gEk1eIt75tOGTFyxuLtYDv7vYVYorhppnDN5x7_WWjkw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hJw%3Azp2wzrou0NuD2EJBzR7ngz9yZKX-u8TF1hhPash-2AHrRHQ0VMYxPlpQdn4kWWcDjf7gIcH2qIdSq2I1guSMXA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -60628,7 +60628,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAw%3AaiDgpLGzJ10C1UjnBjtoq1uVaF0Fy3wVuCm9KtDawJ40Xjn03vHxRXKadynq3h-Q5U3WaM2XOyoNR1-xc_ru7A",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hLA%3AysVzedOFi82Npmrs0g7LSu4trhP-eUnJVHiMg-Ut_Rfhpd25YVZZDB1OlbJ5NJSzxgAV-s-10cHd8TjqrX1RjQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -60676,7 +60676,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAw%3AaiDgpLGzJ10C1UjnBjtoq1uVaF0Fy3wVuCm9KtDawJ40Xjn03vHxRXKadynq3h-Q5U3WaM2XOyoNR1-xc_ru7A",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hLA%3AysVzedOFi82Npmrs0g7LSu4trhP-eUnJVHiMg-Ut_Rfhpd25YVZZDB1OlbJ5NJSzxgAV-s-10cHd8TjqrX1RjQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -60736,7 +60736,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAw%3AaiDgpLGzJ10C1UjnBjtoq1uVaF0Fy3wVuCm9KtDawJ40Xjn03vHxRXKadynq3h-Q5U3WaM2XOyoNR1-xc_ru7A",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hLA%3AysVzedOFi82Npmrs0g7LSu4trhP-eUnJVHiMg-Ut_Rfhpd25YVZZDB1OlbJ5NJSzxgAV-s-10cHd8TjqrX1RjQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -60763,7 +60763,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAw%3AaiDgpLGzJ10C1UjnBjtoq1uVaF0Fy3wVuCm9KtDawJ40Xjn03vHxRXKadynq3h-Q5U3WaM2XOyoNR1-xc_ru7A",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hLA%3AysVzedOFi82Npmrs0g7LSu4trhP-eUnJVHiMg-Ut_Rfhpd25YVZZDB1OlbJ5NJSzxgAV-s-10cHd8TjqrX1RjQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -60894,7 +60894,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAw%3AaiDgpLGzJ10C1UjnBjtoq1uVaF0Fy3wVuCm9KtDawJ40Xjn03vHxRXKadynq3h-Q5U3WaM2XOyoNR1-xc_ru7A",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hLQ%3AAgAvlhESKC-Jq1kfaIz46Ok_K8KIZ13vTti8AwepK8sS6-LQSaEYBUhcypBsgQyTvxjRRAPkRIVCArPfIaHo1w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -60942,7 +60942,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eAw%3AaiDgpLGzJ10C1UjnBjtoq1uVaF0Fy3wVuCm9KtDawJ40Xjn03vHxRXKadynq3h-Q5U3WaM2XOyoNR1-xc_ru7A",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hLQ%3AAgAvlhESKC-Jq1kfaIz46Ok_K8KIZ13vTti8AwepK8sS6-LQSaEYBUhcypBsgQyTvxjRRAPkRIVCArPfIaHo1w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -61032,7 +61032,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBA%3AECTGE6z1f3hz1vQzTsIJdqrFE3jsH6R7NcpGiLoVCqO2SekBWs4H6w-KTVGtecXDrPyH2c8QhEDUnmkMHDiqkA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hLg%3AWfVAOVRaWBtTF-OduQ8WNIs7Dgdh8p3EQ5QCUaVHGl0P4esJMeSoif1n_0PNj0pPxgycfr0HNqJBEWeYQ0H2Kg",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -61073,7 +61073,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBA%3AECTGE6z1f3hz1vQzTsIJdqrFE3jsH6R7NcpGiLoVCqO2SekBWs4H6w-KTVGtecXDrPyH2c8QhEDUnmkMHDiqkA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hLg%3AWfVAOVRaWBtTF-OduQ8WNIs7Dgdh8p3EQ5QCUaVHGl0P4esJMeSoif1n_0PNj0pPxgycfr0HNqJBEWeYQ0H2Kg",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -61200,7 +61200,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBA%3AECTGE6z1f3hz1vQzTsIJdqrFE3jsH6R7NcpGiLoVCqO2SekBWs4H6w-KTVGtecXDrPyH2c8QhEDUnmkMHDiqkA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hMA%3AX1PP11R6plCBEb-nU_4iacHbrldxDS3kjbYV05ewxz1E6QeHUEDJvxC9H81dIPzov8dv7oiw3nsy7pZXqhnmGw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -61413,7 +61413,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBQ%3AA2RHDkJvpU953ayz9n8FcRRirdhVeaNHGQ__YUH-Mz_ZkRyfs0x1b25dixoYjCpHMAwGx2iPgBRlMVe2B47vzQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hMw%3AOhZDEjR62Y3VID9mZs3j74H0_rq_hNso80j5i5qgR1Dgc88bwT1Jfyn0VUoOE2uRJGsTzObcUSTZ025IDB0-fw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -61453,7 +61453,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBQ%3AA2RHDkJvpU953ayz9n8FcRRirdhVeaNHGQ__YUH-Mz_ZkRyfs0x1b25dixoYjCpHMAwGx2iPgBRlMVe2B47vzQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hMw%3AOhZDEjR62Y3VID9mZs3j74H0_rq_hNso80j5i5qgR1Dgc88bwT1Jfyn0VUoOE2uRJGsTzObcUSTZ025IDB0-fw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -61480,7 +61480,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBQ%3AA2RHDkJvpU953ayz9n8FcRRirdhVeaNHGQ__YUH-Mz_ZkRyfs0x1b25dixoYjCpHMAwGx2iPgBRlMVe2B47vzQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hMw%3AOhZDEjR62Y3VID9mZs3j74H0_rq_hNso80j5i5qgR1Dgc88bwT1Jfyn0VUoOE2uRJGsTzObcUSTZ025IDB0-fw",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -61648,7 +61648,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBg%3AjUol0Rj2LUauYN-iShqmQJpcy07_Q2U6MjqgxQ9mj7GyQhEn_E8uKjRErFaOMsiLH5bX4V3vQ453-0-bZBVRiw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hNA%3Aj_7lqfz48YAGq625Q8azNXJvbHFdJWL8_7CU7bwJETnmftYStZmDUp-aXM83v19JV1MXgRyK-zTMjJMzfcyL_w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -61675,7 +61675,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBg%3AjUol0Rj2LUauYN-iShqmQJpcy07_Q2U6MjqgxQ9mj7GyQhEn_E8uKjRErFaOMsiLH5bX4V3vQ453-0-bZBVRiw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hNA%3Aj_7lqfz48YAGq625Q8azNXJvbHFdJWL8_7CU7bwJETnmftYStZmDUp-aXM83v19JV1MXgRyK-zTMjJMzfcyL_w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -61747,7 +61747,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBg%3AjUol0Rj2LUauYN-iShqmQJpcy07_Q2U6MjqgxQ9mj7GyQhEn_E8uKjRErFaOMsiLH5bX4V3vQ453-0-bZBVRiw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hNA%3Aj_7lqfz48YAGq625Q8azNXJvbHFdJWL8_7CU7bwJETnmftYStZmDUp-aXM83v19JV1MXgRyK-zTMjJMzfcyL_w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -61807,7 +61807,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBg%3AjUol0Rj2LUauYN-iShqmQJpcy07_Q2U6MjqgxQ9mj7GyQhEn_E8uKjRErFaOMsiLH5bX4V3vQ453-0-bZBVRiw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hNA%3Aj_7lqfz48YAGq625Q8azNXJvbHFdJWL8_7CU7bwJETnmftYStZmDUp-aXM83v19JV1MXgRyK-zTMjJMzfcyL_w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -61834,7 +61834,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBg%3AjUol0Rj2LUauYN-iShqmQJpcy07_Q2U6MjqgxQ9mj7GyQhEn_E8uKjRErFaOMsiLH5bX4V3vQ453-0-bZBVRiw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hNA%3Aj_7lqfz48YAGq625Q8azNXJvbHFdJWL8_7CU7bwJETnmftYStZmDUp-aXM83v19JV1MXgRyK-zTMjJMzfcyL_w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -61916,7 +61916,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBg%3AjUol0Rj2LUauYN-iShqmQJpcy07_Q2U6MjqgxQ9mj7GyQhEn_E8uKjRErFaOMsiLH5bX4V3vQ453-0-bZBVRiw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hNQ%3AazdL9Th7uoNG-QazxeGpyl7G59RWYKT6jHkqfKhqnlFk0rhY1VYx_t3gynEmhcROFvzqYWL7oR68Hod0Nep8pQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -61972,7 +61972,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBg%3AjUol0Rj2LUauYN-iShqmQJpcy07_Q2U6MjqgxQ9mj7GyQhEn_E8uKjRErFaOMsiLH5bX4V3vQ453-0-bZBVRiw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hNQ%3AazdL9Th7uoNG-QazxeGpyl7G59RWYKT6jHkqfKhqnlFk0rhY1VYx_t3gynEmhcROFvzqYWL7oR68Hod0Nep8pQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -62054,7 +62054,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBg%3AjUol0Rj2LUauYN-iShqmQJpcy07_Q2U6MjqgxQ9mj7GyQhEn_E8uKjRErFaOMsiLH5bX4V3vQ453-0-bZBVRiw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hNw%3ActixMSjA2vhuKY6jfpl8Uk9kjPTh-nDNzIV_dCwtQMDUXaBsRUCjPKnztx8zHJqtduyPwA3TSDwfs07v7ngdfQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -62110,7 +62110,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBg%3AjUol0Rj2LUauYN-iShqmQJpcy07_Q2U6MjqgxQ9mj7GyQhEn_E8uKjRErFaOMsiLH5bX4V3vQ453-0-bZBVRiw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hNw%3ActixMSjA2vhuKY6jfpl8Uk9kjPTh-nDNzIV_dCwtQMDUXaBsRUCjPKnztx8zHJqtduyPwA3TSDwfs07v7ngdfQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -62137,7 +62137,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBg%3AjUol0Rj2LUauYN-iShqmQJpcy07_Q2U6MjqgxQ9mj7GyQhEn_E8uKjRErFaOMsiLH5bX4V3vQ453-0-bZBVRiw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hNw%3ActixMSjA2vhuKY6jfpl8Uk9kjPTh-nDNzIV_dCwtQMDUXaBsRUCjPKnztx8zHJqtduyPwA3TSDwfs07v7ngdfQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -62220,7 +62220,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBw%3ArTVORVQC-NNl2cnQXCuRdKBU3LJUJFgFW2UNqvdJfGkOquJh5vej0damqyUggcwCfP1ryHbbybjdrlqZMoTeSQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hOQ%3A_ok1M7UkjV61efW3lrt_WTI-KG4xASKeLeQfMabqExVLMRo3vNrxEefawwAQ64gsAnhkC-sXA5d_nN1vXbdBNQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -62269,7 +62269,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eBw%3ArTVORVQC-NNl2cnQXCuRdKBU3LJUJFgFW2UNqvdJfGkOquJh5vej0damqyUggcwCfP1ryHbbybjdrlqZMoTeSQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hOQ%3A_ok1M7UkjV61efW3lrt_WTI-KG4xASKeLeQfMabqExVLMRo3vNrxEefawwAQ64gsAnhkC-sXA5d_nN1vXbdBNQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -62313,7 +62313,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eCA%3AulUa6KSyEkRm2YgQ-J0xJp7TAaMn6zVHiXbxxqTmj28ajWzWfm3vTB9Ra4eQv4ZGfDxr34SBTxevwl8p3_lCcQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hOw%3ADX0nWgtn_MDuJqtwNceyeMMPorTZVAAWdwKHGcyn_JiBdHSSAdP4Fw8TznijWQ1etha8paHQQnWD6HTrQucTIQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -62395,7 +62395,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eCQ%3Afa-_5UepQDtRVYy-eIdrfRHzlyHBp5t-r6ocnuXyujPnJkcjiAMsbKNkgb2s5RDfdPrICZA8B89Je8jTTF24eQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hPA%3AzKjxs7yZI48BOqiwmVo_YLe12p7j1Lwtgfa1bUlGCY1ZPUChJgUxJPIeGvYx3q6VL_jIHmjJDru3KfUvf3L4HQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -62435,7 +62435,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eCQ%3Afa-_5UepQDtRVYy-eIdrfRHzlyHBp5t-r6ocnuXyujPnJkcjiAMsbKNkgb2s5RDfdPrICZA8B89Je8jTTF24eQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hPA%3AzKjxs7yZI48BOqiwmVo_YLe12p7j1Lwtgfa1bUlGCY1ZPUChJgUxJPIeGvYx3q6VL_jIHmjJDru3KfUvf3L4HQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -62462,7 +62462,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eCQ%3Afa-_5UepQDtRVYy-eIdrfRHzlyHBp5t-r6ocnuXyujPnJkcjiAMsbKNkgb2s5RDfdPrICZA8B89Je8jTTF24eQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hPA%3AzKjxs7yZI48BOqiwmVo_YLe12p7j1Lwtgfa1bUlGCY1ZPUChJgUxJPIeGvYx3q6VL_jIHmjJDru3KfUvf3L4HQ",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -62601,7 +62601,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eCg%3AszG0Y19sMryG3mSf_G_qtsPIuqtRBKUFuWP7SAxPRp_AHfHsV6anhiZbyYJnpt9QYg2uYH2WHGt_TgyDK8ZcDg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hPw%3AgfH1vw7bLk-6K-qzGV0KqvcLthahy69ds5gl0l0iBZw8V-sUYfWXzNgf_Zf0e8f6uh-j1wyHef4HqWvGBkN34w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -62628,7 +62628,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eCg%3AszG0Y19sMryG3mSf_G_qtsPIuqtRBKUFuWP7SAxPRp_AHfHsV6anhiZbyYJnpt9QYg2uYH2WHGt_TgyDK8ZcDg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hPw%3AgfH1vw7bLk-6K-qzGV0KqvcLthahy69ds5gl0l0iBZw8V-sUYfWXzNgf_Zf0e8f6uh-j1wyHef4HqWvGBkN34w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -62668,7 +62668,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eCg%3AszG0Y19sMryG3mSf_G_qtsPIuqtRBKUFuWP7SAxPRp_AHfHsV6anhiZbyYJnpt9QYg2uYH2WHGt_TgyDK8ZcDg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hPw%3AgfH1vw7bLk-6K-qzGV0KqvcLthahy69ds5gl0l0iBZw8V-sUYfWXzNgf_Zf0e8f6uh-j1wyHef4HqWvGBkN34w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -62709,7 +62709,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eCg%3AszG0Y19sMryG3mSf_G_qtsPIuqtRBKUFuWP7SAxPRp_AHfHsV6anhiZbyYJnpt9QYg2uYH2WHGt_TgyDK8ZcDg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hPw%3AgfH1vw7bLk-6K-qzGV0KqvcLthahy69ds5gl0l0iBZw8V-sUYfWXzNgf_Zf0e8f6uh-j1wyHef4HqWvGBkN34w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -62736,7 +62736,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eCg%3AszG0Y19sMryG3mSf_G_qtsPIuqtRBKUFuWP7SAxPRp_AHfHsV6anhiZbyYJnpt9QYg2uYH2WHGt_TgyDK8ZcDg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hPw%3AgfH1vw7bLk-6K-qzGV0KqvcLthahy69ds5gl0l0iBZw8V-sUYfWXzNgf_Zf0e8f6uh-j1wyHef4HqWvGBkN34w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -62763,7 +62763,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eCg%3AszG0Y19sMryG3mSf_G_qtsPIuqtRBKUFuWP7SAxPRp_AHfHsV6anhiZbyYJnpt9QYg2uYH2WHGt_TgyDK8ZcDg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hPw%3AgfH1vw7bLk-6K-qzGV0KqvcLthahy69ds5gl0l0iBZw8V-sUYfWXzNgf_Zf0e8f6uh-j1wyHef4HqWvGBkN34w",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -63478,7 +63478,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eEw%3A9_20LbZBp8J5hV4QsUV4MaYE6Sx4OjyMy9mRxmsMbrM6Lg0ArgaEUbEN7o3vDuEcF8B1q_yqbamMM_GGcOeZWQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hTw%3AGIVRAAtxDq_xu8f3ufkLe5gJXuMI2sAN253sWvBJodCotAXb2ovLDUaQmxx8fUDsq2uhsSjnSd_FdBcc618YGA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -63505,7 +63505,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eEw%3A9_20LbZBp8J5hV4QsUV4MaYE6Sx4OjyMy9mRxmsMbrM6Lg0ArgaEUbEN7o3vDuEcF8B1q_yqbamMM_GGcOeZWQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hTw%3AGIVRAAtxDq_xu8f3ufkLe5gJXuMI2sAN253sWvBJodCotAXb2ovLDUaQmxx8fUDsq2uhsSjnSd_FdBcc618YGA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -64643,7 +64643,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eFg%3AUDNU4YU4Ro0THyUH5bVx2Ne79oze58j3E2wJ782PVS_Yqr8ew7lRId-4fon_JVEzZ3TtFIshFuGHAPEoXriLVg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hWQ%3AtonG1zt2W-zWdNZdI5j5kuMBSGyHp52Twd7YPrw25ptuK4YkInX6-vDeaIIQUNKJsYrJ982CG0_jHZengxd7fA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -64683,7 +64683,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eFg%3AUDNU4YU4Ro0THyUH5bVx2Ne79oze58j3E2wJ782PVS_Yqr8ew7lRId-4fon_JVEzZ3TtFIshFuGHAPEoXriLVg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hWQ%3AtonG1zt2W-zWdNZdI5j5kuMBSGyHp52Twd7YPrw25ptuK4YkInX6-vDeaIIQUNKJsYrJ982CG0_jHZengxd7fA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -64710,7 +64710,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eFg%3AUDNU4YU4Ro0THyUH5bVx2Ne79oze58j3E2wJ782PVS_Yqr8ew7lRId-4fon_JVEzZ3TtFIshFuGHAPEoXriLVg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hWQ%3AtonG1zt2W-zWdNZdI5j5kuMBSGyHp52Twd7YPrw25ptuK4YkInX6-vDeaIIQUNKJsYrJ982CG0_jHZengxd7fA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -64886,7 +64886,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eFg%3AUDNU4YU4Ro0THyUH5bVx2Ne79oze58j3E2wJ782PVS_Yqr8ew7lRId-4fon_JVEzZ3TtFIshFuGHAPEoXriLVg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hWQ%3AtonG1zt2W-zWdNZdI5j5kuMBSGyHp52Twd7YPrw25ptuK4YkInX6-vDeaIIQUNKJsYrJ982CG0_jHZengxd7fA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -64935,7 +64935,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eFg%3AUDNU4YU4Ro0THyUH5bVx2Ne79oze58j3E2wJ782PVS_Yqr8ew7lRId-4fon_JVEzZ3TtFIshFuGHAPEoXriLVg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hWQ%3AtonG1zt2W-zWdNZdI5j5kuMBSGyHp52Twd7YPrw25ptuK4YkInX6-vDeaIIQUNKJsYrJ982CG0_jHZengxd7fA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -64962,7 +64962,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eFg%3AUDNU4YU4Ro0THyUH5bVx2Ne79oze58j3E2wJ782PVS_Yqr8ew7lRId-4fon_JVEzZ3TtFIshFuGHAPEoXriLVg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hWQ%3AtonG1zt2W-zWdNZdI5j5kuMBSGyHp52Twd7YPrw25ptuK4YkInX6-vDeaIIQUNKJsYrJ982CG0_jHZengxd7fA",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -65085,7 +65085,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eFw%3AgcVTkCiwtBAnN90106oQH73qyMKb2I5NjKJJRF_tBptWAH9pM75idtaQkk638psmr2OXCUAiN8FlRMMXBkgRbg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hWg%3A6H_fWUUUpngF5se3hyERP9JyFK1ynNGHnQGj2IFxtERQABF29C8EssHYUMn5JQWZM4BE5hF-D8q62eZ8clrwug",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -65134,7 +65134,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eFw%3AgcVTkCiwtBAnN90106oQH73qyMKb2I5NjKJJRF_tBptWAH9pM75idtaQkk638psmr2OXCUAiN8FlRMMXBkgRbg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hWg%3A6H_fWUUUpngF5se3hyERP9JyFK1ynNGHnQGj2IFxtERQABF29C8EssHYUMn5JQWZM4BE5hF-D8q62eZ8clrwug",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -65175,7 +65175,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eFw%3AgcVTkCiwtBAnN90106oQH73qyMKb2I5NjKJJRF_tBptWAH9pM75idtaQkk638psmr2OXCUAiN8FlRMMXBkgRbg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hWg%3A6H_fWUUUpngF5se3hyERP9JyFK1ynNGHnQGj2IFxtERQABF29C8EssHYUMn5JQWZM4BE5hF-D8q62eZ8clrwug",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -65243,7 +65243,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eFw%3AgcVTkCiwtBAnN90106oQH73qyMKb2I5NjKJJRF_tBptWAH9pM75idtaQkk638psmr2OXCUAiN8FlRMMXBkgRbg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hWw%3Ah0-thgN7d3eJV61Ws4df83zNY5pDyRQLNCV0tzJH3cA5wBwKJddxJGrglnO5422eL5WEWXpkE4rptgcrkG8kNg",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -65270,7 +65270,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eFw%3AgcVTkCiwtBAnN90106oQH73qyMKb2I5NjKJJRF_tBptWAH9pM75idtaQkk638psmr2OXCUAiN8FlRMMXBkgRbg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hWw%3Ah0-thgN7d3eJV61Ws4df83zNY5pDyRQLNCV0tzJH3cA5wBwKJddxJGrglnO5422eL5WEWXpkE4rptgcrkG8kNg",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -65311,7 +65311,7 @@ const TAIGA_DATA = {
             "pk": 528,
             "username": "Poonam",
             "name": "Poonam Gorakh Mule",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2eFw%3AoFpJySZMCihW2kNLMn6ExDRB1_a-girm8-gjbynmZP6d-1_W1AZMyqTUt1gJzR0J1rOQPnobtt5432oSbllDXw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_hWw%3AVYQFHL2Wf7bHMan97ZGvRNkyLfgwXMQ8AiKnejYBwCnPnw-0YNdjcEkT1fUINfUcuPUdylnGu9g6nZIQ7ig2Qg",
             "is_active": true,
             "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4"
           },
@@ -65383,7 +65383,7 @@ const TAIGA_DATA = {
             "pk": 528,
             "username": "Poonam",
             "name": "Poonam Gorakh Mule",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2eFw%3AoFpJySZMCihW2kNLMn6ExDRB1_a-girm8-gjbynmZP6d-1_W1AZMyqTUt1gJzR0J1rOQPnobtt5432oSbllDXw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_hWw%3AVYQFHL2Wf7bHMan97ZGvRNkyLfgwXMQ8AiKnejYBwCnPnw-0YNdjcEkT1fUINfUcuPUdylnGu9g6nZIQ7ig2Qg",
             "is_active": true,
             "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4"
           },
@@ -65445,7 +65445,7 @@ const TAIGA_DATA = {
             "pk": 528,
             "username": "Poonam",
             "name": "Poonam Gorakh Mule",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2eGA%3Ay0pulrpZeJErdFGA-FkD0MIQPFx9Tz0o70YbKt5t8KbSEHrYXHuO1t2_dMdmhZmoHxR9WMSuXHrwxSenxYAoUA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_hXA%3Auv9CsCFLHdsxd42Tx_sZpfYjnG9P9XZYsRwLSTorVUo9hkpDZKFmqrBsreREPLG9WsUaVowK6pySpHyOHr-qQA",
             "is_active": true,
             "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4"
           },
@@ -65486,7 +65486,7 @@ const TAIGA_DATA = {
             "pk": 528,
             "username": "Poonam",
             "name": "Poonam Gorakh Mule",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2eGA%3Ay0pulrpZeJErdFGA-FkD0MIQPFx9Tz0o70YbKt5t8KbSEHrYXHuO1t2_dMdmhZmoHxR9WMSuXHrwxSenxYAoUA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_hXA%3Auv9CsCFLHdsxd42Tx_sZpfYjnG9P9XZYsRwLSTorVUo9hkpDZKFmqrBsreREPLG9WsUaVowK6pySpHyOHr-qQA",
             "is_active": true,
             "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4"
           },
@@ -65523,7 +65523,7 @@ const TAIGA_DATA = {
             "pk": 528,
             "username": "Poonam",
             "name": "Poonam Gorakh Mule",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2eGA%3Ay0pulrpZeJErdFGA-FkD0MIQPFx9Tz0o70YbKt5t8KbSEHrYXHuO1t2_dMdmhZmoHxR9WMSuXHrwxSenxYAoUA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_hXA%3Auv9CsCFLHdsxd42Tx_sZpfYjnG9P9XZYsRwLSTorVUo9hkpDZKFmqrBsreREPLG9WsUaVowK6pySpHyOHr-qQA",
             "is_active": true,
             "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4"
           },
@@ -65564,7 +65564,7 @@ const TAIGA_DATA = {
             "pk": 528,
             "username": "Poonam",
             "name": "Poonam Gorakh Mule",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2eGQ%3Anvb1Gehz4S_IZhPGNwPnwkth2mqlZlfaSlqpoOvxYL4csdeG-15eJ2L8O4aF1G1flXocNpZU5NSrEREBrUEo-A",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_hXQ%3AHjApu_uAW0ONU1OU16Jl29CIrWcKzqS0zDte37balnJEXqGVr2VYNcwoUziFJPHyVgCuPKLzDKDCWGCl5oL0Zg",
             "is_active": true,
             "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4"
           },
@@ -65675,7 +65675,7 @@ const TAIGA_DATA = {
             "pk": 528,
             "username": "Poonam",
             "name": "Poonam Gorakh Mule",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag2eGQ%3Anvb1Gehz4S_IZhPGNwPnwkth2mqlZlfaSlqpoOvxYL4csdeG-15eJ2L8O4aF1G1flXocNpZU5NSrEREBrUEo-A",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/f/a/b/7f797d2d1cc00db47b22170fd4ddee3492fba95ccbdb6393fc4cffc667ca/peakpx.jpg.80x80_q85_crop.jpg?token=ag_hXg%3AFhUcUYcDqufU_JglIKyVcluWwdg3jrPduzSHk6JuHjeZB-W1A4QTTu4bJvlY8WUM7vsZdL2cBMxegLUf72x-wA",
             "is_active": true,
             "gravatar_id": "8a517d5cc1ee8742b20708e9530762d4"
           },
@@ -65716,7 +65716,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eGg%3A_HcdTF0Q4BSguHwdOxyH3qU__glxGt9pc2fqhCdfyN8pdorkTJW6gWH0xKnXNjfL2wZksuzMKUwsfoSZxEuf8Q",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hXw%3Auxf2s5oSV-iN7Ko6S6YfIKGg4IDhcmJ8BRJqn_VSSKfIe-a50yqgFDZ7t5GDTb5XDm8_GhT67vuSyqpu8-Sf8Q",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -65743,7 +65743,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eGg%3A_HcdTF0Q4BSguHwdOxyH3qU__glxGt9pc2fqhCdfyN8pdorkTJW6gWH0xKnXNjfL2wZksuzMKUwsfoSZxEuf8Q",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hXw%3Auxf2s5oSV-iN7Ko6S6YfIKGg4IDhcmJ8BRJqn_VSSKfIe-a50yqgFDZ7t5GDTb5XDm8_GhT67vuSyqpu8-Sf8Q",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -65831,7 +65831,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eGg%3A_HcdTF0Q4BSguHwdOxyH3qU__glxGt9pc2fqhCdfyN8pdorkTJW6gWH0xKnXNjfL2wZksuzMKUwsfoSZxEuf8Q",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hXw%3Auxf2s5oSV-iN7Ko6S6YfIKGg4IDhcmJ8BRJqn_VSSKfIe-a50yqgFDZ7t5GDTb5XDm8_GhT67vuSyqpu8-Sf8Q",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -66009,7 +66009,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eGw%3A8WifeOjxyym68jCnz3yMoZkLezclPr2CbTa8l-0H-KRazrBc5lvfmbSU_bIEx-MZuZL6roYKDSvZAH_YNbYbuA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hYA%3A3Sfq6lA1FvsX8kHnsIsJf5dA7T99F0O6j83WuPQbf7pAYI-UK_PJXbUXDgKMlqWQmMGx9VmOtHcBnJogFeaoMg",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -66036,7 +66036,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eGw%3A8WifeOjxyym68jCnz3yMoZkLezclPr2CbTa8l-0H-KRazrBc5lvfmbSU_bIEx-MZuZL6roYKDSvZAH_YNbYbuA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hYA%3A3Sfq6lA1FvsX8kHnsIsJf5dA7T99F0O6j83WuPQbf7pAYI-UK_PJXbUXDgKMlqWQmMGx9VmOtHcBnJogFeaoMg",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -66076,7 +66076,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eGw%3A8WifeOjxyym68jCnz3yMoZkLezclPr2CbTa8l-0H-KRazrBc5lvfmbSU_bIEx-MZuZL6roYKDSvZAH_YNbYbuA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hYA%3A3Sfq6lA1FvsX8kHnsIsJf5dA7T99F0O6j83WuPQbf7pAYI-UK_PJXbUXDgKMlqWQmMGx9VmOtHcBnJogFeaoMg",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -66282,7 +66282,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eHA%3Ak-zP6qR4TGdOiPytXblpPyCW2TS4Pj5b08pY99gFDcKNAj8stE6flTYSYtqCcRBaJHDeju0XiNfr235-1NgZVg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hYQ%3A9TcxMAGkpfapjnDUGzyEfAOl2JVMhEskfJMMrziuCwBFmp9mi8U_0BOT-2_Xt0RdKS08AumR5RJWl-jjWisN1A",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -66322,7 +66322,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eHA%3Ak-zP6qR4TGdOiPytXblpPyCW2TS4Pj5b08pY99gFDcKNAj8stE6flTYSYtqCcRBaJHDeju0XiNfr235-1NgZVg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hYQ%3A9TcxMAGkpfapjnDUGzyEfAOl2JVMhEskfJMMrziuCwBFmp9mi8U_0BOT-2_Xt0RdKS08AumR5RJWl-jjWisN1A",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -66363,7 +66363,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eHA%3Ak-zP6qR4TGdOiPytXblpPyCW2TS4Pj5b08pY99gFDcKNAj8stE6flTYSYtqCcRBaJHDeju0XiNfr235-1NgZVg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hYQ%3A9TcxMAGkpfapjnDUGzyEfAOl2JVMhEskfJMMrziuCwBFmp9mi8U_0BOT-2_Xt0RdKS08AumR5RJWl-jjWisN1A",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -67872,7 +67872,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eHg%3AANIPoTjf0qn1Om-pliXEp8YAKFj_Y-6SldqLludMvA1j5-edchQM5UOFFjLJ5-CY4gl9DRlSYxoaJJ53Sc2s_w",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hZQ%3Ab-m64yTsuyTYf92eY64E0TGwNzd1aAZj6_6KfZIdJfoKDN2VHysvDxscj9u-xkN1mVmBRhEKRcLyT7Yt8Hydfg",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -67912,7 +67912,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eHg%3AANIPoTjf0qn1Om-pliXEp8YAKFj_Y-6SldqLludMvA1j5-edchQM5UOFFjLJ5-CY4gl9DRlSYxoaJJ53Sc2s_w",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hZQ%3Ab-m64yTsuyTYf92eY64E0TGwNzd1aAZj6_6KfZIdJfoKDN2VHysvDxscj9u-xkN1mVmBRhEKRcLyT7Yt8Hydfg",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -67953,7 +67953,7 @@ const TAIGA_DATA = {
             "pk": 502,
             "username": "s.kumar",
             "name": "Suraj Kumar",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag2eHg%3AANIPoTjf0qn1Om-pliXEp8YAKFj_Y-6SldqLludMvA1j5-edchQM5UOFFjLJ5-CY4gl9DRlSYxoaJJ53Sc2s_w",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/7/a/a/2022b9be3fed3cf8f2d15fdd54accfa072dfaec8328f4a01fe69de707cea/58c0640d6e1321bdf867ef708ba3eaa7.png.80x80_q85_crop.png?token=ag_hZQ%3Ab-m64yTsuyTYf92eY64E0TGwNzd1aAZj6_6KfZIdJfoKDN2VHysvDxscj9u-xkN1mVmBRhEKRcLyT7Yt8Hydfg",
             "is_active": true,
             "gravatar_id": "099f1e35a61e4dfbf077932bbb8f96f2"
           },
@@ -69174,7 +69174,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2eIw%3A2_zS5kBQ3jVV37kjIKqBLXxijhBWMdj_pJ1PtH9kQgEvzVA1lZzIUrmY0zdcREmm8uXXRcTRfu66mSam3Oo6mQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_hag%3Aknxvozh8Ju4RTD2eIhcohBBLZhE1rUs7Owb9CkC-mGWt7fhF4z0XUHqkSE-7YgRtmPpNYOezzW3pdiR5JD1ang",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -69343,7 +69343,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2eIw%3A2_zS5kBQ3jVV37kjIKqBLXxijhBWMdj_pJ1PtH9kQgEvzVA1lZzIUrmY0zdcREmm8uXXRcTRfu66mSam3Oo6mQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_hag%3Aknxvozh8Ju4RTD2eIhcohBBLZhE1rUs7Owb9CkC-mGWt7fhF4z0XUHqkSE-7YgRtmPpNYOezzW3pdiR5JD1ang",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -69383,7 +69383,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2eIw%3A2_zS5kBQ3jVV37kjIKqBLXxijhBWMdj_pJ1PtH9kQgEvzVA1lZzIUrmY0zdcREmm8uXXRcTRfu66mSam3Oo6mQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_hag%3Aknxvozh8Ju4RTD2eIhcohBBLZhE1rUs7Owb9CkC-mGWt7fhF4z0XUHqkSE-7YgRtmPpNYOezzW3pdiR5JD1ang",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -69424,7 +69424,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2eIw%3A2_zS5kBQ3jVV37kjIKqBLXxijhBWMdj_pJ1PtH9kQgEvzVA1lZzIUrmY0zdcREmm8uXXRcTRfu66mSam3Oo6mQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_hag%3Aknxvozh8Ju4RTD2eIhcohBBLZhE1rUs7Owb9CkC-mGWt7fhF4z0XUHqkSE-7YgRtmPpNYOezzW3pdiR5JD1ang",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -69467,7 +69467,7 @@ const TAIGA_DATA = {
             "pk": 481,
             "username": "pratap123",
             "name": "Pratap Kalidas Khadap",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag2eJA%3AXGi-qCcL9kWmYYI29Jauib_D__f2IWStz0vZ9yBUQB1NHH4hdNVwhIu-_Nq7eHHCb2D3UxyfqUbyA72gQMBOAw",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/1/c/3/9/bc15b3ee61440cb4eedea522407c3733d1e7de1d825cc5718d8f2bb240c5/python-logo-notextsvg.webp.80x80_q85_crop.png?token=ag_haw%3Ah0T1bQWoL5UPeaC1J98ul6C6rcfFGKO9x64yTO1sfBe30uMU-XLNu3qGmFxQv7cz_vjERKWXqooYq_csJPZxxg",
             "is_active": true,
             "gravatar_id": "4d980be96df57bc570962db8515929ff"
           },
@@ -70100,7 +70100,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eJg%3AA_ZAt6w1bTBpQjyH5cioR_7SiSsJfyVcdZOVz-s52PAawehybiK-l8hGPqhdhIK3DLJJcUQxz0PLErKckJ1MBg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hbg%3AvctDa6_nBHVD19lamlt2mLS7YOUCJhWhUqnjUV2x9zsNh0hE9afhqUU9bdyCvDWd0enBLp4FbSvhvAVKZeUn4w",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -70140,7 +70140,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eJg%3AA_ZAt6w1bTBpQjyH5cioR_7SiSsJfyVcdZOVz-s52PAawehybiK-l8hGPqhdhIK3DLJJcUQxz0PLErKckJ1MBg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hbg%3AvctDa6_nBHVD19lamlt2mLS7YOUCJhWhUqnjUV2x9zsNh0hE9afhqUU9bdyCvDWd0enBLp4FbSvhvAVKZeUn4w",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -70181,7 +70181,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eJg%3AA_ZAt6w1bTBpQjyH5cioR_7SiSsJfyVcdZOVz-s52PAawehybiK-l8hGPqhdhIK3DLJJcUQxz0PLErKckJ1MBg",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hbg%3AvctDa6_nBHVD19lamlt2mLS7YOUCJhWhUqnjUV2x9zsNh0hE9afhqUU9bdyCvDWd0enBLp4FbSvhvAVKZeUn4w",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -70251,7 +70251,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eJw%3AX59qvXEpMM00vf92u4-jsStbDPbM6pPC72r5QbPoBeQ9z1XpDKw-3wqJQNguz_npUvjdGxjLWmoBK3yHcTHwnA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hbg%3AvctDa6_nBHVD19lamlt2mLS7YOUCJhWhUqnjUV2x9zsNh0hE9afhqUU9bdyCvDWd0enBLp4FbSvhvAVKZeUn4w",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -70291,7 +70291,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eJw%3AX59qvXEpMM00vf92u4-jsStbDPbM6pPC72r5QbPoBeQ9z1XpDKw-3wqJQNguz_npUvjdGxjLWmoBK3yHcTHwnA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hbg%3AvctDa6_nBHVD19lamlt2mLS7YOUCJhWhUqnjUV2x9zsNh0hE9afhqUU9bdyCvDWd0enBLp4FbSvhvAVKZeUn4w",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -70332,7 +70332,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eJw%3AX59qvXEpMM00vf92u4-jsStbDPbM6pPC72r5QbPoBeQ9z1XpDKw-3wqJQNguz_npUvjdGxjLWmoBK3yHcTHwnA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hbg%3AvctDa6_nBHVD19lamlt2mLS7YOUCJhWhUqnjUV2x9zsNh0hE9afhqUU9bdyCvDWd0enBLp4FbSvhvAVKZeUn4w",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -70359,7 +70359,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eJw%3AX59qvXEpMM00vf92u4-jsStbDPbM6pPC72r5QbPoBeQ9z1XpDKw-3wqJQNguz_npUvjdGxjLWmoBK3yHcTHwnA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hbg%3AvctDa6_nBHVD19lamlt2mLS7YOUCJhWhUqnjUV2x9zsNh0hE9afhqUU9bdyCvDWd0enBLp4FbSvhvAVKZeUn4w",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -70543,7 +70543,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eJw%3AX59qvXEpMM00vf92u4-jsStbDPbM6pPC72r5QbPoBeQ9z1XpDKw-3wqJQNguz_npUvjdGxjLWmoBK3yHcTHwnA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hbw%3AlK_qm8OTSd4mq8NownowkUzgX1U_BEXxOgBz60XK6uNswe0OzcP2HxnGZygaNUlZqOiosIgezlOWnnUb9VdKYw",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -70583,7 +70583,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eJw%3AX59qvXEpMM00vf92u4-jsStbDPbM6pPC72r5QbPoBeQ9z1XpDKw-3wqJQNguz_npUvjdGxjLWmoBK3yHcTHwnA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hbw%3AlK_qm8OTSd4mq8NownowkUzgX1U_BEXxOgBz60XK6uNswe0OzcP2HxnGZygaNUlZqOiosIgezlOWnnUb9VdKYw",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -70624,7 +70624,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eJw%3AX59qvXEpMM00vf92u4-jsStbDPbM6pPC72r5QbPoBeQ9z1XpDKw-3wqJQNguz_npUvjdGxjLWmoBK3yHcTHwnA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hbw%3AlK_qm8OTSd4mq8NownowkUzgX1U_BEXxOgBz60XK6uNswe0OzcP2HxnGZygaNUlZqOiosIgezlOWnnUb9VdKYw",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -70759,7 +70759,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eJw%3AX59qvXEpMM00vf92u4-jsStbDPbM6pPC72r5QbPoBeQ9z1XpDKw-3wqJQNguz_npUvjdGxjLWmoBK3yHcTHwnA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hbw%3AlK_qm8OTSd4mq8NownowkUzgX1U_BEXxOgBz60XK6uNswe0OzcP2HxnGZygaNUlZqOiosIgezlOWnnUb9VdKYw",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -70799,7 +70799,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eJw%3AX59qvXEpMM00vf92u4-jsStbDPbM6pPC72r5QbPoBeQ9z1XpDKw-3wqJQNguz_npUvjdGxjLWmoBK3yHcTHwnA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hbw%3AlK_qm8OTSd4mq8NownowkUzgX1U_BEXxOgBz60XK6uNswe0OzcP2HxnGZygaNUlZqOiosIgezlOWnnUb9VdKYw",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -70840,7 +70840,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eJw%3AX59qvXEpMM00vf92u4-jsStbDPbM6pPC72r5QbPoBeQ9z1XpDKw-3wqJQNguz_npUvjdGxjLWmoBK3yHcTHwnA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hbw%3AlK_qm8OTSd4mq8NownowkUzgX1U_BEXxOgBz60XK6uNswe0OzcP2HxnGZygaNUlZqOiosIgezlOWnnUb9VdKYw",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -70867,7 +70867,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eJw%3AX59qvXEpMM00vf92u4-jsStbDPbM6pPC72r5QbPoBeQ9z1XpDKw-3wqJQNguz_npUvjdGxjLWmoBK3yHcTHwnA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hbw%3AlK_qm8OTSd4mq8NownowkUzgX1U_BEXxOgBz60XK6uNswe0OzcP2HxnGZygaNUlZqOiosIgezlOWnnUb9VdKYw",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -70970,7 +70970,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eKA%3AFHkyTtA7riuJ3SCq0dYH7rDQYfE19EyW0QnmbIzhpTKnmEFMPdH_IwkeuowRaQOOpC3D2yFwngewBFtYfSwGxA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hcA%3Aujn94SMcT4KtZjAorSMAl8l6__RltE5jFCb1gR0X_ZpTexJLSxHfJVO2Lu_IvWqHb4XFc9tyi9mt2z1tWVHbig",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -71010,7 +71010,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eKA%3AFHkyTtA7riuJ3SCq0dYH7rDQYfE19EyW0QnmbIzhpTKnmEFMPdH_IwkeuowRaQOOpC3D2yFwngewBFtYfSwGxA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hcA%3Aujn94SMcT4KtZjAorSMAl8l6__RltE5jFCb1gR0X_ZpTexJLSxHfJVO2Lu_IvWqHb4XFc9tyi9mt2z1tWVHbig",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -71051,7 +71051,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eKA%3AFHkyTtA7riuJ3SCq0dYH7rDQYfE19EyW0QnmbIzhpTKnmEFMPdH_IwkeuowRaQOOpC3D2yFwngewBFtYfSwGxA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hcA%3Aujn94SMcT4KtZjAorSMAl8l6__RltE5jFCb1gR0X_ZpTexJLSxHfJVO2Lu_IvWqHb4XFc9tyi9mt2z1tWVHbig",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -71132,7 +71132,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eKA%3AFHkyTtA7riuJ3SCq0dYH7rDQYfE19EyW0QnmbIzhpTKnmEFMPdH_IwkeuowRaQOOpC3D2yFwngewBFtYfSwGxA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hcA%3Aujn94SMcT4KtZjAorSMAl8l6__RltE5jFCb1gR0X_ZpTexJLSxHfJVO2Lu_IvWqHb4XFc9tyi9mt2z1tWVHbig",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -71798,7 +71798,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eKw%3ArXUzpvnpamlsTG32igkJEfRzrDrDE8op9mPCiVWiKH5WogPnaWD1_RsTYw-QN1HVcFy-D4mwuxUeBVMoogKoxA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hcw%3A9LhtxL2NsfjkwSFtEenrPuJso75AHln84rxJHjrRHSeBP50yLSIvNimwkBC4lZwvmzi-A6ev0KvveEPOLdektg",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -71838,7 +71838,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eKw%3ArXUzpvnpamlsTG32igkJEfRzrDrDE8op9mPCiVWiKH5WogPnaWD1_RsTYw-QN1HVcFy-D4mwuxUeBVMoogKoxA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hcw%3A9LhtxL2NsfjkwSFtEenrPuJso75AHln84rxJHjrRHSeBP50yLSIvNimwkBC4lZwvmzi-A6ev0KvveEPOLdektg",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -71879,7 +71879,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eKw%3ArXUzpvnpamlsTG32igkJEfRzrDrDE8op9mPCiVWiKH5WogPnaWD1_RsTYw-QN1HVcFy-D4mwuxUeBVMoogKoxA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hcw%3A9LhtxL2NsfjkwSFtEenrPuJso75AHln84rxJHjrRHSeBP50yLSIvNimwkBC4lZwvmzi-A6ev0KvveEPOLdektg",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -71906,7 +71906,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eKw%3AJguvsqodOJNjWhhD4Rc_j3uefJg7YIexE8be-E8D0frbhbxbAOqFI7wNZdJQFnTfW8kN0YUf6MSMcfGLYJEXkQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hcw%3At2deLBT8gJxk7v9EgIHhRxqvhc8Q0Q7xnSLvQZd1xbbko4R7zI37gQeugoD8CQe7thXExijNn1lva6yKseecHw",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -72028,7 +72028,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eKw%3ArXUzpvnpamlsTG32igkJEfRzrDrDE8op9mPCiVWiKH5WogPnaWD1_RsTYw-QN1HVcFy-D4mwuxUeBVMoogKoxA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hdA%3AhIWx2lP3w4mYaq52Z_JnqTD-fOyob5iOyXY2CCZ3oHgh53pj1_cE_UteQBO7zxCP4Xc4vaM5WTX7AOm__le4tg",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -72068,7 +72068,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eKw%3ArXUzpvnpamlsTG32igkJEfRzrDrDE8op9mPCiVWiKH5WogPnaWD1_RsTYw-QN1HVcFy-D4mwuxUeBVMoogKoxA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hdA%3AhIWx2lP3w4mYaq52Z_JnqTD-fOyob5iOyXY2CCZ3oHgh53pj1_cE_UteQBO7zxCP4Xc4vaM5WTX7AOm__le4tg",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -72109,7 +72109,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eKw%3ArXUzpvnpamlsTG32igkJEfRzrDrDE8op9mPCiVWiKH5WogPnaWD1_RsTYw-QN1HVcFy-D4mwuxUeBVMoogKoxA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hdA%3AhIWx2lP3w4mYaq52Z_JnqTD-fOyob5iOyXY2CCZ3oHgh53pj1_cE_UteQBO7zxCP4Xc4vaM5WTX7AOm__le4tg",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -72136,7 +72136,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eKw%3ArXUzpvnpamlsTG32igkJEfRzrDrDE8op9mPCiVWiKH5WogPnaWD1_RsTYw-QN1HVcFy-D4mwuxUeBVMoogKoxA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hdA%3AhIWx2lP3w4mYaq52Z_JnqTD-fOyob5iOyXY2CCZ3oHgh53pj1_cE_UteQBO7zxCP4Xc4vaM5WTX7AOm__le4tg",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -72217,7 +72217,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eKw%3ArXUzpvnpamlsTG32igkJEfRzrDrDE8op9mPCiVWiKH5WogPnaWD1_RsTYw-QN1HVcFy-D4mwuxUeBVMoogKoxA",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hdA%3AhIWx2lP3w4mYaq52Z_JnqTD-fOyob5iOyXY2CCZ3oHgh53pj1_cE_UteQBO7zxCP4Xc4vaM5WTX7AOm__le4tg",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -72258,7 +72258,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eKw%3AJguvsqodOJNjWhhD4Rc_j3uefJg7YIexE8be-E8D0frbhbxbAOqFI7wNZdJQFnTfW8kN0YUf6MSMcfGLYJEXkQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hdA%3AXgAuddAObtyYJ_9YUwJX7UR1k1bWqLoNP0kOxRZk4kdckQwrPNokf4I-aeSB_hJw8yJifovIwcv3R-fYMniUpg",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -72468,7 +72468,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eLA%3ARgDLEvY_x1R91G4tzSaSCopjjr-U8zTT5P_vNoj6AsvzbOkYq7-8SI47txabsBcan3DJFxtZ8O1iaG1_Wwh9Ug",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hdQ%3A6uCql6PEGtg9mW3n4CaUV0MuodHIAu5FHnvTr9m7yvLbV9MFRsqtY3k5j5KzHv-SArpsKfyt5DzsLx4gixr5Ew",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -72495,7 +72495,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eLA%3ARgDLEvY_x1R91G4tzSaSCopjjr-U8zTT5P_vNoj6AsvzbOkYq7-8SI47txabsBcan3DJFxtZ8O1iaG1_Wwh9Ug",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hdQ%3A6uCql6PEGtg9mW3n4CaUV0MuodHIAu5FHnvTr9m7yvLbV9MFRsqtY3k5j5KzHv-SArpsKfyt5DzsLx4gixr5Ew",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -72535,7 +72535,7 @@ const TAIGA_DATA = {
             "pk": 262,
             "username": "r.mohite",
             "name": "Rahul Mohite",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag2eLA%3ARgDLEvY_x1R91G4tzSaSCopjjr-U8zTT5P_vNoj6AsvzbOkYq7-8SI47txabsBcan3DJFxtZ8O1iaG1_Wwh9Ug",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/4/2/7/8/b274316df122d13884eccfe63a1bc71cd6e658bab1a6a868b69c0e13fb2e/398b186803b34fc946594141cc6cc575.jpg.80x80_q85_crop.jpg?token=ag_hdQ%3A6uCql6PEGtg9mW3n4CaUV0MuodHIAu5FHnvTr9m7yvLbV9MFRsqtY3k5j5KzHv-SArpsKfyt5DzsLx4gixr5Ew",
             "is_active": true,
             "gravatar_id": "a5932a31f1aa62c856ea3123280e9f4f"
           },
@@ -72910,7 +72910,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eLA%3A6DuBdG9kmQusRNh_3_U4G3VxiENeUOhwaXhI7i8Pgn39-BXNg05KVXXHecO4RCwcSo8nrKgJTJbgMPjcDdKN3w",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hdg%3AFhoE0SzXdpWYgb5dmbvjBT13cZLMkh2M-I7TTyNb3ET8OduK2fBGgCvV9r3jkRpxVdOIMJrr5OVXiwPAcUgwFA",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -72950,7 +72950,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eLA%3A6DuBdG9kmQusRNh_3_U4G3VxiENeUOhwaXhI7i8Pgn39-BXNg05KVXXHecO4RCwcSo8nrKgJTJbgMPjcDdKN3w",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hdg%3AFhoE0SzXdpWYgb5dmbvjBT13cZLMkh2M-I7TTyNb3ET8OduK2fBGgCvV9r3jkRpxVdOIMJrr5OVXiwPAcUgwFA",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -72991,7 +72991,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eLA%3A6DuBdG9kmQusRNh_3_U4G3VxiENeUOhwaXhI7i8Pgn39-BXNg05KVXXHecO4RCwcSo8nrKgJTJbgMPjcDdKN3w",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hdg%3AFhoE0SzXdpWYgb5dmbvjBT13cZLMkh2M-I7TTyNb3ET8OduK2fBGgCvV9r3jkRpxVdOIMJrr5OVXiwPAcUgwFA",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -73032,7 +73032,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eLA%3A6DuBdG9kmQusRNh_3_U4G3VxiENeUOhwaXhI7i8Pgn39-BXNg05KVXXHecO4RCwcSo8nrKgJTJbgMPjcDdKN3w",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hdg%3AFhoE0SzXdpWYgb5dmbvjBT13cZLMkh2M-I7TTyNb3ET8OduK2fBGgCvV9r3jkRpxVdOIMJrr5OVXiwPAcUgwFA",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -73310,7 +73310,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eLQ%3AAo4Em7F6Je1UJpcNtDMYAOdk-vPjHbV6gZ655VkyK2MpugxvyOo5lBr4KEM3qXoQkYTGRGgz2AQva2koWBkrkQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hdw%3AmKcdbWmemw-rYqRXcp7pOhR2QKYGi2hSlJFw2XMLqbpTJNh9SM5wTbzNBpeRXYOOJwRTzuwmEdYrZ2KAy0m9qg",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -73351,7 +73351,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eLQ%3AAo4Em7F6Je1UJpcNtDMYAOdk-vPjHbV6gZ655VkyK2MpugxvyOo5lBr4KEM3qXoQkYTGRGgz2AQva2koWBkrkQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hdw%3AmKcdbWmemw-rYqRXcp7pOhR2QKYGi2hSlJFw2XMLqbpTJNh9SM5wTbzNBpeRXYOOJwRTzuwmEdYrZ2KAy0m9qg",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -73378,7 +73378,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eLQ%3AAo4Em7F6Je1UJpcNtDMYAOdk-vPjHbV6gZ655VkyK2MpugxvyOo5lBr4KEM3qXoQkYTGRGgz2AQva2koWBkrkQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hdw%3AmKcdbWmemw-rYqRXcp7pOhR2QKYGi2hSlJFw2XMLqbpTJNh9SM5wTbzNBpeRXYOOJwRTzuwmEdYrZ2KAy0m9qg",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -73470,7 +73470,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eLQ%3AAo4Em7F6Je1UJpcNtDMYAOdk-vPjHbV6gZ655VkyK2MpugxvyOo5lBr4KEM3qXoQkYTGRGgz2AQva2koWBkrkQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hdw%3AmKcdbWmemw-rYqRXcp7pOhR2QKYGi2hSlJFw2XMLqbpTJNh9SM5wTbzNBpeRXYOOJwRTzuwmEdYrZ2KAy0m9qg",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -73562,7 +73562,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eLQ%3AAo4Em7F6Je1UJpcNtDMYAOdk-vPjHbV6gZ655VkyK2MpugxvyOo5lBr4KEM3qXoQkYTGRGgz2AQva2koWBkrkQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hdw%3AmKcdbWmemw-rYqRXcp7pOhR2QKYGi2hSlJFw2XMLqbpTJNh9SM5wTbzNBpeRXYOOJwRTzuwmEdYrZ2KAy0m9qg",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },
@@ -73643,7 +73643,7 @@ const TAIGA_DATA = {
             "pk": 531,
             "username": null,
             "name": "Indrajeet Goudpatil",
-            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag2eLQ%3AAo4Em7F6Je1UJpcNtDMYAOdk-vPjHbV6gZ655VkyK2MpugxvyOo5lBr4KEM3qXoQkYTGRGgz2AQva2koWBkrkQ",
+            "photo": "https://taigamedia.progfeel.co.in/media/user/c/d/b/9/0d0f5827b412d831683c7b6fc8e37e2b4571ae35883114572f5cc4310253/desktop-watch-dogs-game-photos.png.80x80_q85_crop.png?token=ag_hdw%3AmKcdbWmemw-rYqRXcp7pOhR2QKYGi2hSlJFw2XMLqbpTJNh9SM5wTbzNBpeRXYOOJwRTzuwmEdYrZ2KAy0m9qg",
             "is_active": false,
             "gravatar_id": "3d2b14044b7c93298f7788d3c3ca1dd3"
           },

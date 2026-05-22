@@ -9,7 +9,7 @@ from urllib.parse import urljoin, urlparse
 # --- CONFIGURATION ---
 BASE_URL = "https://taiga.progfeel.co.in"
 PROJECT_SLUG = "shivaji-pundit-junction-iii"
-AUTH_TOKEN = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzc5MzYxNzI4LCJqdGkiOiJmOWU3MDc3MTNkNjk0ZDM1OTdmYzJiYWIwY2FkYmJhZiIsInVzZXJfaWQiOjc1MX0.nKNcK_BPLbeR0FCf-xJnDIwSuQrWaTgTGfU4fmotaWs"
+AUTH_TOKEN = ""
 
 BACKUP_DIR = f"taiga_backup_{PROJECT_SLUG}"
 RAW_DIR = os.path.join(BACKUP_DIR, "raw_data")
